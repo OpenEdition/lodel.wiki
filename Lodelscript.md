@@ -9,7 +9,6 @@
 	- [Possibilités d'affichage évoluées dans les boucles](#possibilités-daffichage-évoluées-dans-les-boucles)
 	- [Boucles prédéfinies ](#boucles-prédéfinies)
 - [Modification des variables : fonctions filtres ou pipes](#modification-des-variables--fonctions-filtres-ou-pipes)
-- [Mini-texte](#mini-texte)
 - [Macros et fonctions](#macros-et-fonctions)
 - [Intégrer PHP à Lodelscript] (#intégrer-php-à-lodelscript)
 - [Multilinguisme] (#multilinguisme)
@@ -1538,13 +1537,6 @@ Il est possible d’appliquer plusieurs fonctions à une variable. Il suffit de 
 
 	&quot;LES SANGLOTS LONGS DES VIOLONS DE L'AUTOMNE, BLESSENT MON COEUR D'UNE LANGUEUR MONOTONE&quot;<br />
 
-#Mini-texte
-!! OBSOLETE !!
-Des blocs de texte peuvent être insérés en utilisant la syntaxe suivante :
-
-    <TEXT NAME="nom_du_texte">
-
-Utilisez l'interface pour les modifier.
 
 #Macros et fonctions
 ##Macros
