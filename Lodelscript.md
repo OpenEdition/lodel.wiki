@@ -1,5 +1,3 @@
-Réaliser une maquette avec le langage de templates « Lodelscript »
-
 - [Préface](#préface)
 - [Variables](#variables)
 - [Tableaux](#tableaux)
