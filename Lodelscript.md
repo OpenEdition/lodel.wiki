@@ -739,27 +739,21 @@ Quelques pointeurs pour aller plus loin sur les fonctions :
 Il est possible de définir dans une boucle du code à exécuter suivant certains cas, comme par exemple pour le premier enregistrement ou lorsqu’il n’y a pas de résultats retournés. Pour pouvoir utiliser ces fonctionnalités, la boucle doit être définie avec des balises supplémentaires comme ci-dessous :
 
 	<LOOP NAME="ma_boucle" TABLE="table1" TABLE="table2" WHERE="critere1" ORDER="ordre1">
-
 	   <BEFORE>
 		  code exécuté avant l’affichage des enregistrements
 	   </BEFORE>
-
 	   <DOFIRST>
 		  code exécuté pour le premier enregistrement et seulement pour lui
 	   </DOFIRST>
-
 	   <DO>
 		  code exécuté pour tous les autres enregistrements (sauf le premier si DOFIRST est défini et sauf le dernier si DOLAST est défini)
 	   </DO>
-
 	   <DOLAST>
 		  code exécuté pour le dernier enregistrement (sauf si c’est aussi le premier)
 	   </DOLAST>
-
 	   <AFTER>
 		  code exécuté après l’affichage des enregistrements
 	   </AFTER>
-
 	   <ALTERNATIVE>
 		  code exécuté si aucun enregistrement n’est trouvé
 	   </ALTERNATIVE>
@@ -883,7 +877,153 @@ Exemple :
 	
 ## Boucles prédéfinies 
 
-à documenter : cf lodel/scripts/loops.php
+
+Pour effectuer une boucle prédéfinie il faut utiliser la syntaxe suivante :
+
+	<LOOP NAME="nom_fonction">
+	   <DO>
+		  code de la boucle
+	   </DO>
+	</LOOP>
+
+
+Cette boucle va appeler la fonction PHP prédéfinie correspondant au nom « nom_fonction ». Cette fonction va remplir certaines variables qui seront accessibles dans le code de la boucle.
+
+Ces boucles sont codées en PHP et dépendent donc du contexte dans lequel vous utilisez lodelscript. Lodel comporte certaines boucles prédéfinies, sur lesquelles nous allons nous appuyer, mais vous pouvez très bien en coder de nouvelles. Voir le fichier boucles.php dans les sources de Lodel pour ajouter des boucles personnalisées.
+
+###La boucle TOC
+
+Cette fonction permet de générer la table des matières d’un document, celui-ci doit avoir été convenablement stylé dans votre traitement de texte avec l'utilisation des styles titre1, 2, 3 etc.
+
+Pour appeler cette fonction, vous devrez ajouter dans votre template cette boucle :
+
+	<LOOP NAME="toc" TEXT=”texte”>
+	   <IF COND="[#NIVEAU]==1">
+		  <a href="#tocto[#TOCID]"NAME="tocfrom[#TOCID]">
+			 [#TITRE]
+		  </a>
+	   </IF>
+	</LOOP>
+
+
+Cette boucle permet d’afficher tous les titres de premier niveau contenu dans le texte de votre document, si vous voulez aussi ajouter les titres de second niveau, vous devrez ajouter à l’intérieur de votre boucle :
+
+	<IF COND="[#NIVEAU] EQ '2' "></IF>
+
+et ainsi de suite pour les autres niveaux.
+
+L’attribut TEXT à l’intérieur du `<LOOP>` permet de déterminer quelle partie de votre document la TOC doit prendre en compte. Si vous voulez prendre en compte le texte et les annexes, vous noterez `TEXT= "texte, annexe”` et juste les annexes `TEXT="annexe”` … etc.
+
+Si vous voulez que chaque titre à l’intérieur de votre texte soit un lien qui renvoie à la table des matières, vous devrez rajouter la fonction filtre (pipe) 'tocable' à la variable [#TEXTE] :
+
+	[(#TEXTE|tocable)]
+
+Voir la section consacrée aux filtres pour cela.
+
+###Les liens PREVIOUS / NEXT
+
+Les boucles PREVIOUS et NEXT permettent de faire dynamiquement des liens d'une entité vers les entités suivantes et précédentes.
+
+On les appelle avec ID correspondant à l'ID du document ou de la publication en cours.
+
+Exemples :
+
+	 <LOOP NAME="previous" ID="[#ID]">
+
+	 <LOOP NAME="next" ID="[#ID]">
+
+THROUGH est facultatif. Il permet de traverser un niveau de publication (dont le/les types sont donnés par THROUGH). Cela est très utile, en particulier si vous souhaitez que les liens « traversent » des regroupements, des rubriques ou des numéros.
+
+	<LOOP NAME="previous" ID="[#ID]" THROUGH="rubrique">
+	   <DO>
+		  <a href=''document.html?id=[#ID]''>Suivant</a>
+	   </DO>
+	</LOOP>
+
+
+Il est possible de spécifier plusieurs types :
+
+ <LOOP NAME="previous" ID="[#ID]" THROUGH="rubrique,numero">
+
+
+La boucle exporte toutes les variables de la table entités : `[#ID]`, `[#IDPARENT]`, `[#STATUT]`... ainsi que le nom du type de l'entité : `[#TYPE]`.
+
+###Les listes suivants / précédents
+
+Dans une boucle, quelle qu’elle soit, il est très facile de construire des liens « suivants » et « précédents » pour naviguer dans des listes de résultats, par exemple de 10 en 10.
+
+Pour déclencher ce comportement, il suffit d’indiquer dans l’attribut LIMIT un nombre représentant la quantité d’éléments souhaités, lodel fabrique alors le nombre de pages nécessaire et propose des liens sous la forme des variables `[#NEXTURL]` et `[#PREVIOUSURL]`.
+
+Voici un exemple qui liste les titres de tous les documents, de 20 en 20 en les classant par date de publication.
+
+	<LOOP NAME="touslesdocuments" TABLE="documents" ORDER="datepubli DESC" LIMIT="20">
+	   <DO>
+		  <li>[#TITRE]</li>
+	   </DO>
+	   <AFTER>
+		  <IF COND="[#NEXTURL]"><a href="[#NEXTURL]">Suivants</a></IF>
+		  <IF COND="[#PREVIOUSURL]"><a href="[#PREVIOUSURL]">Précédents</a></IF>
+	   </AFTER>
+	</LOOP>
+
+
+Les variables `[#NEXTURL]` et `[#PREVOUSURL]` pointent directement vers la bonne page. Les tests ci-dessus permettent de n'afficher les liens que s'ils restent des résultats.
+
+###La boucle EXTRAIT_IMAGES
+
+Cette boucle va chercher à l'intérieur d'un document les images qui y sont contenues pour les rendre disponibles. Vous pouvez alors afficher une image tirée d'un document sans pour autant l'afficher complètement.
+
+	<LOOP NAME="EXTRAIT_IMAGES" TEXT="[#TEXTE]">
+	   [#IMAGE]
+	</LOOP>
+
+
+Cet boucle va alors afficher toutes les images. Si on souhaite limiter, il faut utiliser la commande LIMIT, comme suit pour la première image :
+
+	<LOOP NAME="EXTRAIT_IMAGES" TEXT="[#TEXTE]" LIMIT="0,1">
+	   [#IMAGE]
+	</LOOP>
+
+
+La variable `[#IMAGE]` contient tout le tag HTML : `<img src=''chemin/vers/image.gif''>`, si on ne souhaite que le chemin pour personnaliser le tag `<img>`, il faut écrire `[#SRC]` :
+
+	<LOOP NAME="EXTRAIT_IMAGES" TEXT="[#TEXTE]" LIMIT="1">
+	   <img src="[#SRC]" alt="mon image">
+	</LOOP>
+
+
+Variables disponibles : "src","alt","border","style","class","name".
+
+###La boucle PARAGRAPHES
+
+Elle permet de parcourir les paragraphes d'un texte les uns après les autres.
+
+Elle demande un argument TEXT, qui sera le texte parcouru par la boucle. Les paragraphes sont affichables les un après les autres par la variable [#PARAGRAPHE] et une variable [#COMPTEUR] est incrémentée automatiquement.
+
+	<LOOP NAME="PARAGRAPHES" TEXT="[#TEXTE]">
+	   <p>Paragraphe numéro [#COMPTEUR] : [#PARAGRAPHE]</p>
+	</LOOP>
+
+
+###La boucle RSS
+
+Elle permet à Lodel de lire un flux RSS, c'est à dire un fil de syndication, proposé par un autre site que le vôtre. Il suffit de la mettre en place dans vos templates pour que vous puissez afficher des informations proposées par d'autres sites.
+
+La boucle générale s'appelle avec le nom rss, elle correspond à l'ensemble du fil RSS, avec les variables générales du fil. Ensuite, chaque article du fil est accessible par la boucle "rssitem".
+
+	<LOOP NAME="rss" URL="[#URL]" REFRESH="600">
+	   <h2>[#TITLE]</h2>
+	   <ul>
+		  <LOOP NAME="rssitem" LIMIT="0,10">
+			 <li><a href="[#LINK]">[#TITLE]</a>
+				<IF COND="[#AUTHOR]">par [#AUTHOR]</IF>
+				<IF COND="[#CATEGORY]"> dans [#CATEGORY]</IF>
+				<br/>[#DESCRIPTION]
+			 </li>
+		  </LOOP>
+	   </ul>
+	</LOOP>
+
 
 #Modification des **variables** : fonctions filtres ou pipes
 
