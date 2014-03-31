@@ -1401,7 +1401,7 @@ Il est possible d’appliquer plusieurs fonctions à une variable. Il suffit de 
 	&quot;LES SANGLOTS LONGS DES VIOLONS DE L'AUTOMNE, BLESSENT MON COEUR D'UNE LANGUEUR MONOTONE&quot;<br />
 
 #Mini-texte
-
+!! OBSOLETE !!
 Des blocs de texte peuvent être insérés en utilisant la syntaxe suivante :
 
     <TEXT NAME="nom_du_texte">
