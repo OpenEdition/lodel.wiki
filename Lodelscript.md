@@ -1404,7 +1404,7 @@ Il est possible d’appliquer plusieurs fonctions à une variable. Il suffit de 
 
 Des blocs de texte peuvent être insérés en utilisant la syntaxe suivante :
 
- <TEXT NAME="nom_du_texte">
+    <TEXT NAME="nom_du_texte">
 
 Utilisez l'interface pour les modifier.
 
