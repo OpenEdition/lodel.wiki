@@ -1,4 +1,5 @@
-Le modèle de document pour Word est disponible sur le dépôt GitHub dans la branche suivante : <https://github.com/OpenEdition/lodel/tree/model-word>. Des versions taguées sont également disponible dans le dépôt GitHub : model-word-vXX
+Le modèle de document pour Word est disponible sur le dépôt GitHub dans la branche suivante : <https://github.com/OpenEdition/lodel/tree/model-word>. Des versions taguées sont également disponible dans le dépôt GitHub : model-word-vXX. 
+La dernière version est disponible en téléchargement à l'adresse suivante : <http://openedition.github.io/lodel/>
 
 Le version 3 est constituée d'une archive zip qui contient :
 * le modèle _revuesorg_fr.dot_, qui contient les styles déclarés dans le modèle éditorial de Revues.org distribué avec Lodel (modèle à utiliser par défaut) ;
