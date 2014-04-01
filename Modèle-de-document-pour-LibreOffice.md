@@ -66,11 +66,11 @@ Pour ajouter un style pour un autre modèle éditorial au menu Lodel :
 * Pour ajouter cette macro au menu Lodel : Outils > Personnaliser > Menus. Choisissez le menu “Lodel” ou un de ses sous-menus. Cliquez sur “Ajouter” et sélectionnez la macro que vous venez de créer puis “Fermer” et Validez.
 * Enregistrez votre modèle. C’est fait.
 
-Si vous souhaitez associer un raccourci clavier à une macro, vous pouvez suivre ce guide très explicite : [http://wiki.services.openoffice.org/wiki/FR/Documentation/Writer_Guide/Assignation_raccourcis]
+Si vous souhaitez associer un raccourci clavier à une macro, vous pouvez suivre ce guide très explicite : <http://wiki.services.openoffice.org/wiki/FR/Documentation/Writer_Guide/Assignation_raccourcis>
 
 La sauvegarde des raccourcis semble ne pas fonctionner sans LibreOffice 3.2 (le fichier produit était vide). Elle fonctionne très bien dans LibreOffice 3.2.
 
 
 # Licence
-Ce modèle est distribué en licence GPL 2. Merci de faire état de vos essais, qu’ils soient fructueux ou non, sur la liste lodel-users (https://listes.cru.fr/sympa/info/lodel-users).
+Ce modèle est distribué en licence GPL 2. Merci de faire état de vos essais, qu’ils soient fructueux ou non, sur la liste lodel-users <https://listes.cru.fr/sympa/info/lodel-users>.
 Crédits : Matthieu Heuzé, Jean-François Rivière
