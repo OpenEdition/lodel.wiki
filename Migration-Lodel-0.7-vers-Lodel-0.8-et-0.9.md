@@ -1,0 +1,1 @@
+Voir le cas concret décrit très précisément sur le blog de Lodel : [Migration lodel 0.7 vers 0.9 : un cas concret](http://blog.lodel.org/265)
