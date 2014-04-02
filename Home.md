@@ -10,3 +10,4 @@ Les pages de documentation actuellement à jour sur GitHub sont les suivantes :
     * [Modèle de document pour Microsoft Word](Modèle-de-document-pour-Microsoft-Word)
 * [Lodelscript](Lodelscript)
 * [Plugins](Plugins)
+* [FAQ](FAQ)
