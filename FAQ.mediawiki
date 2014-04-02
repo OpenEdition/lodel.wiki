@@ -16,8 +16,8 @@
 *** Nom du fichier template pour une entrée d'index (sans l'extension .html) : a priori '''entree''' 
 *** Nom du fichier template pour la liste de toutes les entrées de l'index (sans l'extension .html) : a priori '''entrees'''
 
-* Associer ce type d'index à une classe d'entité. Pour la classe "textes", dans <u>Lodel >Administration > classes d'entités</u> cliquer sur ''champs'' en face de la classe ''textes''. Dans un groupe de champ, par exemple, celui qui contient déjà des index, cliquer sur "ajouter une entrée au groupe". Vous pouvez alors choisir votre index "mathematique", lui donner un nom et valider.
+* Associer ce type d'index à une classe d'entité. Pour la classe ''Textes'', dans <u>Lodel >Administration > classes d'entités</u> cliquer sur le lien <u>Champs</u> associé à la classe ''Textes''. Dans un groupe de champs, par exemple, celui qui contient déjà des index, cliquer sur <u>Ajouter une entrée au groupe</u>. Choisir l'index '''mathematique''', lui donner un nom et valider.
 
 Le Modèle éditorial est alors correctement configuré.
 
-Dans word, créez un style nommé "mathematique" <http://office.microsoft.com/fr-fr/word-help/creation-d-un-nouveau-style-HP005240626.aspx> et appliquez-le sur le paragraphe qui contient les entrées de l'index "mathematique".
+Dans word, créer un style nommé '''mathematique''' <http://office.microsoft.com/fr-fr/word-help/creation-d-un-nouveau-style-HP005240626.aspx> et appliquer ce style sur le paragraphe qui contient les entrées de l'index '''mathematique'''.
