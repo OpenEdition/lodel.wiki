@@ -20,4 +20,4 @@
 
 Le Modèle éditorial est alors correctement configuré.
 
-Dans word, créer un style nommé '''mathematique''' <http://office.microsoft.com/fr-fr/word-help/creation-d-un-nouveau-style-HP005240626.aspx> et appliquer ce style sur le paragraphe qui contient les entrées de l'index '''mathematique'''.
+Dans word, créer un style nommé '''mathematique''' ([http://office.microsoft.com/fr-fr/word-help/creation-d-un-nouveau-style-HP005240626.aspx Création d'un nouveau style]) et appliquer ce style sur le paragraphe qui contient les entrées de l'index '''mathematique'''.
