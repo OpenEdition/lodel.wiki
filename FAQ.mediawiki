@@ -1,15 +1,21 @@
-
 == Comment créer un index et l'intégrer dans Word? ==
 
-* Créer un index dans le modèle éditorial de lodel : Administration > classes d'index (méthode 1 : créer un nouvelle classe ; méthode 2 : créer un type associé à une classe existante)
+* Créer un index dans le modèle éditorial de lodel : <u>Administration > Classes d'index</u> 
+(méthode 1 : créer un nouvelle classe ; méthode 2 : créer un type associé à une classe existante)
 
-* Ajouter un type dans la classe '''indexes''' (méthode 2) : en face de "indexes", cliquer sur "types" puis "ajouter un type d'index" (en haut à droite). 
-Définissez pour ce type un identifiant unique : "mathematique" un nom utilisé dans l'interface, une langue, cochez la case "import de nouvelles entrées possible", dans "Style à l'import des entrées d'index" définissez le nom du style qui sera utilisé dans Word (sans accent, ni espace), par ex : "mathematique"
+* Ajouter un type dans la classe '''indexes''' (méthode 2) : en face de ''indexes'', cliquer sur ''types'' puis ''ajouter un type d'index'' (en haut à droite). 
+
+* Définir pour ce type :
+** un identifiant unique : '''mathematique''' 
+** un nom utilisé dans l'interface
+** une langue
+** cocher la case '''import de nouvelles entrées possible'' 
+** dans ''Style à l'import des entrées d'index'' définir le nom du style qui sera utilisé dans Word (sans accent, ni espace), par exemple '''mathematique'''
 Si vous utilisez Lodel et OTX, définissez le Xpath suivant : /tei:TEI/tei:teiHeader/tei:profileDesc/tei:textClass/tei:keywords[@scheme='math']
-Nom du fichier template pour une entrée d'index (sans l'extension .html) : à priori "entree" 
+Nom du fichier template pour une entrée d'index (sans l'extension .html) : a priori "entree" 
 Nom du fichier template pour la liste de toutes les entrées de l'index (sans l'extension .html) : à priori "entrees"
 
-Vous devez ensuite associer ce type d'index à une classe d'entité. Je suppose qu'il s'agit de la classe "textes", donc  : Lodel >Administration > classes d'entités : cliquez sur "champs" en face de la classe "textes". Dans un groupe de champ, par exemple, celui qui contient déjà des index, cliquez sur "ajouter une entrée au groupe". Vous pouvez alors choisir votre index "mathematique", lui donner un nom et valider.
+* Associer ce type d'index à une classe d'entité. Pour la classe "textes", dans <u>Lodel >Administration > classes d'entités</u> cliquer sur ''champs'' en face de la classe ''textes''. Dans un groupe de champ, par exemple, celui qui contient déjà des index, cliquer sur "ajouter une entrée au groupe". Vous pouvez alors choisir votre index "mathematique", lui donner un nom et valider.
 
 Le Modèle éditorial est alors correctement configuré.
 
