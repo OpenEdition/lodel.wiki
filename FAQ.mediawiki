@@ -1,15 +1,15 @@
-== Comment créer un index et l'intégrer dans Word? ==
-
-* Créer un index dans le modèle éditorial de lodel (menu <u>Administration > Classes d'index</u>) par une des 2 méthodes suivantes : création d'une nouvelle classe (1) ou création d'un type associé à une classe existante (2)
+== Comment ajouter un index et l'intégrer dans le modèle de document pour Word ? ==
+''On suppose que l'index à créer se nomme "mathematique"''
+* Créer un index dans le modèle éditorial de lodel (menu <u>Administration > Classes d'index</u>) par une des 2 méthodes suivantes : création d'une nouvelle classe puis d'un type (1) ou création d'un type associé à une classe existante (2)
 
 * Ajouter un type dans la classe '''indexes''' (méthode 2) : en face de ''indexes'', cliquer sur ''types'' puis ''Ajouter un type d'index'' (lien en haut à droite). 
 
-* Définir pour ce type :
+* Définir pour ce type (au moins les champs suivants):
 ** un identifiant unique : '''mathematique''' 
 ** un nom utilisé dans l'interface
 ** une langue
 ** ''Import des entrées d'index''
-*** cocher la case ''import de nouvelles entrées possible' 
+*** cocher la case ''import de nouvelles entrées possible''
 *** dans ''Style à l'import des entrées d'index'' définir le nom du style qui sera utilisé dans Word (sans accent, ni espace), par exemple '''mathematique'''
 *** Pour utiliser Lodel et OTX, définir le Xpath suivant : /tei:TEI/tei:teiHeader/tei:profileDesc/tei:textClass/tei:keywords[@scheme='math']
 ** ''Affichage côté site''
