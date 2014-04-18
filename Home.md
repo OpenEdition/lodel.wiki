@@ -10,6 +10,7 @@ Les pages de documentation actuellement à jour sur GitHub sont les suivantes :
     * [Modèle de document pour Microsoft Word](Modèle-de-document-pour-Microsoft-Word)
 * TEI OpenEdition
     * [Composer un document en TEI pour Lodel 1.0] (Composer-un-document-en-TEI-pour-Lodel-1.0)
+    * [Documentation for the OpenEdition TEI schema] (Documentation-for-the-OpenEdition-TEI-schema)
 * [Lodelscript](Lodelscript)
 * [Plugins](Plugins)
 * [FAQ](FAQ)
