@@ -201,7 +201,7 @@ Date de publication papier
 
 avec une date au format : JJ/MM/AAAA
 
-**Exemple **
+**Exemple :**
 
     <fileDesc>
     [...]
@@ -428,7 +428,7 @@ L’épigraphe peut être utilisé dans le front ou dans le corps du texte (en d
 
 Le texte du document doit être structuré par des sections (balises \<div>).
 
-Les intertitres doivent être indiqués comme premier élément de la section dans une balise <head>avec un attribut de la forme subtype="level1"
+Les intertitres doivent être indiqués comme premier élément de la section dans une balise \<head> avec un attribut de la forme subtype="level1"
 
 **Exemple :**
 
