@@ -786,7 +786,7 @@ Aucun des ces élements descriptifs (titre, légende, crédit) n’est obligatoi
 
 ### Code
 
-La balise <code> peut contenir des instructions de langages de programmation. Ce code doit être inclut dans un CDATA.
+La balise \<code> peut contenir des instructions de langages de programmation. Ce code doit être inclut dans un CDATA.
 
 **Xpath  :**
 
@@ -810,7 +810,7 @@ Exemple :
 
 ###Bibliographie
 
-La bibliographie se compose avec les balises <listBibl> et <bibl>. La bibliographie ne peut pas contenir de section <div>, à la place on utilise des balises <listBibl> et <head> pour placer des intertitres (voir le	 Xpath). Les balises <listBibl> peuvent donc être imbriquées en fonction de la structuration des niveaux de titres dans la bibliographie.
+La bibliographie se compose avec les balises \<listBibl> et \<bibl>. La bibliographie ne peut pas contenir de section <div>, à la place on utilise des balises \<listBibl> et \<head> pour placer des intertitres (voir le Xpath). Les balises \<listBibl> peuvent donc être imbriquées en fonction de la structuration des niveaux de titres dans la bibliographie.
 
 **Xpath :**
 
@@ -854,7 +854,7 @@ où 'leveln' peut prendre toutes les valeurs comprises entre 'level1' et 'level6
 
 ### Annexes
 
-Les annexes doivent être placées dans une section de type « appendix ». Cette section peut contenir tous les éléments utilisables dans le <body> : citation, illustrations...
+Les annexes doivent être placées dans une section de type « appendix ». Cette section peut contenir tous les éléments utilisables dans le \<body> : citation, illustrations...
 
 **Xpath :**
 
