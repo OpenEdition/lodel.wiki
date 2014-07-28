@@ -1207,9 +1207,14 @@ Ce filtre est utile pour le <TITLE> d'une page HTML par exemple. Attention toute
 ##cuttext
 
 Équivalent de la fonction couper en Lodelscript 0.7. 
-Affiche les n premiers caractères d’une variable et ajoute la chaîne « (…) » à la fin de l’extrait. Le nombre de caractères est passé à la fonction. Cette fonction est utile pour afficher le début d’un article sur une page d’accueil par exemple.
+Affiche les n premiers caractères d’une variable et ajoute la chaîne « … » à la fin de l’extrait. Le nombre de caractères est passé à la fonction. Cette fonction est utile pour afficher le début d’un article sur une page d’accueil par exemple.
 
 Cette fonction gère automatiquement les balises HTML qui se trouveraient dans votre texte. Ainsi, si une balise s'ouvrait avant la coupure, elle sera automatiquement refermée. Cela évite de laisser une balise ouverte qui s'appliquerait à tout le reste de votre page.
+
+**arguments de la fonction cuttext** :
+1er argument : (int, default=100) nombre de caractère conservé
+2e argument  = (bool, default=false) affichage de la chaîne « … » à la fin de l’extrait
+3e argument  = (bool, default=true) conserve la structuration html 
 
 **variables** :
 
@@ -1220,7 +1225,7 @@ Cette fonction gère automatiquement les balises HTML qui se trouveraient dans v
 **template** :
 
 	Le texte : [#TEXTE]<br />
-	Le texte modifié : [#TEXTE|cuttext(40)]<br />
+	Le texte modifié : [#TEXTE|cuttext(40,true)]<br />
 
 
 **résultat** :
