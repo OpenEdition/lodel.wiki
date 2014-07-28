@@ -1212,9 +1212,9 @@ Affiche les n premiers caractères d’une variable et ajoute la chaîne « … 
 Cette fonction gère automatiquement les balises HTML qui se trouveraient dans votre texte. Ainsi, si une balise s'ouvrait avant la coupure, elle sera automatiquement refermée. Cela évite de laisser une balise ouverte qui s'appliquerait à tout le reste de votre page.
 
 **arguments de la fonction cuttext** :
-* 1er argument : (int, default=100) nombre de caractère conservé
-* 2e argument  = (bool, default=false) affichage de la chaîne « … » à la fin de l’extrait
-* 3e argument  = (bool, default=true) conserve la structuration html 
+* 1er argument : length = (int, default=100) nombre de caractère conservé
+* 2e argument  : dots = (bool, default=false) affichage de la chaîne « … » à la fin de l’extrait
+* 3e argument  : html = (bool, default=true) conserve la structuration html 
 
 **variables** :
 
