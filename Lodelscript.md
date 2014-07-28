@@ -1234,7 +1234,7 @@ Cette fonction gère automatiquement les balises HTML qui se trouveraient dans v
 
 	blessent mon coeur d'une langueur monotone<br />
 
-	Le texte modifié : Les sanglots longs des violons de (...)<br />
+	Le texte modifié : Les sanglots longs des violons de ...<br />
 
 
 ##couperpara
