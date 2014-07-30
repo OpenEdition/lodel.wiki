@@ -321,6 +321,7 @@ Exemples
 	</IF>
 
 
+
 ##Conditions complexes
 
 Il est possible de combiner plusieurs opérateurs afin d’obtenir des conditions plus évoluées. Il est conseillé de mettre entre parenthèses chaque condition simple afin d’éviter les problèmes de priorité des opérateurs et de gagner en lisibilité.
@@ -337,7 +338,7 @@ Il est possible de combiner plusieurs opérateurs afin d’obtenir des condition
 
 ##Conditions utilisant les expressions régulières
 
-Il peut être utile de comparer une valeur en utilisant la puissance des expressions régulières. Pour ceci, il faut utiliser le mot clé 'Like' et encadrer l'expression régulière. La recherche ne prend pas compte de la casse.
+Il peut être utile de comparer une valeur en utilisant des expressions régulières. Pour ceci, il faut utiliser le mot clé 'LIKE' et encadrer l'expression régulière. La recherche ne prend pas compte de la casse.
 
 **variable :**
 
@@ -357,6 +358,50 @@ Il peut être utile de comparer une valeur en utilisant la puissance des express
 **résultat** :
 
 	Cette entité est un document annexe.
+
+Lodelscript renverra un tableau [#MATCHES] contenant 
+* comme premier élément un tableau contenant toutes les occurences correspondant à l'expression régulière, 
+* comme deuxième élément un tableau contenant toutes les occurences "capturées" par les premières parenthèses, 
+* comme troisième élément un tableau contenant toutes les occurences "capturées" par les deuxièmes parenthèses, 
+* etc.
+
+**Exemples**
+
+    <LET VAR="test">ceci est un test du tableau MATCHES</LET>
+    <IF COND="[#TEST] LIKE /^(.*?) un test du (.*?)$/">
+      [#MATCHES.0.0]<br /> <!-- ceci est un test du tableau MATCHES -->
+      [#MATCHES.1.0]<br /> <!-- ceci est un -->
+      [#MATCHES.2.0]<br /><!-- tableau MATCHES -->
+      <pre>[#MATCHES|var_dump]</pre>
+    </IF>
+
+Affichera
+
+    array (size=3)  
+	0 => array (size=1)
+		0 => string 'ceci est un test du tableau MATCHES' (length=35)  
+	1 => array (size=1)
+		0 =>  string 'ceci est' (length=8)  
+	2 => array (size=1)
+		0 =>  string 'tableau MATCHES' (length=15)
+
+On peut l'utiliser pour récupérer les langues d'un champ multilingue. Supposons que [#RESUME] est un champ multilingue qui contient 3 langues :
+
+    <IF COND="[#RESUME] LIKE /<r2r:ml lang=\"([a-z]+)\"/">
+      <pre>[#MATCHES|var_dump]</pre>
+    </IF>
+
+Affichera :
+
+    array (size=2)
+	0 => array (size=3)      
+		0 => string '<r2r:ml lang="fr"' (length=17)      
+		1 => string '<r2r:ml lang="es"' (length=17)
+		2 => string '<r2r:ml lang="en"' (length=17)  
+	1 =>  array (size=3) 
+		0 => string 'fr' (length=2)  
+		1 => string 'es' (length=2) 
+		2 => string 'en' (length=2)
 
 
 ##Switch
