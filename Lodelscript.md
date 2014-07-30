@@ -359,7 +359,7 @@ Il peut être utile de comparer une valeur en utilisant des expressions réguli�
 
 	Cette entité est un document annexe.
 
-Lodelscript renverra un tableau [#MATCHES] contenant 
+Lors de l'utilisation de l'opérateur 'LIKE' dans une condition '<IF>', Lodelscript renverra un tableau [#MATCHES] contenant 
 * comme premier élément un tableau contenant toutes les occurences correspondant à l'expression régulière, 
 * comme deuxième élément un tableau contenant toutes les occurences "capturées" par les premières parenthèses, 
 * comme troisième élément un tableau contenant toutes les occurences "capturées" par les deuxièmes parenthèses, 
