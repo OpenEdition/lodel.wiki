@@ -1769,6 +1769,7 @@ Les éléments qui permettent la gestion du multilinguisme dans Lodel sont les s
 1.  les champs multilingues (de type MLTEXT ou MLLONGTEXT) définis dans les entités (par exemple le champ RESUME dans la classe d'entité "textes"). Ce "champ" accepte un contenu dans plusieurs langues (dans la page d'édition de l'entité, Lodel propose un menu déroulant "ajouter" avec la liste des langues déclarées dans la configuration). On peut donc ajouter un résumé en français, anglais, espagnol...
 Pour afficher ce type de champ dans la maquette du site, il faut utiliser la syntaxe suivante dans les templates :
 `[#RESUME:FR]` ou `[#RESUME:EN]`, etc.
+Pour récupérer toutes les langues utilisées pour un champ multilingue donné, il est possible d'utiliser un [`<IF>` avec une expression régulières](#conditions-utilisant-les-expressions-r%C3%A9guli%C3%A8res). 
 
 2.  les variables de traductions (traductions de tous les éléments d'interfaces définis dans la maquette : on les édite dans la l'onglet administration > administrer les traductions du site. On peut ajouter des traductions du site dans différentes langues + renseigner les traductions de toutes les variables dans ces langues.
 
