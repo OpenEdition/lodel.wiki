@@ -80,7 +80,7 @@ Affiliation
 
 Fonction
 
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:roleName/tei:s | /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor/tei:roleName/tei:s
+    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:roleName[@type='function']/tei:s | /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor/tei:roleName[@type='function']/tei:s
 
 Préfixe
 
@@ -104,7 +104,7 @@ Site web
 	    <affiliation>
 		Directeur du Cléo (Centre pour l'édition électronique ouverte)
 	    </affiliation>
-	    <roleName>
+	    <roleName type="function">
 		<s>Directeur</s>
 	    </roleName>
 	    <orgName>
