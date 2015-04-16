@@ -613,6 +613,7 @@ Si vous voulez voir la requête SQL générée par une boucle (pour débugger no
 iddocument, idperson et identry et permette d'effectuer des jointures automatiques entre les tables d'entités et les tables d'index ou d'index de personnes.
 
 On peut par exemple lister les entrées d'index de type motsclesfr associées à un texte en utilisant iddocument de la manière suivante :
+
 	<LOOP NAME="get_motsclesfr" SELECT="nom" TABLE="indexes" WHERE="iddocument='[#ID]' AND type='motsclesfr'">
 	 <BEFORE><ul></BEFORE>
 	 <DO><li>[#NOM]</li></DO>
