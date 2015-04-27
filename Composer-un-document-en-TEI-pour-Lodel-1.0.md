@@ -2,6 +2,9 @@ Ce document présente les spécifications pour le balisage XML de documents en v
 
 Le schéma XML W3C pour l'encodage TEI Openedition est disponible à l'adresse http://www.lodel.org/​ns/​.	 La documentation technique du schéma est consultatble à l'adresse http://www.lodel.org/​715
 
+## Révision
+Révision 27/04/2015 : correction de la documentation pour les épigraphes. Contrairement à ce qui était indiqué jusqu'à cette date les épigraphes doivent figurer dans le <body>, pas dans le <front>
+
 # teiHeader
 
 ## Titre, sous-titre, surtitre, titres traduits
@@ -359,7 +362,7 @@ Date de publication de l’œuvre commentée
 	    </div>
     [...]
 
-### Note de l’auteur, note de la rédaction, erratum, remerciements et épigraphe
+### Note de l’auteur, note de la rédaction, erratum, remerciements
 
 **Xpath :**
 
@@ -383,11 +386,6 @@ Remerciements
 
     /tei:TEI/tei:text/tei:front/tei:div[@type='ack']/tei:p
 
-Épigraphe
-
-    /tei:TEI/tei:text//tei:div/tei:p[@rend='epigraph']
-
-L’épigraphe peut être utilisé dans le front ou dans le corps du texte (en début de chapitre par exemple)
 
 **Exemple :**
 
@@ -411,14 +409,6 @@ L’épigraphe peut être utilisé dans le front ou dans le corps du texte (en d
 		    Les résumés français, anglais et espagnol sont des extraits de <hi rend="italic">La Métamorphose</hi> de Franz Kafka.
 		</p>
 	    </note>
-	    <div>
-		<p rend="epigraph">
-		    <hi rend="italic">En se réveillant un matin après des rêves agités, Gregor Samsa se retrouva, dans son lit, métamorphosé en un monstrueux insecte.</hi>
-		    <lb />
-		    Franz Kafka,
-		    <hi rend="italic">La métamorphose</hi>
-		</p>
-	    </div>
 	</front>
     [...]
 
@@ -519,7 +509,7 @@ Il est également possible d’utiliser la balise <hi> avec un attribut renditio
     [...]
 
 
-### Citations et styles de paragraphe (question, réponse, paragraphe sans retrait, encadré)
+### Citations et styles de paragraphe (question, réponse, paragraphe sans retrait, encadré, épigraphe)
 
 Les styles internes suivants sont déclarés dans le modèle éditorial
 
@@ -553,6 +543,10 @@ Encadré
 
     //tei:p[@rend='box']
 
+Epigraphe
+
+    //tei:p[@rend='epigraph']
+
 **Exemple :**
 
     [...]
@@ -576,6 +570,12 @@ Encadré
     </p>
     <p rend="box">
 	Encadré : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel. 
+    </p>
+    <p rend="epigraph">
+      <hi rend="italic">En se réveillant un matin après des rêves agités, Gregor Samsa se retrouva, dans son lit, métamorphosé en un monstrueux insecte.</hi>
+      <lb />
+      Franz Kafka,
+      <hi rend="italic">La métamorphose</hi>
     </p>
     [...]
 
