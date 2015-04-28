@@ -5,6 +5,8 @@ Le schéma XML W3C pour l'encodage TEI Openedition est disponible à l'adresse h
 ## Révision
 Révision 27/04/2015 : correction de la documentation pour les épigraphes. Contrairement à ce qui était indiqué jusqu'à cette date les épigraphes doivent figurer dans le `<body>`, pas dans le `<front>`.
 
+Révision 28/04/2015 : ajout des spécifications pour les exemples de linguistiques.
+
 # teiHeader
 
 ## Titre, sous-titre, surtitre, titres traduits
@@ -805,6 +807,87 @@ Exemple :
     ]]>
 	</code>
     </p>
+
+### Exemples de linguistique
+Des spécifications particulières ont été définies pour permettre la publications d'exemples de linguistiques qui présentent les caractéristiques suivantes :
+* définition d'un type d'exemple
+* numérotation de l'exemple
+* possibilité de définir plusieurs lignes pour un exemple
+* possibilité d'aligner verticalement des segments des lignes de l'exemple
+* définition d'une référence bibliographique pour l'exemple
+* définition d'une glose, d'une définition pour l'exemple
+* possibilité d'imbriquer des exemples (définition de sous-exemples)
+
+**Xpath  :**
+
+Exemple avec <type> (attribut 'type') et numéro (attribut 'n')
+
+    //tei:quote[@type][@n]
+
+Les lignes sont définies dans des éléments <quote>
+
+    //tei:quote[@type][@n]/tei:quote
+
+Les segments de chaque ligne à aligner verticalement sont définis dans des éléments <seg>
+
+    //tei:quote[@type][@n]/tei:quote/tei:seg
+
+La référence bibliographique de l'exemple est définie dans un élément <bibl> 
+
+    //tei:quote[@type][@n]/tei:bibl
+
+La glose ou définition associée à l'exemple est définie dans un élément <gloss> 
+
+    //tei:quote[@type][@n]/tei:gloss
+
+Exemple simple :
+
+    [...]
+    <quote n="01" type="example">
+      <quote>
+        <seg>vous dites vous êtes allé donner un cours (H4 / I++)</seg>
+        <seg>en fait (H3 / I=)</seg>
+      </quote>
+      <quote>
+        <seg>you say you went to give a class</seg>
+        <seg>in fact</seg>
+      </quote>
+       <bibl>My bibliographic reference</bibl>
+       <gloss>My definition (cf &lt;gloss&gt; dans la documentation de référence de la TEI)</gloss>
+    </quote> 
+    [...]
+
+Exemples imbriqués (sous-exemples) :
+
+    [...]
+    <quote n="1" type="example">
+      <quote n="a" type="example_level2">
+        <quote>
+          <seg>quand vous dites vous êtes allé donner un cours (H4 / I++)</seg>
+          <seg>en fait (H3 / I=)</seg>
+        </quote>
+        <quote>
+          <seg>when you say you went to give a class</seg>
+          <seg>in fact</seg>
+        </quote>
+        <bibl>bibliographic reference for example 1a</bibl>
+        <gloss>definition for example 1a</gloss>
+      </quote> 
+      <quote n="b" type="example_level2">
+        <quote>
+          <seg>c’est e vous avez voulu (H3 / I=)</seg>
+          <seg>savoir comment on pouvait se</seg>
+        </quote>
+        <quote>
+          <seg>it’s er you wanted</seg>
+          <seg>to know how one could</seg>
+        </quote>
+        <bibl>bibliographic reference for example 1b</bibl>
+        <gloss>definition for example 1b</gloss>
+      </quote>
+    </quote>
+    [...]
+
 
 ## Back
 
