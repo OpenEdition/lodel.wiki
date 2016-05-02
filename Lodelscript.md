@@ -170,9 +170,11 @@ Un variable globale est accessible de la même manière qu'une variable locale m
 ## Débuggage
 Toutes les variables Lodelscript sont disponibles dans un tableau php $context. 
 Donc en ajoutant dans le template 
+
 	<?php
 	  var_dump($context);
 	?>
+
 on peut vérifier les variables Lodelscript disponibles.
 
 
