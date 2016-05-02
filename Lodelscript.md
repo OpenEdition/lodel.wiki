@@ -601,7 +601,7 @@ Veuillez consulter la section consacrée aux possibilités d'affichage avancé a
 ###Débuggage : SHOWSQL
 Si vous voulez voir la requête SQL générée par une boucle (pour débugger notamment), vous pouvez utiliser l'attribut `SHOWSQL` :
 
-	<LOOP NAME="tous_les_textes" TABLE="textes" SHOWSQL="">
+	<LOOP NAME="tous_les_textes" TABLE="textes" SHOWSQL="1">
 	   <DO>
 		  <br />- [#TITRE], publié le [#DATEPUBLI].
 	   </DO>
