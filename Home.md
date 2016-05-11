@@ -1,4 +1,4 @@
-# **NE PAS UTILISER GITHUB POUR CE CMS**
+# **NE PLUS UTILISER GITHUB POUR CE CMS**
 Si vous voulez des infos sur les dernière versions et contacter l'équipe aller plutôt vous inscrire sur les listes : https://groupes.renater.fr/sympa/info/lodel-users
 https://groupes.renater.fr/sympa/info/lodel-devel
 
