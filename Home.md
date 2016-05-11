@@ -1,4 +1,4 @@
-Désolé de vous signaler ça mais ce qui est proposé ici est impraticalel et archi buggé ne perdez pas de temps avec ce logiciel !!!
+Désolé de vous signaler ça mais ce qui est proposé ici est impraticable et archi buggé ne perdez pas de temps avec ce logiciel !!!
 
 
 Le wiki de Lodel hébergé jusque-là à l'adresse <http://lodel.org/wiki> est en cours de migration et mise à jour sur GitHub. N'hésitez à pas contribuer à cette entreprise !
