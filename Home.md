@@ -1,4 +1,5 @@
-Désolé de vous signaler ça mais ce qui est proposé ici est impraticable et archi buggé ne perdez pas de temps avec ce logiciel !!!
+Désolé de vous signaler ça mais ce qui est proposé ici est impraticable et archi buggé ne perdez pas de temps avec ce logiciel !!! peut-être un événement fatal dans l'équipe ou un abandon dans la partage ou un logiciel fantôme !!!!
+Si je laisse un tel message provocateur ici c'est pour savoir si il y a encore un matelot dans ce navire .....
 
 
 Le wiki de Lodel hébergé jusque-là à l'adresse <http://lodel.org/wiki> est en cours de migration et mise à jour sur GitHub. N'hésitez à pas contribuer à cette entreprise !
