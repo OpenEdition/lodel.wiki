@@ -1,3 +1,6 @@
+
+C'est archi buggé ne perdez pas de temps avec ce logiciel !!!
+
 La procédure suivante est basé sur celle publiée dans le billet sur le blog : <http://blog.lodel.org/81>.
 
 La migration de Lodel 0.8 vers Lodel 0.9 est moins compliquée que de la 0.7 vers la 0.8.
