@@ -1,3 +1,6 @@
+# BOURRE DE BUG 
+n'essayez même pas vous perdrez votre temps ....
+
 Pour la mise à jour de 0.9 en 1.0, après avoir mis à jour le code de Lodel  copier le fichier lodel/install/upgrade/1.0.0.php à la racine du site et accéder à ce fichier par le navigateur : http://mondomaine.com/monsite/1.0.0.php, suivre les instructions et vérifier que les requêtes ne sont pas erronées, puis valider l'exécution des requêtes en bas de page.
 
 Une fois cette étape réalisée, il faut supprimer le fichier 1.0.0.php de la racine du site.
