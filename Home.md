@@ -1,5 +1,6 @@
 # **impraticable et archi buggé**
 Désolé de vous signaler ça mais ce qui est proposé ici est **impraticable et archi buggé**
+
 Ne perdez pas de temps avec ce logiciel, la cause est peut-être un événement fatal dans l'équipe ou un abandon de suivi dans le partage de ce logiciel fantôme !!!!
 Si je laisse un tel message provocateur ici c'est pour savoir si il y a encore un matelot dans ce navire .....
 (voir https://github.com/OpenEdition/lodel/issues/62)
