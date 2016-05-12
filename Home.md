@@ -1,9 +1,3 @@
-# **NE PLUS UTILISER GITHUB POUR CE CMS**
-Si vous voulez des infos sur les dernière versions et contacter l'équipe aller plutôt vous inscrire sur les listes : https://groupes.renater.fr/sympa/info/lodel-users
-https://groupes.renater.fr/sympa/info/lodel-devel
-
-Désolé de vous signaler ça mais ce qui est proposé ici est **impraticable** dans l'état
-
 
 Le wiki de Lodel hébergé jusque-là à l'adresse <http://lodel.org/wiki> est en cours de migration et mise à jour sur GitHub. N'hésitez à pas contribuer à cette entreprise !
 
@@ -21,3 +15,47 @@ Les pages de documentation actuellement à jour sur GitHub sont les suivantes :
 * [Lodelscript](Lodelscript)
 * [Plugins](Plugins)
 * [FAQ](FAQ)
+
+Lodel 
+Lodel est un logiciel libre. Il est développé à 99.9% par le Cléo qui produit les plateformes d'OpenEdition (dont Revues.org et OpenEdition Books). Le code est partagé sous licence GPL 2 sur GitHub mais notre équipe est réduite et a beaucoup évolué ces dernières années. Nous disposons de peu de temps pour répondre aux questions posées sur la liste. 
+Nous remercions au passage tous les abonnés qui prennent le temps de proposer des réponses.
+
+Lodel est peu documenté. Lire le code et les logs d'erreur est souvent la seule méthode pour résoudre les problèmes.
+Pour lire les logs d'erreurs, il faut y avoir accès, ce qui n'est pas toujours le cas dans les hébergements mutualisés.
+Lodel n'est pas bien "packagé". Nous l'utilisons au Cléo sous Debian, mais nous n'avons pas testé d'autres environnements d'installation. Dans d'autres configurations, il est possible que des adaptations soient nécessaires.
+Lodel existe depuis longtemps. La base de Lodel date de la première moitié des années 2000. Il a évolué sur cette base. Il est daté, en particulier dans sa conception et dans certaines librairies utilisées (pear par exemple).
+
+Donc pour résumer, la prise en main n'est pas simple et il faut disposer de compétences informatiques et de persévérance pour l'utiliser...
+
+Machine virtuelle
+Comme l'a indiqué Bruno Cénou dans un précédent message, nous allons bientôt distribuer un machine virtuelle avec une installation fonctionnelle de Lodel + OTX. Elle permettra de tester facilement le logiciel et de comparer sa configuration avec une installation fonctionnelle.
+
+Maquette
+La maquette utilisée par Revues.org n'est pas distribuée avec Lodel. La maquette distribuée a près de 15 ans et peut difficilement être utilisée en l'état. Pour produire un site avec Lodel, il faut donc prévoir de réaliser sa propre maquette en utilisant le langage de template de Lodel : Lodelscript. La documentation Lodelscript est disponible à cette adressehttps://github.com/OpenEdition/lodel/wiki/Lodelscript et la maquette distribuée peut servir d'exemple.
+
+Autres services utilisés dans Revues.org mais qui ne sont pas compris dans Lodel
+Le Cléo produit pour la plateforme Revues.org des sites de revues basés sur Lodel, mais aussi des services qui ne sont pas produits par Lodel : entrepôt OAI, moteur de recherche, versions pdf et epubs des articles notamment. Ces fonctionnalités sont développées avec d'autres technologies. Vous ne les trouverez pas dans Lodel.
+
+OTX
+OTX est l'application qui permet la conversion de fichiers de traitement de texte stylés en fichiers XML-TEI compatibles avec le modèle éditorial "Revues.org" distribué dans Lodel.
+Le projet d'écriture de l'application OTX prévoyait au départ une totale adaptabilité d'OTX au modèle éditorial de Lodel. En spécifiant des informations sous forme de XPath dans le modèle éditorial du site Lodel, OTX devrait être capable de convertir le document de traitement de texte stylé en XML TEI sur la base de ce XPath.
+Concrètement, OTX n'est que partiellement dynamique. Certaines spécifications de XPath dans le modèle éditorial de Lodel sont prises en compte par OTX, d'autres non. La liste des cas non-reconnus n'est pas documentée. Nous avons choisi de publier Lodel 1.0 et OTX 1.0 malgré cette limite.
+
+Le Cléo ne propose pas de service de conversion ouvert comme c'était le cas avec ServOO (logiciel de conversion utilisé avec Lodel 0.8/0.9).
+Pour importer des documents de traitement de texte, il faut donc installer aussi OTX.
+
+Comme pour Lodel, nous utilisons OTX dans un environnement Debian 7/8. Nous ne l'avons pas testé dans d'autres environnements. En particulier, nous ne savons pas s'il est utilisable dans un environnement Windows.
+
+Comme l'a indiqué Bruno Cénou dans son précédent mail, nous allons publier prochainement une version corrigée d'OTX (sans utilisation de classe PEAR). Nous vous recommandons d'attendre cette correction avant de poursuivre vos essais.
+
+Maison des revues
+La maison des revues http://maisondesrevues.org/ est le site d'accompagnement éditorial des revues de Revues.org qui publient sur la plateforme avec Lodel mais bénéficient également des autres services cités plus haut (pdf, epub, oai, maquette...). Donc cette documentation contient des informations relatives à Lodel mais aussi des informations relatives à d'autres services de la plateforme.
+
+Donc, vous l'aurez compris, si vous chercher une solution simple à mettre en œuvre, Lodel n'est probablement pas la meilleure option.
+
+Lodel 2
+Je termine en précisant que le Cléo continue d'utiliser Lodel pour mettre en œuvre OpenEdition et que nous avons commencé à travailler sur une nouvelle version (Lodel 2) qui sera distribuée sur GitHub sous Licence AGPL.
+Elle ne sera pas publiée avant un an.
+C'est une version réécrite from scratch en python. Nous publierons des scripts permettant la migration des données de Lodel 1 vers Lodel 2, mais il faudra reprendre l'intégration des templates faits pour Lodel 0.8-1.0. La migration sera possible mais il est probable qu'elle ne sera pas triviale.
+
+Dans l'immédiat, nous espérons que la machine virtuelle et la correction d'OTX vous permettront d'avancer.
