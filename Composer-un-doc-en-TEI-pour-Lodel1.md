@@ -47,24 +47,23 @@ Révision 23/10/2015 : ajout des spécifications pour l'utilisation de `<persNam
 ## Titre, sous-titre, surtitre, titres traduits
 
 Veiller à ce que chaque titre :
-- constitue un seul paragraphe, sans saut de ligne (<lb />) ;
-- soit affiché en minuscules sauf initiale ;
+- constitue un seul paragraphe, sans saut de ligne (<lb />) ;  
+- soit affiché en minuscules sauf initiale ;  
 - ne soit pas terminé par un point.
 
-### Xpath :
-
+_Xpath _:  
 - Titre
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='main']
+    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='main']  
 - Sous-titre
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='sub']
+    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='sub']  
 - Surtitre
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='sup']
+    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='sup']  
 - Titres traduits
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='alt' and @xml:lang]
+    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='alt' and @xml:lang]  
 - Pour les titres traduits, l'attribut "xml:lang" est obligatoire avec un valeur au format ISO 639-1.
 
-### Exemple :
-xml	
+_Exemple _:  
+```xml	
 [...]
 <teiHeader>
     <fileDesc>
@@ -75,7 +74,7 @@ xml
         <title type="alt" xml:lang="en">Other travelling salesmen live a life of luxury</title>
         <title type="alt" xml:lang="es">Las preocupaciones son mucho mayores</title>
 [...]
-
+```
 
 ### Auteurs, traducteurs, éditeurs scientifiques et leur description
 
@@ -89,30 +88,24 @@ Veillez à ce que les prénoms et noms soient affichés dans cet ordre et en min
 
 Il est indispensable d’utiliser toujours la même forme pour les noms d’auteurs. En particulier, prêter attention à la casse, et à l’orthographe des prénoms. Ex : Si deux documents d’un même auteur sont importés dans Lodel , l’auteur étant orthographié Jean-Paul Durand dans le premier document, et Jean Paul Durand (sans tiret) dans le second, Lodel les considérera comme deux auteurs différents, et créera deux entrées distinctes dans l’index des auteurs.
 
-- Xpath :
-
-    Auteur
+_Xpath_ :
+- Auteur
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:name
-
-    Traducteur
+- Traducteur
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor[@role='translator']/tei:name
-
-    Éditeur scientifique
+- Éditeur scientifique
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor[not(@role)]/tei:name
 
 ### Utilisation de la balise persName
 
-Xpath :
-
-    Auteur (prénom et nom)
+_Xpath_ :  
+- Auteur (prénom et nom)
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:persName/tei:forename
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:persName/tei:surname
-
-    Traducteur (prénom et nom)
+    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:persName/tei:surname  
+- Traducteur (prénom et nom)
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor[@role='translator']/tei:persName/tei:forename
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor[@role='translator']/tei:persName/tei:surname
-
-    Éditeur scientifique (prénom et nom)
+    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor[@role='translator']/tei:persName/tei:surname  
+- Éditeur scientifique (prénom et nom)
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor[not(@role)]/tei:persName/tei:forename
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor[not(@role)]/tei:persName/tei:surname
 
@@ -120,28 +113,22 @@ Xpath :
 
 Pour chacun de ces contributeurs, il est possible de donner une description. La description générale du contributeur est donnée dans la balise <affiliation>. Il est également possible d'utiliser d'autres balises pour préciser l'affiliation, la fonction, le courriel, le préfixe et le site web.
 
-Xpath :
-
-    Description d'auteur
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:affiliation/tei:s | /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor/tei:affiliation/tei:s
-
-    Affiliation
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:orgName/tei:s | /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor/tei:orgName/tei:s
-
-    Fonction
+_Xpath _:  
+- Description d'auteur
+    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:affiliation/tei:s | /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor/tei:affiliation/tei:s  
+- Affiliation
+    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:orgName/tei:s | /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor/tei:orgName/tei:s  
+- Fonction
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:roleName[@type='function']/tei:s | /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor/tei:roleName[@type='function']/tei:s
+- Préfixe
+    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:roleName[@type='honorific']/tei:s | /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor/tei:roleName[@type='honorific']/tei:s  
+- Courriel
+    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:email/tei:s | /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor/tei:email/tei:s  
+- Site web
+    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:ref | /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor/tei:ref  
 
-    Préfixe
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:roleName[@type='honorific']/tei:s | /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor/tei:roleName[@type='honorific']/tei:s
-
-    Courriel
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:email/tei:s | /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor/tei:email/tei:s
-
-    Site web
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:ref | /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor/tei:ref
-
-Exemple :
-xml
+_Exemple _:
+```xml
 [...]
 <titleStmt>
 [...]
@@ -180,28 +167,24 @@ xml
     </editor>
 </titleStmt>
 [...]
-
+```
 
 ### Index : Mots-clés, keywords... ; géographie ; chronologie ; thèmes
 
 Comme pour les noms d’auteurs, l’orthographe et la casse des entrées d’index doivent toujours être les mêmes afin d’éviter les doublons dans les index.
 
-**Xpath **:
-
-    Mots-clés, keywords, palabras claves...
+_Xpath_:  
+- Mots-clés, keywords, palabras claves...
     /tei:TEI/tei:teiHeader/tei:profileDesc/tei:textClass/tei:keywords[@scheme='keyword' and xml:lang]/tei:list/tei:item
-    Pour les keywords, l'attribut "xml:lang" est obligatoire avec un valeur au format ISO 639-1.
-
-    Index géographique
-    /tei:TEI/tei:teiHeader/tei:profileDesc/tei:textClass/tei:keywords[@scheme='geographical']/tei:list/tei:item
-
-    Index chronologique
-    /tei:TEI/tei:teiHeader/tei:profileDesc/tei:textClass/tei:keywords[@scheme='chronological']/tei:list/tei:item
-
-    Index thématique
+    Pour les keywords, l'attribut "xml:lang" est obligatoire avec un valeur au format ISO 639-1.  
+- Index géographique
+    /tei:TEI/tei:teiHeader/tei:profileDesc/tei:textClass/tei:keywords[@scheme='geographical']/tei:list/tei:item  
+- Index chronologique
+    /tei:TEI/tei:teiHeader/tei:profileDesc/tei:textClass/tei:keywords[@scheme='chronological']/tei:list/tei:item  
+- Index thématique
     /tei:TEI/tei:teiHeader/tei:profileDesc/tei:textClass/tei:keywords[@scheme='subject']/tei:list/tei:item
 
-**Exemple **:
+_Exemple_:
 ```xml
 <profileDesc>
 [...]
@@ -230,23 +213,21 @@ Comme pour les noms d’auteurs, l’orthographe et la casse des entrées d’in
 [...]
 ```
 
-### Dates de publication papier et électronique
+## Dates de publication papier et électronique
 
 On distingue la date de publication papier et la date de publication électronique d’un document.
 
 Si la date de publication électronique n’est pas indiquée dans le document, elle sera automatiquement renseignée par Lodel lors de l’importation du document et fixée au jour de l’importation du document. En cas de rechargement du document dans Lodel, si la date de publication électronique n’est pas indiquée dans le document elle sera fixée automatiquement au jour du rechargement du document. Afin de conserver une date de publication électronique stable, même en cas de rechargement du document, il est donc nécessaire de l’indiquer dans le document importé dans Lodel.
 
-**Xpath  **:
-
-    Date de publication électronique
+_Xpath_:  
+- Date de publication électronique
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:publicationStmt/tei:date
-    avec une date au format : JJ/MM/AAAA
-
-    Date de publication papier
+    avec une date au format : JJ/MM/AAAA  
+- Date de publication papier
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:sourceDesc/tei:biblFull/tei:publicationStmt/tei:date
-    avec une date au format : JJ/MM/AAAA
+    avec une date au format : JJ/MM/AAAA  
 
-**Exemple **:
+_Exemple_:
 ```xml
 <fileDesc>
 [...]
@@ -271,29 +252,24 @@ Pour les revues adhérant à Revues.org et utilisant la fonction de « barrière
 
 ## Autres métadonnées
 
-**Xpath **:
-
-    Langue
+_Xpath _:  
+- Langue
     /tei:TEI/tei:teiHeader/tei:profileDesc/tei:langUsage/tei:language
-    avec une valeur au format ISO 639-1
-
-    Pagination
+    avec une valeur au format ISO 639-1  
+- Pagination
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:sourceDesc/tei:biblFull/tei:publicationStmt/tei:idno[@type='pp']
-    La pagination papier d’un document peut être renseignée de différentes façons : en chiffres romains et petites capitales (V-XXV), en chiffres arabes (5-25).
-    Toutes les valeurs sont valides. On indique la pagination sans les mentions p. ou pp., celles-ci étant généralement pris en charge par la maquette.
-
-    Numéro du document
+    La pagination papier d’un document peut être renseignée de différentes façons : en chiffres romains et petites capitales (V-XXV), en chiffres arabes (5-25).  
+    Toutes les valeurs sont valides. On indique la pagination sans les mentions p. ou pp., celles-ci étant généralement pris en charge par la maquette.  
+- Numéro du document
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:publicationStmt/tei:idno[@type='documentnumber']
-    Il s’agit d’une information éditoriale qui peut être affichée dans la maquette dans la référence électronique du document. Le numéro de document peut être utilisé, par exemple, pour faciliter la citation des documents électroniques.
+    Il s’agit d’une information éditoriale qui peut être affichée dans la maquette dans la référence électronique du document. Le numéro de document peut être utilisé, par exemple, pour faciliter la citation des documents électroniques.  
+- Licence
+    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:publicationStmt/tei:availability  
+- Notice bibliographique du document
+    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:sourceDesc/tei:biblFull/tei:notesStmt/tei:note[@type='bibl']  
+    Il est possible d'indiquer ici la référence bibliographique de l'édition papier de ce document.  
 
-    Licence
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:publicationStmt/tei:availability
-
-    Notice bibliographique du document
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:sourceDesc/tei:biblFull/tei:notesStmt/tei:note[@type='bibl']
-    Il est possible d'indiquer ici la référence bibliographique de l'édition papier de ce document.
-
-**Exemple **:
+_Exemple_:
 ```xml
 <fileDesc>
 [...]
@@ -328,13 +304,12 @@ Pour les revues adhérant à Revues.org et utilisant la fonction de « barrière
 ## front
 ### Résumés
 
-**Xpath **:
+_Xpath_:  
+- Résumés
+    /tei:TEI/tei:text/tei:front/tei:div[@type='abstract' and @xml:lang]  
+    Comme pour les titres traduits, l'attribut "xml:lang" est obligatoire avec un valeur au format ISO 639-1.  
 
-    Résumés
-    /tei:TEI/tei:text/tei:front/tei:div[@type='abstract' and @xml:lang]
-    Comme pour les titres traduits, l'attribut "xml:lang" est obligatoire avec un valeur au format ISO 639-1.
-
-**Exemple **:
+_Exemple_:
 ```xml
 [...]
 <text>
@@ -365,21 +340,17 @@ Ces informations permettront un meilleur référencement et donneront la possibi
 
 Ces indications ne remplacent pas le titre du document. Il est nécessaire d’indiquer ce dernier, même s’il reprend les éléments indiqués par les styles « œuvre commentée ».
 
-**Xpath **:
+_Xpath_:  
+- Titre de l’œuvre commentée  
+    /tei:TEI/tei:text/tei:front/tei:div[@type='review']/tei:p[@rend='review-title']  
+- Auteur de l’œuvre commentée  
+    /tei:TEI/tei:text/tei:front/tei:div[@type='review']/tei:p[@rend='review-author']  
+- Notice bibliographique de l’œuvre commentée  
+    /tei:TEI/tei:text/tei:front/tei:div[@type='review']/tei:p[@rend='review-bibliography']  
+- Date de publication de l’œuvre commentée  
+    /tei:TEI/tei:text/tei:front/tei:div[@type='review']/tei:p[@rend='review-date']  
 
-    Titre de l’œuvre commentée
-    /tei:TEI/tei:text/tei:front/tei:div[@type='review']/tei:p[@rend='review-title']
-
-    Auteur de l’œuvre commentée
-    /tei:TEI/tei:text/tei:front/tei:div[@type='review']/tei:p[@rend='review-author']
-
-    Notice bibliographique de l’œuvre commentée
-    /tei:TEI/tei:text/tei:front/tei:div[@type='review']/tei:p[@rend='review-bibliography']
-
-    Date de publication de l’œuvre commentée
-    /tei:TEI/tei:text/tei:front/tei:div[@type='review']/tei:p[@rend='review-date']
-
-**Exemple **:
+_Exemple_:
 ```xml
 [...]
 <text>
@@ -396,24 +367,19 @@ Ces indications ne remplacent pas le titre du document. Il est nécessaire d’i
 
 ### Note de l’auteur, note de la rédaction, erratum, remerciements
 
-### Xpath :
-
-    Note de l’auteur
-    /tei:TEI/tei:text/tei:front/tei:note[@resp='author']/tei:p
-
-    Note de la rédaction
-    /tei:TEI/tei:text/tei:front/tei:note[@resp='editor']/tei:p
-
-    Erratum
-    /tei:TEI/tei:text/tei:front/tei:div[@type='correction']/tei:p
-
-    Dédicace
-    /tei:TEI/tei:text/tei:front/tei:div[@type='dedication']/tei:p
-
-    Remerciements
-    /tei:TEI/tei:text/tei:front/tei:div[@type='ack']/tei:p
-
-### Exemple :
+_Xpath _:  
+- Note de l’auteur  
+    /tei:TEI/tei:text/tei:front/tei:note[@resp='author']/tei:p  
+- Note de la rédaction  
+    /tei:TEI/tei:text/tei:front/tei:note[@resp='editor']/tei:p  
+- Erratum  
+    /tei:TEI/tei:text/tei:front/tei:div[@type='correction']/tei:p  
+- Dédicace  
+    /tei:TEI/tei:text/tei:front/tei:div[@type='dedication']/tei:p  
+- Remerciements  
+    /tei:TEI/tei:text/tei:front/tei:div[@type='ack']/tei:p  
+ 
+_Exemple _:
 ```xml
 [...]
 <text>
