@@ -9,38 +9,32 @@ Vous trouverez aussi cette documentation dans sa version TEI : Styler-en-XML-pou
 
 **Errata**
 
-Révision 27/04/2015 : correction de la documentation pour les épigraphes. Contrairement à ce qui était indiqué jusqu'à cette date les épigraphes doivent figurer dans le <body>, pas dans le <front>.
+Révision 27/04/2015 : correction de la documentation pour les épigraphes. Contrairement à ce qui était indiqué jusqu'à cette date les épigraphes doivent figurer dans le `<body>`, pas dans le `<front>`.
 
 Révision 28/04/2015 : ajout des spécifications pour les exemples de linguistiques.
 
-Révision 23/10/2015 : ajout des spécifications pour l'utilisation de <persName>
+Révision 23/10/2015 : ajout des spécifications pour l'utilisation de `<persName>`
 
 
 # teiHeader
 ## Titre, sous-titre, surtitre, titres traduits
 
 Veiller à ce que chaque titre :
-
-    constitue un seul paragraphe, sans saut de ligne (<lb />) ;
-
-    soit affiché en minuscules sauf initiale ;
-
-    ne soit pas terminé par un point.
+- constitue un seul paragraphe, sans saut de ligne (<lb />) ;
+- soit affiché en minuscules sauf initiale ;
+- ne soit pas terminé par un point.
 
 ### Xpath :
 
-    Titre
+- Titre
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='main']
-
-    Sous-titre
+- Sous-titre
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='sub']
-
-    Surtitre
+- Surtitre
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='sup']
-
-    Titres traduits
+- Titres traduits
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='alt' and @xml:lang]
-    Pout les titres traduits, l'attribut "xml:lang" est obligatoire avec un valeur au format ISO 639-1.
+- Pour les titres traduits, l'attribut "xml:lang" est obligatoire avec un valeur au format ISO 639-1.
 
 ### Exemple :
 xml	
@@ -60,9 +54,9 @@ xml
 
 Il est bien-sûr possible d'indiquer plusieurs auteurs, traducteurs et éditeurs scientifiques pour le document.
 
-2 possibilités d'encodage pour les noms de personnes : <name> ou <persName>
+2 possibilités d'encodage pour les noms de personnes : `<name>` ou `<persName>`
   
-### Utilisation de <name>
+### Utilisation de la balise name
 
 Veillez à ce que les prénoms et noms soient affichés dans cet ordre et en minuscule sauf initiale. Cet ordre est important car Lodel va en déduire le prénom (premier mot) et le nom (deuxième mot) au moment de l’importation. En cas de nom composé, il faut utiliser des espaces insécables (http://fr.wikipedia.org/​wiki/​Espace_ins%C3%A9cable) entre les différentes parties du nom composé. De cette manière Lodel distinguera correctement prénoms et noms. Cette recommandation n'est pas nécessaire pour les prénoms composés.
 
@@ -79,7 +73,7 @@ Il est indispensable d’utiliser toujours la même forme pour les noms d’aute
     Éditeur scientifique
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor[not(@role)]/tei:name
 
-### Utilisation de <persName>
+### Utilisation de la balise persName
 
 Xpath :
 
