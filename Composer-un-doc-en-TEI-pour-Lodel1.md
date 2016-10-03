@@ -6,7 +6,7 @@ Révision 27/04/2015 : correction de la documentation pour les épigraphes. Cont
 
 Révision 28/04/2015 : ajout des spécifications pour les exemples de linguistiques.
 
-Révision 23/10/2015 : ajout des spécifications pour l'utilisation de <persName>
+Révision 23/10/2015 : ajout des spécifications pour l'utilisation de `<persName>`
 Signaler ce document
 
 Ce document présente les spécifications pour le balisage XML de documents en vue de leur importation dans Lodel 1.0. Les Xpath proposés ici sont définis dans le modèle éditorial de OpenEdition. Un document TEI d'exemple est disponible en annexe : Lorem-ipsum-Lodel1.0.xml. Vous trouverez aussi cette documentation dans sa version TEI : Styler-en-XML-pour-lodel-1.0.xml
