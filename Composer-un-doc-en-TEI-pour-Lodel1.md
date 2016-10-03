@@ -1,4 +1,8 @@
-Ce document présente les spécifications pour le balisage XML de documents en vue de leur importation dans Lodel 1.0. Les Xpath proposés ici sont définis dans le modèle éditorial de OpenEdition.
+Ce document présente les spécifications pour le balisage XML de documents en vue de leur importation dans Lodel 1.0. Les Xpath proposés ici sont définis dans le modèle éditorial de OpenEdition.  
+Le schéma XML W3C pour l'encodage TEI Openedition est disponible à l'adresse http://www.lodel.org/​ns/​.   
+La documentation technique du schéma est consultatble à l'adresse http://www.lodel.org/​715  
+Un document TEI d'exemple est disponible en annexe : Lorem-ipsum-Lodel1.0.xml.  
+Vous trouverez aussi cette documentation dans sa version TEI : Styler-en-XML-pour-lodel-1.0.xml  
 
 **Errata**
 
@@ -7,11 +11,7 @@ Révision 27/04/2015 : correction de la documentation pour les épigraphes. Cont
 Révision 28/04/2015 : ajout des spécifications pour les exemples de linguistiques.
 
 Révision 23/10/2015 : ajout des spécifications pour l'utilisation de `<persName>`
-Signaler ce document
 
-Ce document présente les spécifications pour le balisage XML de documents en vue de leur importation dans Lodel 1.0. Les Xpath proposés ici sont définis dans le modèle éditorial de OpenEdition. Un document TEI d'exemple est disponible en annexe : Lorem-ipsum-Lodel1.0.xml. Vous trouverez aussi cette documentation dans sa version TEI : Styler-en-XML-pour-lodel-1.0.xml
-
-Le schéma XML W3C pour l'encodage TEI Openedition est disponible à l'adresse http://www.lodel.org/​ns/​. La documentation technique du schéma est consultatble à l'adresse http://www.lodel.org/​715
 
 # teiHeader
 ## Titre, sous-titre, surtitre, titres traduits
