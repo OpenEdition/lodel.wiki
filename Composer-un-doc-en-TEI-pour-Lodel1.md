@@ -1,8 +1,8 @@
 Ce document présente les spécifications pour le balisage XML de documents en vue de leur importation dans Lodel 1.0. Les Xpath proposés ici sont définis dans le modèle éditorial de OpenEdition.  
 Le schéma XML W3C pour l'encodage TEI Openedition est disponible à l'adresse http://www.lodel.org/​ns/​.   
 La documentation technique du schéma est consultatble à l'adresse http://www.lodel.org/​715  
-Un document TEI d'exemple est disponible en annexe : Lorem-ipsum-Lodel1.0.xml.  
-Vous trouverez aussi cette documentation dans sa version TEI : Styler-en-XML-pour-lodel-1.0.xml
+Un document TEI d'exemple est disponible en annexe : [Lorem-ipsum-Lodel1.0.xml](http://lodel.org/704?file=1).  
+Vous trouverez aussi cette documentation dans sa version TEI : [Styler-en-XML-pour-lodel-1.0.xml](http://lodel.org/705?file=1)
 
 **Errata**
 
