@@ -462,7 +462,7 @@ Curabitur ullamcorper ultricies nisi<note place="foot" n="4">
 [...]
 ```
 
-_Résultat_:
+_Résultat HTML_:
 
 Curabitur ullamcorper ultricies nisi&lt;note place="foot" n="4"&gt;
 	&lt;p&gt;Nulla consequat massa quis enim.&lt;/p&gt;
@@ -508,7 +508,7 @@ _Exemple_ :
         </div>
 [...]
 ```
-_Résultat_ :
+_Résultat HTML_ :
 
 Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.
 
@@ -567,7 +567,7 @@ _Exemple_ :
 [...]
 ```
 
-_Résultat_ :  
+_Résultat HTML_ :  
 
     Citation : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel.  
 
@@ -632,7 +632,7 @@ _Exemple_ :
 [...]
 ```
 
-_Résultat_ :
+_Résultat HTML_ :
 
     Fusce fermentum.
         Nullam cursus lacinia erat.
@@ -753,7 +753,7 @@ _Exemple_ :
 [...]
 ```
 
-_Résultat_ :
+_Résultat HTML_ :
 
 Lots
 	
@@ -835,7 +835,7 @@ _Exemple_ :
 [...]
 ```
 
-_Résultat_ :
+_Résultat HTML_ :
 
 OpenEdition : portail de ressources électroniques en sciences humaines et sociales
 
@@ -891,7 +891,7 @@ _Exemple_ :
     </code>
 </p>
 
-_Résultat_ :
+_Résultat HTML_ :
 [...]
 <ref target="http://www.openedition.org/​">
     OpenEdition : portail de ressources électroniques en sciences humaines et sociales
@@ -940,7 +940,7 @@ _Exemple simple_ :
 [...]
 ```
 
-_Résultat_ :
+_Résultat HTML_ :
 01 	quand vous dites vous êtes allé donner un cours (H4 / I++) 	en fait (H3 / I=)
   	when you say you went to give a class 	in fact
   	My bibliographic reference
@@ -979,7 +979,7 @@ _Exemples imbriqués (sous-exemples)_ :
 [...]
 ```
 
-_Résultat_ :
+_Résultat HTML_ :
 1 	
 a 	quand vous dites vous êtes allé donner un cours (H4 / I++) 	en fait (H3 / I=)
   	when you say you went to give a class 	in fact
