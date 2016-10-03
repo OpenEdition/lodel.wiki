@@ -2,7 +2,7 @@
 Le modèle de document pour OpenOffice ou LibreOffice est disponible sur le dépôt GitHub dans la branche suivante : <https://github.com/OpenEdition/lodel/tree/model-libreoffice>  
 Des versions taguées sont également disponible dans le dépôt GitHub : model-libreoffice-vXX.  
 La dernière version est disponible en téléchargement à l'adresse suivante : 
-https://github.com/OpenEdition/lodel/archive/model-word-v3.1.5.zip  
+https://github.com/OpenEdition/lodel/archive/model-libreoffice-v1.0.zip  
 
 Ce modèle permet d’appliquer les styles déclarés dans le modèle éditorial distribué avec la version 0.8, 0.9 et 1.0 de Lodel. Il fonctionne sous OpenOffice 3.x et LibreOffice 3.x.
 
