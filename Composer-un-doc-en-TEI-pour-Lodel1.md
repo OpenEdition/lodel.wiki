@@ -4,16 +4,43 @@ La documentation technique du schéma est consultatble à l'adresse http://www.l
 Un document TEI d'exemple est disponible en annexe : Lorem-ipsum-Lodel1.0.xml.  
 Vous trouverez aussi cette documentation dans sa version TEI : Styler-en-XML-pour-lodel-1.0.xml
 
-**Sommaire**  
-[teiHeader](#teiheader)   
-
 **Errata**
 
 Révision 27/04/2015 : correction de la documentation pour les épigraphes. Contrairement à ce qui était indiqué jusqu'à cette date les épigraphes doivent figurer dans le `<body>`, pas dans le `<front>`.
 
-Révision 28/04/2015 : ajout des spécifications pour les exemples de linguistiques.
+Révision 28/04/2015 : ajout des spécifications pour les exemples de linguistiques.  
 
-Révision 23/10/2015 : ajout des spécifications pour l'utilisation de `<persName>`
+Révision 23/10/2015 : ajout des spécifications pour l'utilisation de `<persName>`  
+
+**Sommaire**  
+[teiHeader](#teiheader)
+[Titre, sous-titre, surtitre, titres traduits](#titre-sous-titre-surtitre-titres-traduits)
+[Auteurs, traducteurs, éditeurs scientifiques et leur description](#auteurs-traducteurs-%C3%A9diteurs-scientifiques-et-leur-description)
+[Utilisation de <name>](#utilisation-de-la-balise-name)
+[Utilisation de <persName>](#utilisation-de-la-balise-persname)
+[Description des contributeurs](#description-des-contributeurs)
+[Index : Mots-clés, keywords... ; géographie ; chronologie ; thèmes](#index--mots-cl%C3%A9s-keywords--g%C3%A9ographie--chronologie--th%C3%A8mes)
+[Dates de publication papier et électronique](#index--mots-cl%C3%A9s-keywords--g%C3%A9ographie--chronologie--th%C3%A8mes)
+[Date de publication électronique et barrière mobile](#date-de-publication-%C3%A9lectronique-et-barri%C3%A8re-mobile)
+[Autres métadonnées](#autres-m%C3%A9tadonn%C3%A9es)
+[text](#text)
+[front](#text)
+[Résumés](#r%C3%A9sum%C3%A9s)
+[Notes de lecture et comptes rendus d’ouvrages](#notes-de-lecture-et-comptes-rendus-douvrages)
+[Note de l’auteur, note de la rédaction, erratum, remerciements](#note-de-lauteur-note-de-la-r%C3%A9daction-erratum-remerciements)
+[body](#body)
+[Structure du texte et intertitres](#structure-du-texte-et-intertitres)
+[Notes de bas de page et notes de fin](#notes-de-bas-de-page-et-notes-de-fin)
+[Mises en forme du texte : balises <hi>, attributs rend et rendition](#mises-en-forme-du-texte--balises--attributs-rend-et-rendition)
+[Citations et styles de paragraphe (question, réponse, paragraphe sans retrait, encadré, épigraphe)](#citations-et-styles-de-paragraphe-question-r%C3%A9ponse-paragraphe-sans-retrait-encadr%C3%A9-%C3%A9pigraphe)
+[Listes](#listes)
+[Tableaux](#tableaux)
+[Liens hypertextes](#liens-hypertextes)
+[Illustrations](#illustrations)
+[Code](#code)
+[Exemples de linguistique](#exemples-de-linguistique)
+[Bibliographie](#bibliographie)
+[Annexes](#annexes)   
 
 
 # teiHeader
