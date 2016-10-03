@@ -2,7 +2,10 @@ Ce document présente les spécifications pour le balisage XML de documents en v
 Le schéma XML W3C pour l'encodage TEI Openedition est disponible à l'adresse http://www.lodel.org/​ns/​.   
 La documentation technique du schéma est consultatble à l'adresse http://www.lodel.org/​715  
 Un document TEI d'exemple est disponible en annexe : Lorem-ipsum-Lodel1.0.xml.  
-Vous trouverez aussi cette documentation dans sa version TEI : Styler-en-XML-pour-lodel-1.0.xml  
+Vous trouverez aussi cette documentation dans sa version TEI : Styler-en-XML-pour-lodel-1.0.xml
+
+Sommaire
+[teiHeader](###teiHeader)  
 
 **Errata**
 
