@@ -2,7 +2,7 @@ Ce document présente les spécifications pour le balisage XML de documents en v
 
 **Errata**
 
-Révision 27/04/2015 : correction de la documentation pour les épigraphes. Contrairement à ce qui était indiqué jusqu'à cette date les épigraphes doivent figurer dans le <body>, pas dans le <front>.
+Révision 27/04/2015 : correction de la documentation pour les épigraphes. Contrairement à ce qui était indiqué jusqu'à cette date les épigraphes doivent figurer dans le `<body>`, pas dans le `<front>`.
 
 Révision 28/04/2015 : ajout des spécifications pour les exemples de linguistiques.
 
