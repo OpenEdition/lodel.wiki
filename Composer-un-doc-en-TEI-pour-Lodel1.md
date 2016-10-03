@@ -1079,9 +1079,3 @@ _Exemple_:
 [...]
 </back>
 ```
-
-
-# Documents annexes
-
-    Lorem Ipsum pour Lodel 1.0 : un exemple de fichier TEI (application/xml – 45k)
-    Composer un document en TEI pour Lodel 1.0, version TEI (application/xml – 56k)
