@@ -4,8 +4,8 @@ La documentation technique du schéma est consultatble à l'adresse http://www.l
 Un document TEI d'exemple est disponible en annexe : Lorem-ipsum-Lodel1.0.xml.  
 Vous trouverez aussi cette documentation dans sa version TEI : Styler-en-XML-pour-lodel-1.0.xml
 
-Sommaire  
-[teiHeader](#teiHeader)   
+**Sommaire**  
+[teiHeader](#teiheader)   
 
 **Errata**
 
