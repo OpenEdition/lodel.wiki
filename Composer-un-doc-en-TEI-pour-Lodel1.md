@@ -40,17 +40,17 @@ Veiller à ce que chaque titre :
     Pout les titres traduits, l'attribut "xml:lang" est obligatoire avec un valeur au format ISO 639-1.
 
 ### Exemple :
-```	
-`[...]`
-`<teiHeader>`
-    `<fileDesc>`
-      `<titleStmt>`
-        `<title type="sup">Dolor sit amet</title>`
-        `<title type="main">Lorem ipsum pour Opentext</title>`
-        `<title type="sub">Basé sur le modèle éditorial pour Lodel de OpenEdition</title>`
-        `<title type="alt" xml:lang="en">Other travelling salesmen live a life of luxury</title>`
-        `<title type="alt" xml:lang="es">Las preocupaciones son mucho mayores</title>`
-`[...]`
+```xml	
+[...]
+<teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="sup">Dolor sit amet</title>
+        <title type="main">Lorem ipsum pour Opentext</title>
+        <title type="sub">Basé sur le modèle éditorial pour Lodel de OpenEdition</title>
+        <title type="alt" xml:lang="en">Other travelling salesmen live a life of luxury</title>
+        <title type="alt" xml:lang="es">Las preocupaciones son mucho mayores</title>
+[...]
 ```
 
 ### Auteurs, traducteurs, éditeurs scientifiques et leur description
