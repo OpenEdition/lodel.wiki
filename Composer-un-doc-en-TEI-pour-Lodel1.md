@@ -31,7 +31,7 @@ Révision 23/10/2015 : ajout des spécifications pour l'utilisation de `<persNam
 [II.2. body](#body)  
 [Structure du texte et intertitres](#structure-du-texte-et-intertitres)  
 [Notes de bas de page et notes de fin](#notes-de-bas-de-page-et-notes-de-fin)  
-[Mises en forme du texte : balises <hi>, attributs rend et rendition](#mises-en-forme-du-texte--balises--attributs-rend-et-rendition)  
+[Mises en forme du texte : balises <hi>, attributs rend et rendition](#mises-en-forme-du-texte--balises-hi-attributs-rend-et-rendition)  
 [Citations et styles de paragraphe (question, réponse, paragraphe sans retrait, encadré, épigraphe)  ](#citations-et-styles-de-paragraphe-question-r%C3%A9ponse-paragraphe-sans-retrait-encadr%C3%A9-%C3%A9pigraphe)  
 [Listes](#listes)  
 [Tableaux](#tableaux)  
@@ -472,7 +472,7 @@ _Résultat HTML_:
                   <p class="texte"><strong>Exemple :</strong></p>
                   <p class="paragraphesansretrait"></p>
 
-### Mises en forme du texte : balises <hi>, attributs rend et rendition
+### Mises en forme du texte : balises hi, attributs rend et rendition
 
 Pour appliquer des mises en forme du texte, il est possible d’utiliser la balise <hi> avec un attribut rend ayant pour valeur : italic, bold, sup, sub, uppercase, smallcaps, underline
 
