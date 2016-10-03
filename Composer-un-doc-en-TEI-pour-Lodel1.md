@@ -6,11 +6,11 @@ Vous trouverez aussi cette documentation dans sa version TEI : Styler-en-XML-pou
 
 **Errata**
 
-Révision 27/04/2015 : correction de la documentation pour les épigraphes. Contrairement à ce qui était indiqué jusqu'à cette date les épigraphes doivent figurer dans le `<body>`, pas dans le `<front>`.
+Révision 27/04/2015 : correction de la documentation pour les épigraphes. Contrairement à ce qui était indiqué jusqu'à cette date les épigraphes doivent figurer dans le <body>, pas dans le <front>.
 
 Révision 28/04/2015 : ajout des spécifications pour les exemples de linguistiques.
 
-Révision 23/10/2015 : ajout des spécifications pour l'utilisation de `<persName>`
+Révision 23/10/2015 : ajout des spécifications pour l'utilisation de <persName>
 
 
 # teiHeader
@@ -40,7 +40,7 @@ Veiller à ce que chaque titre :
     Pout les titres traduits, l'attribut "xml:lang" est obligatoire avec un valeur au format ISO 639-1.
 
 ### Exemple :
-```xml	
+xml	
 [...]
 <teiHeader>
     <fileDesc>
@@ -51,7 +51,7 @@ Veiller à ce que chaque titre :
         <title type="alt" xml:lang="en">Other travelling salesmen live a life of luxury</title>
         <title type="alt" xml:lang="es">Las preocupaciones son mucho mayores</title>
 [...]
-```
+
 
 ### Auteurs, traducteurs, éditeurs scientifiques et leur description
 
@@ -117,44 +117,46 @@ Xpath :
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:ref | /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor/tei:ref
 
 Exemple :
-`[...]`
-`<titleStmt>`
-`[...]`
-    `<author>`
-        `<name>Marin Dacos</name>`
-        `<affiliation>`
-            `Directeur du Cléo (Centre pour l'édition électronique ouverte)`
-        `</affiliation>`
-        `<roleName type="function">`
-            `<s>Directeur</s>`
-        `</roleName>`
-        `<orgName>`
-            `<s>Cléo</s>`
-        `</orgName>`
-        `<email>`
-            `<s>contact@openedition.org</s>`
-        `</email>`
-        `<ref target="http://www.openedition.org" type="website">http://www.openedition.org</​ref>`
-        `<roleName type="honorific">`
-            `<s>M.</s>`
-        `</roleName>`
-    `</author>`
-    `<editor role="translator">`
-        `<persName>`
-            `<forename>Jean-François</forename>`
-            `<surname>Rivière</surname>`
-        `</persName>`
-        `<affiliation>Chargé d'édition au Cléo</affiliation>`
-    `</editor>`
-    `<editor>`
-        `<persName>`
-            `<forename>Nahuel</forename>`
-            `<surname>Angelinetti</surname>`
-        `</persName>`
-        `<affiliation>Développeur au Cléo</affiliation>`
-    `</editor>`
-`</titleStmt>`
-`[...]`
+xml
+[...]
+<titleStmt>
+[...]
+    <author>
+        <name>Marin Dacos</name>
+        <affiliation>
+            Directeur du Cléo (Centre pour l'édition électronique ouverte)
+        </affiliation>
+        <roleName type="function">
+            <s>Directeur</s>
+        </roleName>
+        <orgName>
+            <s>Cléo</s>
+        </orgName>
+        <email>
+            <s>contact@openedition.org</s>
+        </email>
+        <ref target="http://www.openedition.org" type="website">http://www.openedition.org</​ref>
+        <roleName type="honorific">
+            <s>M.</s>
+        </roleName>
+    </author>
+    <editor role="translator">
+        <persName>
+            <forename>Jean-François</forename>
+            <surname>Rivière</surname>
+        </persName>
+        <affiliation>Chargé d'édition au Cléo</affiliation>
+    </editor>
+    <editor>
+        <persName>
+            <forename>Nahuel</forename>
+            <surname>Angelinetti</surname>
+        </persName>
+        <affiliation>Développeur au Cléo</affiliation>
+    </editor>
+</titleStmt>
+[...]
+
 
 ### Index : Mots-clés, keywords... ; géographie ; chronologie ; thèmes
 
@@ -176,31 +178,33 @@ Comme pour les noms d’auteurs, l’orthographe et la casse des entrées d’in
     /tei:TEI/tei:teiHeader/tei:profileDesc/tei:textClass/tei:keywords[@scheme='subject']/tei:list/tei:item
 
 **Exemple **:
-`<profileDesc>`
-`[...]`
-    `<textClass>`
-        `<keywords scheme="keyword" xml:lang="fr">`
-            `<list>`
-                `<item>aenean</item>`
-                `<item>commodo</item>`
-                `<item>ligula</item>`
-                `<item>eget</item>`
-                `<item>dolor</item>`
-            `</list>`
-        `</keywords>`
-        `<keywords scheme="chronological">`
-            `<list>`
-                `<item>XXIe siecle</item>`
-            `</list>`
-        `</keywords>`
-        `<keywords scheme="geographical">`
-            `<list>`
-                `<item>France</item>`
-                `<item>Ile de France</item>`
-                `<item>Paris</item>`
-            `</list>`
-        `</keywords>`
-`[...]`
+```xml
+<profileDesc>
+[...]
+    <textClass>
+        <keywords scheme="keyword" xml:lang="fr">
+            <list>
+                <item>aenean</item>
+                <item>commodo</item>
+                <item>ligula</item>
+                <item>eget</item>
+                <item>dolor</item>
+            </list>
+        </keywords>
+        <keywords scheme="chronological">
+            <list>
+                <item>XXIe siecle</item>
+            </list>
+        </keywords>
+        <keywords scheme="geographical">
+            <list>
+                <item>France</item>
+                <item>Ile de France</item>
+                <item>Paris</item>
+            </list>
+        </keywords>
+[...]
+```
 
 ### Dates de publication papier et électronique
 
@@ -219,21 +223,23 @@ Si la date de publication électronique n’est pas indiquée dans le document, 
     avec une date au format : JJ/MM/AAAA
 
 **Exemple **:
-`<fileDesc>`
-`[...]`
-    `<publicationStmt>`
-        `<date>01/07/2010</date> <!--date de publication électronique-->`
-`[...]`
-    `</publicationStmt>`
-    `<sourceDesc>`
-        `<biblFull>`
-            `<publicationStmt>`
-                `<date>01/07/2008</date> <!--date de publication papier-->`
-            `</publicationStmt>`
-`[...]`
-        `</biblFull>`
-    `</sourceDesc>`
-`[...]`
+```xml
+<fileDesc>
+[...]
+    <publicationStmt>
+        <date>01/07/2010</date> <!--date de publication électronique-->
+[...]
+    </publicationStmt>
+    <sourceDesc>
+        <biblFull>
+            <publicationStmt>
+                <date>01/07/2008</date> <!--date de publication papier-->
+            </publicationStmt>
+[...]
+        </biblFull>
+    </sourceDesc>
+[...]
+```
 
 - Date de publication électronique et « barrière mobile »
 
@@ -264,33 +270,35 @@ Pour les revues adhérant à Revues.org et utilisant la fonction de « barrière
     Il est possible d'indiquer ici la référence bibliographique de l'édition papier de ce document.
 
 **Exemple **:
-`<fileDesc>`
-`[...]`
-    `<publicationStmt>`
-        `<date>01/07/2010</date>`
-        `<availability>`
-            `Creative Commons Attribution-NoDerivs 3.0 Unported License`
-        `</availability>`
-        `<idno type="documentnumber">25</idno>`
-    `</publicationStmt>`
-    `<sourceDesc>`
-        `<biblFull>`
-            `<publicationStmt>`
-                `<date>01/07/2008</date>`
-                `<idno type="pp">10-27</idno>`
-            `</publicationStmt>`
-            `<notesStmt>`
-                `<note type="bibl">Référence bibliographique de l'édition papier de cet article.</note>`
-            `</notesStmt>`
-        `</biblFull>`
-    `</sourceDesc>`
-`</fileDesc>`
-`[...]`
-`<profileDesc>`
-    `<langUsage>`
-        `<language>fr</language>`
-    `</langUsage>`
-`[...]`
+```xml
+<fileDesc>
+[...]
+    <publicationStmt>
+        <date>01/07/2010</date>
+        <availability>
+            Creative Commons Attribution-NoDerivs 3.0 Unported License
+        </availability>
+        <idno type="documentnumber">25</idno>
+    </publicationStmt>
+    <sourceDesc>
+        <biblFull>
+            <publicationStmt>
+                <date>01/07/2008</date>
+                <idno type="pp">10-27</idno>
+            </publicationStmt>
+            <notesStmt>
+                <note type="bibl">Référence bibliographique de l'édition papier de cet article.</note>
+            </notesStmt>
+        </biblFull>
+    </sourceDesc>
+</fileDesc>
+[...]
+<profileDesc>
+    <langUsage>
+        <language>fr</language>
+    </langUsage>
+[...]
+```
 
 # text
 ## front
@@ -303,21 +311,23 @@ Pour les revues adhérant à Revues.org et utilisant la fonction de « barrière
     Comme pour les titres traduits, l'attribut "xml:lang" est obligatoire avec un valeur au format ISO 639-1.
 
 **Exemple **:
-`[...]`
-`<text>`
-    `<front>`
-`[...]`
-        `<div type="abstract" xml:lang="fr">`
-            `<p>Il était sur le dos, un dos aussi dur qu’une carapace, et, en relevant un peu la tête, il vit, bombé, brun, cloisonné par des arceaux plus rigides, son abdomen sur le haut duquel la couverture, prête à glisser tout à fait, ne tenait plus qu’à peine. Ses nombreuses pattes, lamentablement grêles par comparaison avec la corpulence qu’il avait par ailleurs, grouillaient désespérément sous ses yeux. « Qu’est-ce qui m’est arrivé ? » pensa-t-il.</p>`
-            `<p>Ce n’était pas un rêve. [...]</p>`
-        `</div>`
-        `<div type="abstract" xml:lang="en">`
-            `<p>"Oh, God", he thought, "what a strenuous career it is that I've chosen! Travelling day in and day out. Doing business like this takes much more effort than doing your own business at home, and on top of that there's the curse of travelling, worries about making train connections, bad and irregular food, contact with different people all the time so that you can never get to know anyone or become friendly with them. It can all go to Hell! "He felt a slight itch up on his belly; pushed himself slowly up on his back towards the headboard so that he could lift his head better; found where the itch was, and saw that it was covered with lots of little white spots which he didn't know what to make of; and when he tried to feel the place with one of his legs he drew it quickly back because as soon as he touched it he was overcome by a cold shudder. He slid back into his former position. "Getting up early all the time", he thought, "it makes you stupid. You've got to get enough sleep. Other travelling salesmen live a life of luxury. For instance, whenever I go back to the guest house during the morning to copy out the contract, these gentlemen are always still sitting there eating their breakfasts. I ought to just try that with my boss; I'd get kicked out on the spot. But who knows, maybe that would be the best thing for me. If I didn't have my parents to think about I'd have given in my notice a long time ago, I'd have gone up to the boss and told him just what I think, tell him everything I would, let him know just what I feel. He'd fall right off his desk! And it's a funny sort of business to be sitting up there at your desk, talking down at your subordinates from up there, especially when you have to go right up close because the boss is hard of hearing. Well, there's still some hope; once I've got the money together to pay off my parents' debt to him - another five or six years I suppose - that's definitely what I'll do. That's when I'll make the big change.</p>`
-        `</div>`
-        `<div type="abstract" xml:lang="es">`
-            `<p>Las preocupaciones son mucho mayores cuando se trabaja fuera, por no hablar de las molestias propias de los viajes: estar pendiente de los enlaces de los trenes; la comida mala, irregular; relaciones que cambian constantemente, que nunca llegan a ser verdaderamente cordiales, y en las que no tienen cabida los sentimientos. amsa era viajante de comercio-, y de la pared colgaba una estampa recientemente recortada de una revista ilustrada y puesta en un marco dorado.</p>`
-        `</div>`
-`[...]`
+```xml
+[...]
+<text>
+    <front>
+[...]
+        <div type="abstract" xml:lang="fr">
+            <p>Il était sur le dos, un dos aussi dur qu’une carapace, et, en relevant un peu la tête, il vit, bombé, brun, cloisonné par des arceaux plus rigides, son abdomen sur le haut duquel la couverture, prête à glisser tout à fait, ne tenait plus qu’à peine. Ses nombreuses pattes, lamentablement grêles par comparaison avec la corpulence qu’il avait par ailleurs, grouillaient désespérément sous ses yeux. « Qu’est-ce qui m’est arrivé ? » pensa-t-il.</p>
+            <p>Ce n’était pas un rêve. [...]</p>
+        </div>
+        <div type="abstract" xml:lang="en">
+            <p>"Oh, God", he thought, "what a strenuous career it is that I've chosen! Travelling day in and day out. Doing business like this takes much more effort than doing your own business at home, and on top of that there's the curse of travelling, worries about making train connections, bad and irregular food, contact with different people all the time so that you can never get to know anyone or become friendly with them. It can all go to Hell! "He felt a slight itch up on his belly; pushed himself slowly up on his back towards the headboard so that he could lift his head better; found where the itch was, and saw that it was covered with lots of little white spots which he didn't know what to make of; and when he tried to feel the place with one of his legs he drew it quickly back because as soon as he touched it he was overcome by a cold shudder. He slid back into his former position. "Getting up early all the time", he thought, "it makes you stupid. You've got to get enough sleep. Other travelling salesmen live a life of luxury. For instance, whenever I go back to the guest house during the morning to copy out the contract, these gentlemen are always still sitting there eating their breakfasts. I ought to just try that with my boss; I'd get kicked out on the spot. But who knows, maybe that would be the best thing for me. If I didn't have my parents to think about I'd have given in my notice a long time ago, I'd have gone up to the boss and told him just what I think, tell him everything I would, let him know just what I feel. He'd fall right off his desk! And it's a funny sort of business to be sitting up there at your desk, talking down at your subordinates from up there, especially when you have to go right up close because the boss is hard of hearing. Well, there's still some hope; once I've got the money together to pay off my parents' debt to him - another five or six years I suppose - that's definitely what I'll do. That's when I'll make the big change.</p>
+        </div>
+        <div type="abstract" xml:lang="es">
+            <p>Las preocupaciones son mucho mayores cuando se trabaja fuera, por no hablar de las molestias propias de los viajes: estar pendiente de los enlaces de los trenes; la comida mala, irregular; relaciones que cambian constantemente, que nunca llegan a ser verdaderamente cordiales, y en las que no tienen cabida los sentimientos. amsa era viajante de comercio-, y de la pared colgaba una estampa recientemente recortada de una revista ilustrada y puesta en un marco dorado.</p>
+        </div>
+[...]
+```
 
 ### Notes de lecture et comptes rendus d’ouvrages
 
@@ -346,17 +356,19 @@ Ces indications ne remplacent pas le titre du document. Il est nécessaire d’i
     /tei:TEI/tei:text/tei:front/tei:div[@type='review']/tei:p[@rend='review-date']
 
 **Exemple **:
-`[...]`
-`<text>`
-    `<front>`
-`[...]`
-        `<div type="review">`
-            `<p rend="review-title">La métamorphose</p>`
-            `<p rend="review-author">Franz Kafka</p>`
-            `<p rend="review-bibliography">Franz Kafka, <hi rend="italic">La métaporphose</hi> [1938] , trad. de l'allemand par Alexandre Vialatte, 224 pages, 140 x 205 mm. Collection Du monde entier, Gallimard-nouv. ISBN 2070235157.</p>`
-            `<p rend="review-date">1938</p>`
-        `</div>`
-`[...]`
+```xml
+[...]
+<text>
+    <front>
+[...]
+        <div type="review">
+            <p rend="review-title">La métamorphose</p>
+            <p rend="review-author">Franz Kafka</p>
+            <p rend="review-bibliography">Franz Kafka, <hi rend="italic">La métaporphose</hi> [1938] , trad. de l'allemand par Alexandre Vialatte, 224 pages, 140 x 205 mm. Collection Du monde entier, Gallimard-nouv. ISBN 2070235157.</p>
+            <p rend="review-date">1938</p>
+        </div>
+[...]
+```
 
 ### Note de l’auteur, note de la rédaction, erratum, remerciements
 
@@ -378,28 +390,30 @@ Ces indications ne remplacent pas le titre du document. Il est nécessaire d’i
     /tei:TEI/tei:text/tei:front/tei:div[@type='ack']/tei:p
 
 ### Exemple :
-`[...]`
-`<text>`
-    `<front>`
-`[...]`
-        `<div type="ack">`
-            `<p>Je remercie le site Blind Text Generator qui a fourni tout le faux-texte de ce document.</p>`
-        `</div>`
-        `<div type="correction">`
-            `<p>L'erratum permet de signaler les modifications apportées au texte après sa publication.</p>`
-        `</div>`
-        `<note resp="editor">`
-            `<p>`
-                `Le texte de ce document a été généré sur le site <ref target="http://www.blindtextgenerator.com/">http://www.blindtextgenerator.com</​ref>.`
-            `</p>`
-        `</note>`
-        `<note resp="author">`
-            `<p>`
-                `Les résumés français, anglais et espagnol sont des extraits de <hi rend="italic">La Métamorphose</hi> de Franz Kafka.`
-            `</p>`
-        `</note>`
-    `</front>`
-`[...]`
+```xml
+[...]
+<text>
+    <front>
+[...]
+        <div type="ack">
+            <p>Je remercie le site Blind Text Generator qui a fourni tout le faux-texte de ce document.</p>
+        </div>
+        <div type="correction">
+            <p>L'erratum permet de signaler les modifications apportées au texte après sa publication.</p>
+        </div>
+        <note resp="editor">
+            <p>
+                Le texte de ce document a été généré sur le site <ref target="http://www.blindtextgenerator.com/">http://www.blindtextgenerator.com</​ref>.
+            </p>
+        </note>
+        <note resp="author">
+            <p>
+                Les résumés français, anglais et espagnol sont des extraits de <hi rend="italic">La Métamorphose</hi> de Franz Kafka.
+            </p>
+        </note>
+    </front>
+[...]
+```
 
 ## body
 ### Structure du texte et intertitres
@@ -409,31 +423,33 @@ Le texte du document doit être structuré par des sections (balises <div>).
 Les intertitres doivent être indiqués comme premier élément de la section dans une balise <head>avec un attribut de la forme subtype="level1"
 
 **Exemple **:
-`<text>`
-        `<div>`
-            `<head subtype="level1">1. ...</head>`
-            `<div>`
-                `<head subtype="level2">1.1. ...</head>`
-                `<p>...</p>`
-                `<div>`
-                    `<head subtype="level3">1.1.1. ...</head>`
-                    `<p>...</p>`
-                `</div>`
-                `<div>`
-                    `<head subtype="level3">1.1.2. ...</head>`
-                    `<p>...</p>`
-                `</div>`
-            `</div>`
-            `<div>`
-                `<head  subtype="level2">1.2. ...</head>`
-                `<p>...</p>`
-            `</div>`
-        `</div>`
-        `<div>`
-            `<head subtype="level1">2. ...</head>`
-            `<p>...</p>`
-        `</div>`
-`[...]`
+```xml
+<text>
+        <div>
+            <head subtype="level1">1. ...</head>
+            <div>
+                <head subtype="level2">1.1. ...</head>
+                <p>...</p>
+                <div>
+                    <head subtype="level3">1.1.1. ...</head>
+                    <p>...</p>
+                </div>
+                <div>
+                    <head subtype="level3">1.1.2. ...</head>
+                    <p>...</p>
+                </div>
+            </div>
+            <div>
+                <head  subtype="level2">1.2. ...</head>
+                <p>...</p>
+            </div>
+        </div>
+        <div>
+            <head subtype="level1">2. ...</head>
+            <p>...</p>
+        </div>
+[...]
+```
 
 ### Notes de bas de page et notes de fin
 
@@ -448,13 +464,15 @@ Xpath :
     //tei:note[@place='end'and @n]/tei:p
 
 Exemple :
-```[...] 
+```xml
+[...] 
 Curabitur ullamcorper ultricies nisi<note place="foot" n="4">
     <p>Nulla consequat massa quis enim.</p>
 </note>. Nam eget dui.<note place="end" n="i">
     <p>Etiam rhoncus.</p>
 </note>
-[...]```
+[...]
+```
 
 Résultat :
 
@@ -466,7 +484,8 @@ Pour appliquer des mises en forme du texte, il est possible d’utiliser la bali
 Il est également possible d’utiliser la balise <hi> avec un attribut rendition faisant référence à un style défini au format css dans la header (/tei:TEI/tei:teiHeader/tei:encodingDesc/tei:tagsDecl)
 
 Exemple :
-```<teiHeader>
+```xml
+<teiHeader>
 [...]
     <fileDesc>
 [...]
@@ -494,8 +513,8 @@ Exemple :
                 <hi rendition="#T10">ridiculus mus</hi>.
             </p>
         </div>
-[...]```
-
+[...]
+```
 Résultat :
 
 Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.
@@ -530,7 +549,8 @@ Xpath  :
     //tei:p[@rend='epigraph']
 
 Exemple :
-```[...]
+```xml
+[...]
 <q rend="quotation">
     Citation : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel. 
 </q>
@@ -558,7 +578,8 @@ Exemple :
    Franz Kafka,
     <hi rend="italic">La métamorphose</hi>
   </p>
-[...]```
+[...]
+```
 
 Résultat :
 
@@ -591,7 +612,8 @@ Xpath  :
     //tei:list[@type='ordered']/tei:item
 
 Exemple :
-```[...]
+```xml
+[...]
 <list xml:id="list2094761347" type="unordered">
     <item>
         Fusce fermentum.
@@ -622,7 +644,8 @@ Exemple :
         </list>
     </item>
 </list>
-[...]```
+[...]
+```
 
 Résultat :
 
@@ -648,7 +671,8 @@ Xpath  :
     //tei:cell[@rows and @cols]
 
 Exemple :
-```[...]
+```xml
+[...]
 <table>
     <row>
         <cell rows="2">
@@ -744,7 +768,8 @@ Exemple :
         </cell>
     </row>
 </table>
-[...]```
+[...]
+```
 
 Résultat :
 
@@ -820,11 +845,13 @@ Xpath  :
     //tei:ref[@target]
 
 Exemple :
-```[...]
+```xml
+[...]
 <ref target="http://www.openedition.org/​">
     OpenEdition : portail de ressources électroniques en sciences humaines et sociales
 </ref>
-[...]```
+[...]
+```
 
 Résultat :
 
@@ -850,7 +877,8 @@ En cas d’utilisation du filtre de vignettisation développé par OpenEdition, 
 Aucun des ces élements descriptifs (titre, légende, crédit) n’est obligatoire.
 
 Exemple :
-```[...]
+```
+[...]xml
 <p rend="figure-title">Fonctionnement d'Opentext</p>
 <p>
     <figure>
@@ -859,7 +887,8 @@ Exemple :
 </p>
 <p rend="figure-legend">Schéma réalisé en septembre 2009</p>
 <p rend="figure-license">Surletoit - licence Creative Commons by-nc-sa</p>
-[...]```
+[...]
+```
 
 ### Code
 
@@ -870,7 +899,8 @@ Xpath  :
     //tei:p/tei:code
 
 Exemple :
-```<p rend="noindent">
+```xml
+<p rend="noindent">
     <code lang="xml">
 <![CDATA[
 [...]
@@ -880,14 +910,15 @@ Exemple :
 [...]
 ]]>
     </code>
-</p>```
+</p>
 
 Résultat :
-```[...]
+[...]
 <ref target="http://www.openedition.org/​">
     OpenEdition : portail de ressources électroniques en sciences humaines et sociales
 </ref>
-[...]```
+[...]
+```
 
 Exemples de linguistique
 
@@ -919,7 +950,8 @@ Xpath  :
     //tei:quote[@type][@n]/tei:gloss
 
 Exemple simple :
-```[...]
+```xml
+[...]
 <quote n="01" type="example">
   <quote>
     <seg>vous dites vous êtes allé donner un cours (H4 / I++)</seg>
@@ -932,7 +964,8 @@ Exemple simple :
    <bibl>My bibliographic reference</bibl>
    <gloss>My definition (cf &lt;gloss&gt; dans la documentation de référence de la TEI)</gloss>
 </quote> 
-[...]```
+[...]
+```
 
 Résultat :
 01 	quand vous dites vous êtes allé donner un cours (H4 / I++) 	en fait (H3 / I=)
@@ -942,7 +975,8 @@ Résultat :
 
 Exemples imbriqués (sous-exemples) :
 
-```[...]
+```xml
+[...]
 <quote n="1" type="example">
   <quote n="a" type="example">
     <quote>
@@ -969,7 +1003,8 @@ Exemples imbriqués (sous-exemples) :
     <gloss>definition for example 1b</gloss>
   </quote>
 </quote>
-[...]```
+[...]
+```
 
 Résultat :
 1 	
@@ -1000,31 +1035,8 @@ Xpath :
     où 'leveln' peut prendre toutes les valeurs comprises entre 'level1' et 'level6'.
 
 Exemple :
-
-?
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-	
-```[...]
+```xml
+[...]
 <back>
 <div type="bibliography">
     <listBibl>
@@ -1044,7 +1056,8 @@ Exemple :
 [...]
     </listBibl>
 </div
-[...]```
+[...]
+```
 
 ### Annexes
 
@@ -1055,44 +1068,45 @@ Les annexes doivent être placées dans une section de type « appendix ». Cett
     /tei:TEI/tei:text/tei:back/tei:div[@type='appendix']
 
 **Exemple **:
+```xml
+<back>
+[...]
+    <div type="appendix">
+        <div type="div1">
+            <head subtype="level1">Vivamus laoreet</head>
+            <p>
+                Nullam tincidunt adipiscing enim. 
+            </p>
+            <div type="div2">
+                <head subtype="level2">Lorem ipsum</head>
+                <p>
+                    Aenean commodo ligula eget dolor. 
+                </p>
+                <p rend="figure-title">Fonctionnement d'Opentext</p>
+                <p>
+                    <figure>
+                        <graphic url="relative/path/to/image/img-1.jpg" />
+                    </figure>
+                </p>
+                <p rend="figure-legend">Schéma réalisé en septembre 2009</p>
+                <p rend="figure-license">Surletoit - licence Creative Commons by-nc-sa</p>
+                <p>
+                    Quisque rutrum. Aenean imperdiet. Etiam ultricies nisi vel augue. Curabitur ullamcorper ultricies nisi. 
+                </p>
+                <q rend="quotation">
+                    Vestibulum purus quam, scelerisque ut, mollis sed, nonummy id, metus. 
+                </q>
+                <p>
+                    <hi xml:lang="en">Nunc nonummy metus. </hi>
+                    Vestibulum volutpat pretium libero.
+                </p>
+            </div>
+        </div>
+    </div>
+[...]
+</back>
 ```
-`<back>`
-`[...]`
-    `<div type="appendix">`
-        `<div type="div1">`
-            `<head subtype="level1">Vivamus laoreet</head>`
-            `<p>`
-                `Nullam tincidunt adipiscing enim. `
-            `</p>`
-            `<div type="div2">`
-                `<head subtype="level2">Lorem ipsum</head>`
-                `<p>`
-                    `Aenean commodo ligula eget dolor. `
-                `</p>`
-                `<p rend="figure-title">Fonctionnement d'Opentext</p>`
-                `<p>`
-                    `<figure>`
-                        `<graphic url="relative/path/to/image/img-1.jpg" />`
-                    `</figure>`
-                `</p>`
-                `<p rend="figure-legend">Schéma réalisé en septembre 2009</p>`
-                `<p rend="figure-license">Surletoit - licence Creative Commons by-nc-sa</p>`
-                `<p>`
-                    `Quisque rutrum. Aenean imperdiet. Etiam ultricies nisi vel augue. Curabitur ullamcorper ultricies nisi. `
-                `</p>`
-                `<q rend="quotation">`
-                    `Vestibulum purus quam, scelerisque ut, mollis sed, nonummy id, metus. `
-                `</q>`
-                `<p>`
-                    `<hi xml:lang="en">Nunc nonummy metus. </hi>`
-                    `Vestibulum volutpat pretium libero.`
-                `</p>`
-            `</div>`
-        `</div>`
-    `</div>`
-`[...]`
-`</back>`
-```
+
 
 # Documents annexes
 
