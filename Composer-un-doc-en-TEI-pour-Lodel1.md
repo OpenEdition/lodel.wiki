@@ -447,23 +447,13 @@ Xpath :
     //tei:note[@place='end'and @n]/tei:p
 
 Exemple :
-
-?
-1
-2
-3
-4
-5
-6
-7
-	
-[...] 
+```[...] 
 Curabitur ullamcorper ultricies nisi<note place="foot" n="4">
     <p>Nulla consequat massa quis enim.</p>
 </note>. Nam eget dui.<note place="end" n="i">
     <p>Etiam rhoncus.</p>
 </note>
-[...]
+[...]```
 
 Résultat :
 
@@ -475,39 +465,7 @@ Pour appliquer des mises en forme du texte, il est possible d’utiliser la bali
 Il est également possible d’utiliser la balise <hi> avec un attribut rendition faisant référence à un style défini au format css dans la header (/tei:TEI/tei:teiHeader/tei:encodingDesc/tei:tagsDecl)
 
 Exemple :
-
-?
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-	
-<teiHeader>
+```<teiHeader>
 [...]
     <fileDesc>
 [...]
@@ -535,7 +493,7 @@ Exemple :
                 <hi rendition="#T10">ridiculus mus</hi>.
             </p>
         </div>
-[...]
+[...]```
 
 Résultat :
 
@@ -571,39 +529,7 @@ Xpath  :
     //tei:p[@rend='epigraph']
 
 Exemple :
-
-?
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-	
-[...]
+```[...]
 <q rend="quotation">
     Citation : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel. 
 </q>
@@ -631,7 +557,7 @@ Exemple :
    Franz Kafka,
     <hi rend="italic">La métamorphose</hi>
   </p>
-[...]
+[...]```
 
 Résultat :
 
@@ -664,42 +590,7 @@ Xpath  :
     //tei:list[@type='ordered']/tei:item
 
 Exemple :
-
-?
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-	
-[...]
+```[...]
 <list xml:id="list2094761347" type="unordered">
     <item>
         Fusce fermentum.
@@ -730,7 +621,7 @@ Exemple :
         </list>
     </item>
 </list>
-[...]
+[...]```
 
 Résultat :
 
@@ -756,107 +647,7 @@ Xpath  :
     //tei:cell[@rows and @cols]
 
 Exemple :
-
-?
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
-64
-65
-66
-67
-68
-69
-70
-71
-72
-73
-74
-75
-76
-77
-78
-79
-80
-81
-82
-83
-84
-85
-86
-87
-88
-89
-90
-91
-92
-93
-94
-95
-96
-97
-	
-[...]
+```[...]
 <table>
     <row>
         <cell rows="2">
@@ -952,7 +743,7 @@ Exemple :
         </cell>
     </row>
 </table>
-[...]
+[...]```
 
 Résultat :
 
@@ -1028,19 +819,11 @@ Xpath  :
     //tei:ref[@target]
 
 Exemple :
-
-?
-1
-2
-3
-4
-5
-	
-[...]
+```[...]
 <ref target="http://www.openedition.org/​">
     OpenEdition : portail de ressources électroniques en sciences humaines et sociales
 </ref>
-[...]
+[...]```
 
 Résultat :
 
@@ -1066,20 +849,7 @@ En cas d’utilisation du filtre de vignettisation développé par OpenEdition, 
 Aucun des ces élements descriptifs (titre, légende, crédit) n’est obligatoire.
 
 Exemple :
-
-?
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-	
-[...]
+```[...]
 <p rend="figure-title">Fonctionnement d'Opentext</p>
 <p>
     <figure>
@@ -1088,9 +858,9 @@ Exemple :
 </p>
 <p rend="figure-legend">Schéma réalisé en septembre 2009</p>
 <p rend="figure-license">Surletoit - licence Creative Commons by-nc-sa</p>
-[...]
+[...]```
 
-Code
+### Code
 
 La balise <code> peut contenir des instructions de langages de programmation. Ce code doit être inclut dans un CDATA.
 
@@ -1099,21 +869,7 @@ Xpath  :
     //tei:p/tei:code
 
 Exemple :
-
-?
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-	
-<p rend="noindent">
+```<p rend="noindent">
     <code lang="xml">
 <![CDATA[
 [...]
@@ -1123,22 +879,14 @@ Exemple :
 [...]
 ]]>
     </code>
-</p>
+</p>```
 
 Résultat :
-
-?
-1
-2
-3
-4
-5
-	
-[...]
+```[...]
 <ref target="http://www.openedition.org/​">
     OpenEdition : portail de ressources électroniques en sciences humaines et sociales
 </ref>
-[...]
+[...]```
 
 Exemples de linguistique
 
@@ -1170,24 +918,7 @@ Xpath  :
     //tei:quote[@type][@n]/tei:gloss
 
 Exemple simple :
-
-?
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-	
-[...]
+```[...]
 <quote n="01" type="example">
   <quote>
     <seg>vous dites vous êtes allé donner un cours (H4 / I++)</seg>
@@ -1200,7 +931,7 @@ Exemple simple :
    <bibl>My bibliographic reference</bibl>
    <gloss>My definition (cf &lt;gloss&gt; dans la documentation de référence de la TEI)</gloss>
 </quote> 
-[...]
+[...]```
 
 Résultat :
 01 	quand vous dites vous êtes allé donner un cours (H4 / I++) 	en fait (H3 / I=)
@@ -1210,37 +941,7 @@ Résultat :
 
 Exemples imbriqués (sous-exemples) :
 
-?
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-	
-[...]
+```[...]
 <quote n="1" type="example">
   <quote n="a" type="example">
     <quote>
@@ -1267,7 +968,7 @@ Exemples imbriqués (sous-exemples) :
     <gloss>definition for example 1b</gloss>
   </quote>
 </quote>
-[...]
+[...]```
 
 Résultat :
 1 	
@@ -1322,7 +1023,7 @@ Exemple :
 20
 21
 	
-[...]
+```[...]
 <back>
 <div type="bibliography">
     <listBibl>
@@ -1342,95 +1043,57 @@ Exemple :
 [...]
     </listBibl>
 </div
-[...]
+[...]```
 
-Annexes
+### Annexes
 
 Les annexes doivent être placées dans une section de type « appendix ». Cette section peut contenir tous les éléments utilisables dans le <body> : citation, illustrations...
 
-Xpath :
+**Xpath **:
 
     /tei:TEI/tei:text/tei:back/tei:div[@type='appendix']
 
-Exemple :
+**Exemple **:
+```
+`<back>`
+`[...]`
+    `<div type="appendix">`
+        `<div type="div1">`
+            `<head subtype="level1">Vivamus laoreet</head>`
+            `<p>`
+                `Nullam tincidunt adipiscing enim. `
+            `</p>`
+            `<div type="div2">`
+                `<head subtype="level2">Lorem ipsum</head>`
+                `<p>`
+                    `Aenean commodo ligula eget dolor. `
+                `</p>`
+                `<p rend="figure-title">Fonctionnement d'Opentext</p>`
+                `<p>`
+                    `<figure>`
+                        `<graphic url="relative/path/to/image/img-1.jpg" />`
+                    `</figure>`
+                `</p>`
+                `<p rend="figure-legend">Schéma réalisé en septembre 2009</p>`
+                `<p rend="figure-license">Surletoit - licence Creative Commons by-nc-sa</p>`
+                `<p>`
+                    `Quisque rutrum. Aenean imperdiet. Etiam ultricies nisi vel augue. Curabitur ullamcorper ultricies nisi. `
+                `</p>`
+                `<q rend="quotation">`
+                    `Vestibulum purus quam, scelerisque ut, mollis sed, nonummy id, metus. `
+                `</q>`
+                `<p>`
+                    `<hi xml:lang="en">Nunc nonummy metus. </hi>`
+                    `Vestibulum volutpat pretium libero.`
+                `</p>`
+            `</div>`
+        `</div>`
+    `</div>`
+`[...]`
+`</back>`
+```
 
-?
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
-35
-36
-	
-<back>
-[...]
-    <div type="appendix">
-        <div type="div1">
-            <head subtype="level1">Vivamus laoreet</head>
-            <p>
-                Nullam tincidunt adipiscing enim. 
-            </p>
-            <div type="div2">
-                <head subtype="level2">Lorem ipsum</head>
-                <p>
-                    Aenean commodo ligula eget dolor. 
-                </p>
-                <p rend="figure-title">Fonctionnement d'Opentext</p>
-                <p>
-                    <figure>
-                        <graphic url="relative/path/to/image/img-1.jpg" />
-                    </figure>
-                </p>
-                <p rend="figure-legend">Schéma réalisé en septembre 2009</p>
-                <p rend="figure-license">Surletoit - licence Creative Commons by-nc-sa</p>
-                <p>
-                    Quisque rutrum. Aenean imperdiet. Etiam ultricies nisi vel augue. Curabitur ullamcorper ultricies nisi. 
-                </p>
-                <q rend="quotation">
-                    Vestibulum purus quam, scelerisque ut, mollis sed, nonummy id, metus. 
-                </q>
-                <p>
-                    <hi xml:lang="en">Nunc nonummy metus. </hi>
-                    Vestibulum volutpat pretium libero.
-                </p>
-            </div>
-        </div>
-    </div>
-[...]
-</back>
-
-Haut de page
-Documents annexes
+# Documents annexes
 
     Lorem Ipsum pour Lodel 1.0 : un exemple de fichier TEI (application/xml – 45k)
     Composer un document en TEI pour Lodel 1.0, version TEI (application/xml – 56k)
