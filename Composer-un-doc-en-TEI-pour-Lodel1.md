@@ -39,7 +39,7 @@ Révision 23/10/2015 : ajout des spécifications pour l'utilisation de `<persNam
 [Illustrations](#illustrations)  
 [Code](#code)  
 [Exemples de linguistique](#exemples-de-linguistique)  
-[II.3. Code](#code)   
+[II.3. Back](#back)
 [Bibliographie](#bibliographie)  
 [Annexes](#annexes)  
 
