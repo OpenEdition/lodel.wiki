@@ -51,7 +51,7 @@ Veiller à ce que chaque titre :
 - soit affiché en minuscules sauf initiale ;  
 - ne soit pas terminé par un point.
 
-_Xpath _:  
+_Xpath_:  
 - Titre
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='main']  
 - Sous-titre
@@ -62,7 +62,7 @@ _Xpath _:
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='alt' and @xml:lang]  
 - Pour les titres traduits, l'attribut "xml:lang" est obligatoire avec un valeur au format ISO 639-1.
 
-_Exemple _:  
+_Exemple_:  
 ```xml	
 [...]
 <teiHeader>
@@ -113,7 +113,7 @@ _Xpath_ :
 
 Pour chacun de ces contributeurs, il est possible de donner une description. La description générale du contributeur est donnée dans la balise <affiliation>. Il est également possible d'utiliser d'autres balises pour préciser l'affiliation, la fonction, le courriel, le préfixe et le site web.
 
-_Xpath _:  
+_Xpath_:  
 - Description d'auteur
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:affiliation/tei:s | /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor/tei:affiliation/tei:s  
 - Affiliation
@@ -127,7 +127,7 @@ _Xpath _:
 - Site web
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:ref | /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor/tei:ref  
 
-_Exemple _:
+_Exemple_:
 ```xml
 [...]
 <titleStmt>
@@ -252,7 +252,7 @@ Pour les revues adhérant à Revues.org et utilisant la fonction de « barrière
 
 ## Autres métadonnées
 
-_Xpath _:  
+_Xpath_:  
 - Langue
     /tei:TEI/tei:teiHeader/tei:profileDesc/tei:langUsage/tei:language
     avec une valeur au format ISO 639-1  
@@ -367,7 +367,7 @@ _Exemple_:
 
 ### Note de l’auteur, note de la rédaction, erratum, remerciements
 
-_Xpath _:  
+_Xpath_:  
 - Note de l’auteur  
     /tei:TEI/tei:text/tei:front/tei:note[@resp='author']/tei:p  
 - Note de la rédaction  
@@ -379,7 +379,7 @@ _Xpath _:
 - Remerciements  
     /tei:TEI/tei:text/tei:front/tei:div[@type='ack']/tei:p  
  
-_Exemple _:
+_Exemple_:
 ```xml
 [...]
 <text>
@@ -412,7 +412,7 @@ Le texte du document doit être structuré par des sections (balises <div>).
 
 Les intertitres doivent être indiqués comme premier élément de la section dans une balise <head>avec un attribut de la forme subtype="level1"
 
-**Exemple **:
+_Exemple_:
 ```xml
 <text>
         <div>
@@ -445,15 +445,13 @@ Les intertitres doivent être indiqués comme premier élément de la section da
 
 Elles doivent être insérées dans le texte, dans des balises <note> avec un attribut place pour indiquer le type de note et un attribut n pour indiquer le numéro de la note. Le contenu de la note doit impérativment être placé dans un ou plusieurs paragraphes.
 
-Xpath :
+_Xpath_:  
+- Note de bas de page  
+    //tei:note[@place='foot' and @n]/tei:p  
+- Note de fin  
+    //tei:note[@place='end'and @n]/tei:p  
 
-    Note de bas de page
-    //tei:note[@place='foot' and @n]/tei:p
-
-    Note de fin
-    //tei:note[@place='end'and @n]/tei:p
-
-Exemple :
+_Exemple_:
 ```xml
 [...] 
 Curabitur ullamcorper ultricies nisi<note place="foot" n="4">
@@ -464,9 +462,13 @@ Curabitur ullamcorper ultricies nisi<note place="foot" n="4">
 [...]
 ```
 
-Résultat :
+_Résultat_:
 
-Curabitur ullamcorper ultricies nisi4. Nam eget dui.i
+Curabitur ullamcorper ultricies nisi&lt;note place="foot" n="4"&gt;
+	&lt;p&gt;Nulla consequat massa quis enim.&lt;/p&gt;
+&lt;/note&gt;. Nam eget dui.&lt;note place="end" n="i"&gt;
+	&lt;p&gt;Etiam rhoncus.&lt;/p&gt;
+&lt;/note&gt;
 
 ### Mises en forme du texte : balises <hi>, attributs rend et rendition
 
@@ -474,7 +476,7 @@ Pour appliquer des mises en forme du texte, il est possible d’utiliser la bali
 
 Il est également possible d’utiliser la balise <hi> avec un attribut rendition faisant référence à un style défini au format css dans la header (/tei:TEI/tei:teiHeader/tei:encodingDesc/tei:tagsDecl)
 
-Exemple :
+_Exemple_ :
 ```xml
 <teiHeader>
 [...]
@@ -506,7 +508,7 @@ Exemple :
         </div>
 [...]
 ```
-Résultat :
+_Résultat_ :
 
 Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.
 
@@ -514,33 +516,25 @@ Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et 
 
 Les styles internes suivants sont déclarés dans le modèle éditorial
 
-Xpath  :
+_Xpath_  :  
+- Citation  
+    //tei:q[@rend='quotation']  
+- Citation bis  
+    //tei:q[@rend='quotation2']  
+- Citation ter  
+    //tei:q[@rend='quotation3']  
+- Question  
+    //tei:p[@rend='question']  
+- Réponse  
+    //tei:p[@rend='answer']  
+- Paragraphe sans retrait  
+    //tei:p[@rend='noindent']  
+- Encadré  
+    //tei:p[@rend='box']  
+- Epigraphe  
+    //tei:p[@rend='epigraph']  
 
-    Citation
-    //tei:q[@rend='quotation']
-
-    Citation bis
-    //tei:q[@rend='quotation2']
-
-    Citation ter
-    //tei:q[@rend='quotation3']
-
-    Question
-    //tei:p[@rend='question']
-
-    Réponse
-    //tei:p[@rend='answer']
-
-    Paragraphe sans retrait
-    //tei:p[@rend='noindent']
-
-    Encadré
-    //tei:p[@rend='box']
-
-    Epigraphe
-    //tei:p[@rend='epigraph']
-
-Exemple :
+_Exemple_ :
 ```xml
 [...]
 <q rend="quotation">
@@ -573,13 +567,13 @@ Exemple :
 [...]
 ```
 
-Résultat :
+_Résultat_ :  
 
-    Citation : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel.
+    Citation : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel.  
 
-    Citation bis : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel.
+    Citation bis : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel.  
 
-    Citation ter : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel.
+    Citation ter : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel.  
 
 Question : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel.
 
@@ -596,15 +590,13 @@ Franz Kafka, La métamorphose
 
 Il est possible d'utiliser des listes ordonnées ou non ordonées et bien-sûr de les imbriquer.
 
-Xpath  :
+_Xpath_  :  
+- Éléments de liste non-ordonnée  
+    //tei:list[@type='unordered']/tei:item  
+- Éléments de liste ordonnée  
+    //tei:list[@type='ordered']/tei:item  
 
-    Éléments de liste non-ordonnée
-    //tei:list[@type='unordered']/tei:item
-
-    Éléments de liste ordonnée
-    //tei:list[@type='ordered']/tei:item
-
-Exemple :
+_Exemple_ :
 ```xml
 [...]
 <list xml:id="list2094761347" type="unordered">
@@ -640,7 +632,7 @@ Exemple :
 [...]
 ```
 
-Résultat :
+_Résultat_ :
 
     Fusce fermentum.
         Nullam cursus lacinia erat.
@@ -653,17 +645,14 @@ Résultat :
 
 ### Tableaux
 
-Les tableaux doivent être décrit à l'aide des balises <table>, <row> et <cell>. Les attributs rows et cols permettent la fusion de cellules.
+Les tableaux doivent être décrits à l'aide des balises <table>, <row> et <cell>. Les attributs rows et cols permettent la fusion de cellules.
 
-Xpath  :
-
-    //tei:table
-
-    //tei:row
-
-    //tei:cell[@rows and @cols]
-
-Exemple :
+_Xpath_  :  
+- //tei:table  
+- //tei:row  
+-  //tei:cell[@rows and @cols]  
+ 
+_Exemple_ :
 ```xml
 [...]
 <table>
@@ -764,7 +753,7 @@ Exemple :
 [...]
 ```
 
-Résultat :
+_Résultat_ :
 
 Lots
 	
@@ -834,11 +823,10 @@ Total 2e partie
 
 ### Liens hypertextes
 
-Xpath  :
+_Xpath_  :  
+- //tei:ref[@target]
 
-    //tei:ref[@target]
-
-Exemple :
+_Exemple_ :
 ```xml
 [...]
 <ref target="http://www.openedition.org/​">
@@ -847,7 +835,7 @@ Exemple :
 [...]
 ```
 
-Résultat :
+_Résultat_ :
 
 OpenEdition : portail de ressources électroniques en sciences humaines et sociales
 
@@ -859,19 +847,15 @@ Pour insérer une illustration dans le document, il faut utiliser la balise <gra
 
 Les titres, légendes et crédits de l’illustration doivent être stylés dans des paragraphes ayant un attribut rend="figure-title", rend="figure-legend", rend="figure-license".
 
-En cas d’utilisation du filtre de vignettisation développé par OpenEdition, il est impératif de respecter l’ordre des paragraphes suivant :
-
-    Titre de l’illustration
-
-    Illustration
-
-    Légende de l’illustration
-
-    Crédits de l’illustration
+En cas d’utilisation du filtre de vignettisation développé par OpenEdition, il est impératif de respecter l’ordre des paragraphes suivant :  
+- Titre de l’illustration  
+- Illustration  
+- Légende de l’illustration  
+- Crédits de l’illustration  
 
 Aucun des ces élements descriptifs (titre, légende, crédit) n’est obligatoire.
 
-Exemple :
+_Exemple_ :
 ```
 [...]xml
 <p rend="figure-title">Fonctionnement d'Opentext</p>
@@ -889,11 +873,11 @@ Exemple :
 
 La balise <code> peut contenir des instructions de langages de programmation. Ce code doit être inclut dans un CDATA.
 
-Xpath  :
+_Xpath_ :
 
     //tei:p/tei:code
 
-Exemple :
+_Exemple_ :
 ```xml
 <p rend="noindent">
     <code lang="xml">
@@ -907,7 +891,7 @@ Exemple :
     </code>
 </p>
 
-Résultat :
+_Résultat_ :
 [...]
 <ref target="http://www.openedition.org/​">
     OpenEdition : portail de ressources électroniques en sciences humaines et sociales
@@ -917,34 +901,28 @@ Résultat :
 
 ### Exemples de linguistique
 
-Des spécifications particulières ont été définies pour permettre la publications d'exemples de linguistiques qui présentent les caractéristiques suivantes :
+Des spécifications particulières ont été définies pour permettre la publications d'exemples de linguistiques qui présentent les caractéristiques suivantes :  
+- définition d'un type d'exemple  
+- numérotation de l'exemple  
+- possibilité de définir plusieurs lignes pour un exemple  
+- possibilité d'aligner verticalement des segments des lignes de l'exemple  
+- définition d'une référence bibliographique pour l'exemple  
+- définition d'une glose, d'une définition pour l'exemple  
+- possibilité d'imbriquer des exemples (définition de sous-exemples)  
 
-    définition d'un type d'exemple
-    numérotation de l'exemple
-    possibilité de définir plusieurs lignes pour un exemple
-    possibilité d'aligner verticalement des segments des lignes de l'exemple
-    définition d'une référence bibliographique pour l'exemple
-    définition d'une glose, d'une définition pour l'exemple
-    possibilité d'imbriquer des exemples (définition de sous-exemples)
+_Xpath_ :  
+- Exemple avec type (attribut 'type') et numéro (attribut 'n'). La valeur de l'attribut 'type' n'est pas imposée mais la recommandation est d'utiliser type="example".  
+    //tei:quote[@type][@n]  
+- Les lignes sont définies dans des éléments <quote>  
+    //tei:quote[@type][@n]/tei:quote  
+- Les segments de chaque ligne à aligner verticalement sont définis dans des éléments <seg>  
+    //tei:quote[@type][@n]/tei:quote/tei:seg  
+- La référence bibliographique de l'exemple est définie dans un élément <bibl>  
+    //tei:quote[@type][@n]/tei:bibl  
+- La glose ou définition associée à l'exemple est définie dans un élément <gloss>  
+    //tei:quote[@type][@n]/tei:gloss  
 
-Xpath  :
-
-    Exemple avec type (attribut 'type') et numéro (attribut 'n'). La valeur de l'attribut 'type' n'est pas imposée mais la recommandation est d'utiliser type="example".
-    //tei:quote[@type][@n]
-
-    Les lignes sont définies dans des éléments <quote>
-    //tei:quote[@type][@n]/tei:quote
-
-    Les segments de chaque ligne à aligner verticalement sont définis dans des éléments <seg>
-    //tei:quote[@type][@n]/tei:quote/tei:seg
-
-    La référence bibliographique de l'exemple est définie dans un élément <bibl>
-    //tei:quote[@type][@n]/tei:bibl
-
-    La glose ou définition associée à l'exemple est définie dans un élément <gloss>
-    //tei:quote[@type][@n]/tei:gloss
-
-Exemple simple :
+_Exemple simple_ :
 ```xml
 [...]
 <quote n="01" type="example">
@@ -962,13 +940,13 @@ Exemple simple :
 [...]
 ```
 
-Résultat :
+_Résultat_ :
 01 	quand vous dites vous êtes allé donner un cours (H4 / I++) 	en fait (H3 / I=)
   	when you say you went to give a class 	in fact
   	My bibliographic reference
   	My definition (cf <gloss> dans la documentation de référence de la TEI)
 
-Exemples imbriqués (sous-exemples) :
+_Exemples imbriqués (sous-exemples)_ :
 
 ```xml
 [...]
@@ -1001,7 +979,7 @@ Exemples imbriqués (sous-exemples) :
 [...]
 ```
 
-Résultat :
+_Résultat_ :
 1 	
 a 	quand vous dites vous êtes allé donner un cours (H4 / I++) 	en fait (H3 / I=)
   	when you say you went to give a class 	in fact
@@ -1019,19 +997,16 @@ b 	c’est e vous avez voulu (H3 / I=) 	savoir comment on pouvait se
 
 La bibliographie se compose avec les balises <listBibl> et <bibl>. La bibliographie ne peut pas contenir de section <div>, à la place on utilise des balises <listBibl> et <head> pour placer des intertitres (voir le Xpath). Les balises <listBibl> peuvent donc être imbriquées en fonction de la structuration des niveaux de titres dans la bibliographie.
 
-Xpath :
-
-    Section bibliographie
-    /tei:TEI/tei:text/tei:back/tei:div[@type='bibliography']/tei:listBibl
-
-    Référence bibliographique
-    /tei:TEI/tei:text/tei:back/tei:div[@type='bibliography']//tei:listBibl/tei:bibl
-
-    Intertitres
+_Xpath_ :  
+- Section bibliographie  
+    /tei:TEI/tei:text/tei:back/tei:div[@type='bibliography']/tei:listBibl  
+- Référence bibliographique  
+    /tei:TEI/tei:text/tei:back/tei:div[@type='bibliography']//tei:listBibl/tei:bibl  
+- Intertitres  
     /tei:TEI/tei:text/tei:back/tei:div[@type='bibliography']//tei:listBibl/tei:head[@subtype='leveln']
-    où 'leveln' peut prendre toutes les valeurs comprises entre 'level1' et 'level6'.
+    où 'leveln' peut prendre toutes les valeurs comprises entre 'level1' et 'level6'.  
 
-Exemple :
+_Exemple_ :
 ```xml
 [...]
 <back>
@@ -1060,11 +1035,10 @@ Exemple :
 
 Les annexes doivent être placées dans une section de type « appendix ». Cette section peut contenir tous les éléments utilisables dans le <body> : citation, illustrations...
 
-**Xpath **:
+_Xpath_:  
+-  /tei:TEI/tei:text/tei:back/tei:div[@type='appendix']  
 
-    /tei:TEI/tei:text/tei:back/tei:div[@type='appendix']
-
-**Exemple **:
+_Exemple_:
 ```xml
 <back>
 [...]
