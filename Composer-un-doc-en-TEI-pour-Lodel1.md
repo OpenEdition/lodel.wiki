@@ -62,7 +62,7 @@ Il est bien-sûr possible d'indiquer plusieurs auteurs, traducteurs et éditeurs
 
 2 possibilités d'encodage pour les noms de personnes : <name> ou <persName>
   
-- Utilisation de <name>
+### Utilisation de <name>
 
 Veillez à ce que les prénoms et noms soient affichés dans cet ordre et en minuscule sauf initiale. Cet ordre est important car Lodel va en déduire le prénom (premier mot) et le nom (deuxième mot) au moment de l’importation. En cas de nom composé, il faut utiliser des espaces insécables (http://fr.wikipedia.org/​wiki/​Espace_ins%C3%A9cable) entre les différentes parties du nom composé. De cette manière Lodel distinguera correctement prénoms et noms. Cette recommandation n'est pas nécessaire pour les prénoms composés.
 
@@ -79,7 +79,7 @@ Il est indispensable d’utiliser toujours la même forme pour les noms d’aute
     Éditeur scientifique
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor[not(@role)]/tei:name
 
-- Utilisation de <persName>
+### Utilisation de <persName>
 
 Xpath :
 
@@ -95,7 +95,7 @@ Xpath :
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor[not(@role)]/tei:persName/tei:forename
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor[not(@role)]/tei:persName/tei:surname
 
-- Description des contributeurs
+### Description des contributeurs
 
 Pour chacun de ces contributeurs, il est possible de donner une description. La description générale du contributeur est donnée dans la balise <affiliation>. Il est également possible d'utiliser d'autres balises pour préciser l'affiliation, la fonction, le courriel, le préfixe et le site web.
 
@@ -244,11 +244,11 @@ Si la date de publication électronique n’est pas indiquée dans le document, 
 [...]
 ```
 
-- Date de publication électronique et « barrière mobile »
+### Date de publication électronique et barrière mobile
 
 Pour les revues adhérant à Revues.org et utilisant la fonction de « barrière mobile », la date de publication électronique sera utilisée par Lodel pour gérer l’affichage de l’article sous forme de résumé ou en texte intégral. Pour les articles ayant une date de publication électronique postérieure à la date de consultation de l’article, seules les métadonnées seront affichées (titre, auteur, résumés, abstract…) ; pour les articles ayant une date de publication électronique antérieure à la date de consultation de l’article seront affichés en texte intégral. Pour une « barrière mobile » de deux ans, la date de publication électronique devra être fixée deux ans après la date de publication papier. L’article sera ainsi accessible en texte intégral deux ans après sa parution dans la revue papier.
 
-### Autres métadonnées
+## Autres métadonnées
 
 **Xpath **:
 
@@ -480,7 +480,8 @@ Curabitur ullamcorper ultricies nisi<note place="foot" n="4">
 Résultat :
 
 Curabitur ullamcorper ultricies nisi4. Nam eget dui.i
-Mises en forme du texte : balises <hi>, attributs rend et rendition
+
+### Mises en forme du texte : balises <hi>, attributs rend et rendition
 
 Pour appliquer des mises en forme du texte, il est possible d’utiliser la balise <hi> avec un attribut rend ayant pour valeur : italic, bold, sup, sub, uppercase, smallcaps, underline
 
@@ -521,7 +522,8 @@ Exemple :
 Résultat :
 
 Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.
-Citations et styles de paragraphe (question, réponse, paragraphe sans retrait, encadré, épigraphe)
+
+### Citations et styles de paragraphe (question, réponse, paragraphe sans retrait, encadré, épigraphe)
 
 Les styles internes suivants sont déclarés dans le modèle éditorial
 
@@ -602,7 +604,8 @@ Encadré : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus co
 
 En se réveillant un matin après des rêves agités, Gregor Samsa se retrouva, dans son lit, métamorphosé en un monstrueux insecte.
 Franz Kafka, La métamorphose
-Listes
+
+### Listes
 
 Il est possible d'utiliser des listes ordonnées ou non ordonées et bien-sûr de les imbriquer.
 
@@ -661,7 +664,7 @@ Résultat :
         justo nulla eleifend augue,
         ac auctor orci leo non est.
 
-Tableaux
+### Tableaux
 
 Les tableaux doivent être décrit à l'aide des balises <table>, <row> et <cell>. Les attributs rows et cols permettent la fusion de cellules.
 
@@ -841,7 +844,8 @@ Total 2e partie
 	
 
 92 %
-Liens hypertextes
+
+### Liens hypertextes
 
 Xpath  :
 
@@ -859,7 +863,8 @@ Exemple :
 Résultat :
 
 OpenEdition : portail de ressources électroniques en sciences humaines et sociales
-Illustrations
+
+### Illustrations
 
 Pour insérer des images dans un document, il faut créer un archive zip contenant le fichier TEI de l’article à la racine de cette archive et les illustrations (au format png, jpg ou gif) qui peuvent être placées dans une arborescence de répertoire dans l’archive zip.
 
@@ -923,7 +928,7 @@ Résultat :
 [...]
 ```
 
-Exemples de linguistique
+### Exemples de linguistique
 
 Des spécifications particulières ont été définies pour permettre la publications d'exemples de linguistiques qui présentent les caractéristiques suivantes :
 
@@ -1020,8 +1025,8 @@ b 	c’est e vous avez voulu (H3 / I=) 	savoir comment on pouvait se
   	it’s er you wanted 	to know how one could
   	bibliographic reference for example 1b
   	definition for example 1b
-back
-Bibliographie
+
+## Bibliographie
 
 La bibliographie se compose avec les balises <listBibl> et <bibl>. La bibliographie ne peut pas contenir de section <div>, à la place on utilise des balises <listBibl> et <head> pour placer des intertitres (voir le Xpath). Les balises <listBibl> peuvent donc être imbriquées en fonction de la structuration des niveaux de titres dans la bibliographie.
 
@@ -1062,7 +1067,7 @@ Exemple :
 [...]
 ```
 
-### Annexes
+## Annexes
 
 Les annexes doivent être placées dans une section de type « appendix ». Cette section peut contenir tous les éléments utilisables dans le <body> : citation, illustrations...
 
