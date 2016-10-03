@@ -1,5 +1,6 @@
+Ce document présente les spécifications pour le balisage XML de documents en vue de leur importation dans Lodel 1.0. Les Xpath proposés ici sont définis dans le modèle éditorial de OpenEdition.
 
-Errata
+**Errata**
 
 Révision 27/04/2015 : correction de la documentation pour les épigraphes. Contrairement à ce qui était indiqué jusqu'à cette date les épigraphes doivent figurer dans le <body>, pas dans le <front>.
 
@@ -11,8 +12,9 @@ Signaler ce document
 Ce document présente les spécifications pour le balisage XML de documents en vue de leur importation dans Lodel 1.0. Les Xpath proposés ici sont définis dans le modèle éditorial de OpenEdition. Un document TEI d'exemple est disponible en annexe : Lorem-ipsum-Lodel1.0.xml. Vous trouverez aussi cette documentation dans sa version TEI : Styler-en-XML-pour-lodel-1.0.xml
 
 Le schéma XML W3C pour l'encodage TEI Openedition est disponible à l'adresse http://www.lodel.org/​ns/​. La documentation technique du schéma est consultatble à l'adresse http://www.lodel.org/​715
-teiHeader
-Titre, sous-titre, surtitre, titres traduits
+
+# teiHeader
+## Titre, sous-titre, surtitre, titres traduits
 
 Veiller à ce que chaque titre :
 
@@ -22,7 +24,7 @@ Veiller à ce que chaque titre :
 
     ne soit pas terminé par un point.
 
-Xpath :
+### Xpath :
 
     Titre
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='main']
@@ -37,43 +39,32 @@ Xpath :
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='alt' and @xml:lang]
     Pout les titres traduits, l'attribut "xml:lang" est obligatoire avec un valeur au format ISO 639-1.
 
-Exemple :
-
-?
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
+### Exemple :
 	
-[...]
-<teiHeader>
-    <fileDesc>
-      <titleStmt>
-        <title type="sup">Dolor sit amet</title>
-        <title type="main">Lorem ipsum pour Opentext</title>
-        <title type="sub">Basé sur le modèle éditorial pour Lodel de OpenEdition</title>
-        <title type="alt" xml:lang="en">Other travelling salesmen live a life of luxury</title>
-        <title type="alt" xml:lang="es">Las preocupaciones son mucho mayores</title>
-[...]
+`[...]`
+`<teiHeader>`
+    `<fileDesc>`
+      `<titleStmt>`
+        `<title type="sup">Dolor sit amet</title>`
+        `<title type="main">Lorem ipsum pour Opentext</title>`
+        `<title type="sub">Basé sur le modèle éditorial pour Lodel de OpenEdition</title>`
+        `<title type="alt" xml:lang="en">Other travelling salesmen live a life of luxury</title>`
+        `<title type="alt" xml:lang="es">Las preocupaciones son mucho mayores</title>`
+`[...]`
 
-Auteurs, traducteurs, éditeurs scientifiques et leur description
+### Auteurs, traducteurs, éditeurs scientifiques et leur description
 
 Il est bien-sûr possible d'indiquer plusieurs auteurs, traducteurs et éditeurs scientifiques pour le document.
 
 2 possibilités d'encodage pour les noms de personnes : <name> ou <persName>
-Utilisation de <name>
+  
+- Utilisation de <name>
 
 Veillez à ce que les prénoms et noms soient affichés dans cet ordre et en minuscule sauf initiale. Cet ordre est important car Lodel va en déduire le prénom (premier mot) et le nom (deuxième mot) au moment de l’importation. En cas de nom composé, il faut utiliser des espaces insécables (http://fr.wikipedia.org/​wiki/​Espace_ins%C3%A9cable) entre les différentes parties du nom composé. De cette manière Lodel distinguera correctement prénoms et noms. Cette recommandation n'est pas nécessaire pour les prénoms composés.
 
 Il est indispensable d’utiliser toujours la même forme pour les noms d’auteurs. En particulier, prêter attention à la casse, et à l’orthographe des prénoms. Ex : Si deux documents d’un même auteur sont importés dans Lodel , l’auteur étant orthographié Jean-Paul Durand dans le premier document, et Jean Paul Durand (sans tiret) dans le second, Lodel les considérera comme deux auteurs différents, et créera deux entrées distinctes dans l’index des auteurs.
 
-Xpath :
+- Xpath :
 
     Auteur
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:name
@@ -84,7 +75,7 @@ Xpath :
     Éditeur scientifique
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor[not(@role)]/tei:name
 
-Utilisation de <persName>
+- Utilisation de <persName>
 
 Xpath :
 
@@ -100,7 +91,7 @@ Xpath :
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor[not(@role)]/tei:persName/tei:forename
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor[not(@role)]/tei:persName/tei:surname
 
-Description des contributeurs
+- Description des contributeurs
 
 Pour chacun de ces contributeurs, il est possible de donner une description. La description générale du contributeur est donnée dans la balise <affiliation>. Il est également possible d'utiliser d'autres balises pour préciser l'affiliation, la fonction, le courriel, le préfixe et le site web.
 
@@ -125,91 +116,50 @@ Xpath :
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:ref | /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor/tei:ref
 
 Exemple :
+`[...]`
+`<titleStmt>`
+`[...]`
+    `<author>`
+        `<name>Marin Dacos</name>`
+        `<affiliation>`
+            `Directeur du Cléo (Centre pour l'édition électronique ouverte)`
+        `</affiliation>`
+        `<roleName type="function">`
+            `<s>Directeur</s>`
+        `</roleName>`
+        `<orgName>`
+            `<s>Cléo</s>`
+        `</orgName>`
+        `<email>`
+            `<s>contact@openedition.org</s>`
+        `</email>`
+        `<ref target="http://www.openedition.org" type="website">http://www.openedition.org</​ref>`
+        `<roleName type="honorific">`
+            `<s>M.</s>`
+        `</roleName>`
+    `</author>`
+    `<editor role="translator">`
+        `<persName>`
+            `<forename>Jean-François</forename>`
+            `<surname>Rivière</surname>`
+        `</persName>`
+        `<affiliation>Chargé d'édition au Cléo</affiliation>`
+    `</editor>`
+    `<editor>`
+        `<persName>`
+            `<forename>Nahuel</forename>`
+            `<surname>Angelinetti</surname>`
+        `</persName>`
+        `<affiliation>Développeur au Cléo</affiliation>`
+    `</editor>`
+`</titleStmt>`
+`[...]`
 
-?
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
-35
-36
-37
-38
-	
-[...]
-<titleStmt>
-[...]
-    <author>
-        <name>Marin Dacos</name>
-        <affiliation>
-            Directeur du Cléo (Centre pour l'édition électronique ouverte)
-        </affiliation>
-        <roleName type="function">
-            <s>Directeur</s>
-        </roleName>
-        <orgName>
-            <s>Cléo</s>
-        </orgName>
-        <email>
-            <s>contact@openedition.org</s>
-        </email>
-        <ref target="http://www.openedition.org" type="website">http://www.openedition.org</​ref>
-        <roleName type="honorific">
-            <s>M.</s>
-        </roleName>
-    </author>
-    <editor role="translator">
-        <persName>
-            <forename>Jean-François</forename>
-            <surname>Rivière</surname>
-        </persName>
-        <affiliation>Chargé d'édition au Cléo</affiliation>
-    </editor>
-    <editor>
-        <persName>
-            <forename>Nahuel</forename>
-            <surname>Angelinetti</surname>
-        </persName>
-        <affiliation>Développeur au Cléo</affiliation>
-    </editor>
-</titleStmt>
-[...]
-
-Index : Mots-clés, keywords... ; géographie ; chronologie ; thèmes
+### Index : Mots-clés, keywords... ; géographie ; chronologie ; thèmes
 
 Comme pour les noms d’auteurs, l’orthographe et la casse des entrées d’index doivent toujours être les mêmes afin d’éviter les doublons dans les index.
 
-Xpath :
+**Xpath **:
 
     Mots-clés, keywords, palabras claves...
     /tei:TEI/tei:teiHeader/tei:profileDesc/tei:textClass/tei:keywords[@scheme='keyword' and xml:lang]/tei:list/tei:item
@@ -224,68 +174,40 @@ Xpath :
     Index thématique
     /tei:TEI/tei:teiHeader/tei:profileDesc/tei:textClass/tei:keywords[@scheme='subject']/tei:list/tei:item
 
-Exemple :
+**Exemple **:
+`<profileDesc>`
+`[...]`
+    `<textClass>`
+        `<keywords scheme="keyword" xml:lang="fr">`
+            `<list>`
+                `<item>aenean</item>`
+                `<item>commodo</item>`
+                `<item>ligula</item>`
+                `<item>eget</item>`
+                `<item>dolor</item>`
+            `</list>`
+        `</keywords>`
+        `<keywords scheme="chronological">`
+            `<list>`
+                `<item>XXIe siecle</item>`
+            `</list>`
+        `</keywords>`
+        `<keywords scheme="geographical">`
+            `<list>`
+                `<item>France</item>`
+                `<item>Ile de France</item>`
+                `<item>Paris</item>`
+            `</list>`
+        `</keywords>`
+`[...]`
 
-?
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-	
-<profileDesc>
-[...]
-    <textClass>
-        <keywords scheme="keyword" xml:lang="fr">
-            <list>
-                <item>aenean</item>
-                <item>commodo</item>
-                <item>ligula</item>
-                <item>eget</item>
-                <item>dolor</item>
-            </list>
-        </keywords>
-        <keywords scheme="chronological">
-            <list>
-                <item>XXIe siecle</item>
-            </list>
-        </keywords>
-        <keywords scheme="geographical">
-            <list>
-                <item>France</item>
-                <item>Ile de France</item>
-                <item>Paris</item>
-            </list>
-        </keywords>
-[...]
-
-Dates de publication papier et électronique
+### Dates de publication papier et électronique
 
 On distingue la date de publication papier et la date de publication électronique d’un document.
 
 Si la date de publication électronique n’est pas indiquée dans le document, elle sera automatiquement renseignée par Lodel lors de l’importation du document et fixée au jour de l’importation du document. En cas de rechargement du document dans Lodel, si la date de publication électronique n’est pas indiquée dans le document elle sera fixée automatiquement au jour du rechargement du document. Afin de conserver une date de publication électronique stable, même en cas de rechargement du document, il est donc nécessaire de l’indiquer dans le document importé dans Lodel.
 
-Xpath  :
+**Xpath  **:
 
     Date de publication électronique
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:publicationStmt/tei:date
@@ -295,47 +217,30 @@ Xpath  :
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:sourceDesc/tei:biblFull/tei:publicationStmt/tei:date
     avec une date au format : JJ/MM/AAAA
 
-Exemple :
+**Exemple **:
+`<fileDesc>`
+`[...]`
+    `<publicationStmt>`
+        `<date>01/07/2010</date> <!--date de publication électronique-->`
+`[...]`
+    `</publicationStmt>`
+    `<sourceDesc>`
+        `<biblFull>`
+            `<publicationStmt>`
+                `<date>01/07/2008</date> <!--date de publication papier-->`
+            `</publicationStmt>`
+`[...]`
+        `</biblFull>`
+    `</sourceDesc>`
+`[...]`
 
-?
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-	
-<fileDesc>
-[...]
-    <publicationStmt>
-        <date>01/07/2010</date> <!--date de publication électronique-->
-[...]
-    </publicationStmt>
-    <sourceDesc>
-        <biblFull>
-            <publicationStmt>
-                <date>01/07/2008</date> <!--date de publication papier-->
-            </publicationStmt>
-[...]
-        </biblFull>
-    </sourceDesc>
-[...]
-
-Date de publication électronique et « barrière mobile »
+- Date de publication électronique et « barrière mobile »
 
 Pour les revues adhérant à Revues.org et utilisant la fonction de « barrière mobile », la date de publication électronique sera utilisée par Lodel pour gérer l’affichage de l’article sous forme de résumé ou en texte intégral. Pour les articles ayant une date de publication électronique postérieure à la date de consultation de l’article, seules les métadonnées seront affichées (titre, auteur, résumés, abstract…) ; pour les articles ayant une date de publication électronique antérieure à la date de consultation de l’article seront affichés en texte intégral. Pour une « barrière mobile » de deux ans, la date de publication électronique devra être fixée deux ans après la date de publication papier. L’article sera ainsi accessible en texte intégral deux ans après sa parution dans la revue papier.
-Autres métadonnées
 
-Xpath :
+### Autres métadonnées
+
+**Xpath **:
 
     Langue
     /tei:TEI/tei:teiHeader/tei:profileDesc/tei:langUsage/tei:language
@@ -357,111 +262,63 @@ Xpath :
     /tei:TEI/tei:teiHeader/tei:fileDesc/tei:sourceDesc/tei:biblFull/tei:notesStmt/tei:note[@type='bibl']
     Il est possible d'indiquer ici la référence bibliographique de l'édition papier de ce document.
 
-Exemple :
+**Exemple **:
+`<fileDesc>`
+`[...]`
+    `<publicationStmt>`
+        `<date>01/07/2010</date>`
+        `<availability>`
+            `Creative Commons Attribution-NoDerivs 3.0 Unported License`
+        `</availability>`
+        `<idno type="documentnumber">25</idno>`
+    `</publicationStmt>`
+    `<sourceDesc>`
+        `<biblFull>`
+            `<publicationStmt>`
+                `<date>01/07/2008</date>`
+                `<idno type="pp">10-27</idno>`
+            `</publicationStmt>`
+            `<notesStmt>`
+                `<note type="bibl">Référence bibliographique de l'édition papier de cet article.</note>`
+            `</notesStmt>`
+        `</biblFull>`
+    `</sourceDesc>`
+`</fileDesc>`
+`[...]`
+`<profileDesc>`
+    `<langUsage>`
+        `<language>fr</language>`
+    `</langUsage>`
+`[...]`
 
-?
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-	
-<fileDesc>
-[...]
-    <publicationStmt>
-        <date>01/07/2010</date>
-        <availability>
-            Creative Commons Attribution-NoDerivs 3.0 Unported License
-        </availability>
-        <idno type="documentnumber">25</idno>
-    </publicationStmt>
-    <sourceDesc>
-        <biblFull>
-            <publicationStmt>
-                <date>01/07/2008</date>
-                <idno type="pp">10-27</idno>
-            </publicationStmt>
-            <notesStmt>
-                <note type="bibl">Référence bibliographique de l'édition papier de cet article.</note>
-            </notesStmt>
-        </biblFull>
-    </sourceDesc>
-</fileDesc>
-[...]
-<profileDesc>
-    <langUsage>
-        <language>fr</language>
-    </langUsage>
-[...]
+# text
+## front
+### Résumés
 
-text
-front
-Résumés
-
-Xpath :
+**Xpath **:
 
     Résumés
     /tei:TEI/tei:text/tei:front/tei:div[@type='abstract' and @xml:lang]
     Comme pour les titres traduits, l'attribut "xml:lang" est obligatoire avec un valeur au format ISO 639-1.
 
-Exemple :
+**Exemple **:
+`[...]`
+`<text>`
+    `<front>`
+`[...]`
+        `<div type="abstract" xml:lang="fr">`
+            `<p>Il était sur le dos, un dos aussi dur qu’une carapace, et, en relevant un peu la tête, il vit, bombé, brun, cloisonné par des arceaux plus rigides, son abdomen sur le haut duquel la couverture, prête à glisser tout à fait, ne tenait plus qu’à peine. Ses nombreuses pattes, lamentablement grêles par comparaison avec la corpulence qu’il avait par ailleurs, grouillaient désespérément sous ses yeux. « Qu’est-ce qui m’est arrivé ? » pensa-t-il.</p>`
+            `<p>Ce n’était pas un rêve. [...]</p>`
+        `</div>`
+        `<div type="abstract" xml:lang="en">`
+            `<p>"Oh, God", he thought, "what a strenuous career it is that I've chosen! Travelling day in and day out. Doing business like this takes much more effort than doing your own business at home, and on top of that there's the curse of travelling, worries about making train connections, bad and irregular food, contact with different people all the time so that you can never get to know anyone or become friendly with them. It can all go to Hell! "He felt a slight itch up on his belly; pushed himself slowly up on his back towards the headboard so that he could lift his head better; found where the itch was, and saw that it was covered with lots of little white spots which he didn't know what to make of; and when he tried to feel the place with one of his legs he drew it quickly back because as soon as he touched it he was overcome by a cold shudder. He slid back into his former position. "Getting up early all the time", he thought, "it makes you stupid. You've got to get enough sleep. Other travelling salesmen live a life of luxury. For instance, whenever I go back to the guest house during the morning to copy out the contract, these gentlemen are always still sitting there eating their breakfasts. I ought to just try that with my boss; I'd get kicked out on the spot. But who knows, maybe that would be the best thing for me. If I didn't have my parents to think about I'd have given in my notice a long time ago, I'd have gone up to the boss and told him just what I think, tell him everything I would, let him know just what I feel. He'd fall right off his desk! And it's a funny sort of business to be sitting up there at your desk, talking down at your subordinates from up there, especially when you have to go right up close because the boss is hard of hearing. Well, there's still some hope; once I've got the money together to pay off my parents' debt to him - another five or six years I suppose - that's definitely what I'll do. That's when I'll make the big change.</p>`
+        `</div>`
+        `<div type="abstract" xml:lang="es">`
+            `<p>Las preocupaciones son mucho mayores cuando se trabaja fuera, por no hablar de las molestias propias de los viajes: estar pendiente de los enlaces de los trenes; la comida mala, irregular; relaciones que cambian constantemente, que nunca llegan a ser verdaderamente cordiales, y en las que no tienen cabida los sentimientos. amsa era viajante de comercio-, y de la pared colgaba una estampa recientemente recortada de una revista ilustrada y puesta en un marco dorado.</p>`
+        `</div>`
+`[...]`
 
-?
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-	
-[...]
-<text>
-    <front>
-[...]
-        <div type="abstract" xml:lang="fr">
-            <p>Il était sur le dos, un dos aussi dur qu’une carapace, et, en relevant un peu la tête, il vit, bombé, brun, cloisonné par des arceaux plus rigides, son abdomen sur le haut duquel la couverture, prête à glisser tout à fait, ne tenait plus qu’à peine. Ses nombreuses pattes, lamentablement grêles par comparaison avec la corpulence qu’il avait par ailleurs, grouillaient désespérément sous ses yeux. « Qu’est-ce qui m’est arrivé ? » pensa-t-il.</p>
-            <p>Ce n’était pas un rêve. [...]</p>
-        </div>
-        <div type="abstract" xml:lang="en">
-            <p>"Oh, God", he thought, "what a strenuous career it is that I've chosen! Travelling day in and day out. Doing business like this takes much more effort than doing your own business at home, and on top of that there's the curse of travelling, worries about making train connections, bad and irregular food, contact with different people all the time so that you can never get to know anyone or become friendly with them. It can all go to Hell! "He felt a slight itch up on his belly; pushed himself slowly up on his back towards the headboard so that he could lift his head better; found where the itch was, and saw that it was covered with lots of little white spots which he didn't know what to make of; and when he tried to feel the place with one of his legs he drew it quickly back because as soon as he touched it he was overcome by a cold shudder. He slid back into his former position. "Getting up early all the time", he thought, "it makes you stupid. You've got to get enough sleep. Other travelling salesmen live a life of luxury. For instance, whenever I go back to the guest house during the morning to copy out the contract, these gentlemen are always still sitting there eating their breakfasts. I ought to just try that with my boss; I'd get kicked out on the spot. But who knows, maybe that would be the best thing for me. If I didn't have my parents to think about I'd have given in my notice a long time ago, I'd have gone up to the boss and told him just what I think, tell him everything I would, let him know just what I feel. He'd fall right off his desk! And it's a funny sort of business to be sitting up there at your desk, talking down at your subordinates from up there, especially when you have to go right up close because the boss is hard of hearing. Well, there's still some hope; once I've got the money together to pay off my parents' debt to him - another five or six years I suppose - that's definitely what I'll do. That's when I'll make the big change.</p>
-        </div>
-        <div type="abstract" xml:lang="es">
-            <p>Las preocupaciones son mucho mayores cuando se trabaja fuera, por no hablar de las molestias propias de los viajes: estar pendiente de los enlaces de los trenes; la comida mala, irregular; relaciones que cambian constantemente, que nunca llegan a ser verdaderamente cordiales, y en las que no tienen cabida los sentimientos. amsa era viajante de comercio-, y de la pared colgaba una estampa recientemente recortada de una revista ilustrada y puesta en un marco dorado.</p>
-        </div>
-[...]
-
-Notes de lecture et comptes rendus d’ouvrages
+### Notes de lecture et comptes rendus d’ouvrages
 
 Les notes de lecture et comptes rendus d’ouvrages sont à styler séparément en autant de fichiers. Ne pas intituler ce type de document « Note de lecture ».
 
@@ -473,7 +330,7 @@ Ces informations permettront un meilleur référencement et donneront la possibi
 
 Ces indications ne remplacent pas le titre du document. Il est nécessaire d’indiquer ce dernier, même s’il reprend les éléments indiqués par les styles « œuvre commentée ».
 
-Xpath :
+**Xpath **:
 
     Titre de l’œuvre commentée
     /tei:TEI/tei:text/tei:front/tei:div[@type='review']/tei:p[@rend='review-title']
@@ -487,36 +344,22 @@ Xpath :
     Date de publication de l’œuvre commentée
     /tei:TEI/tei:text/tei:front/tei:div[@type='review']/tei:p[@rend='review-date']
 
-Exemple :
+**Exemple **:
+`[...]`
+`<text>`
+    `<front>`
+`[...]`
+        `<div type="review">`
+            `<p rend="review-title">La métamorphose</p>`
+            `<p rend="review-author">Franz Kafka</p>`
+            `<p rend="review-bibliography">Franz Kafka, <hi rend="italic">La métaporphose</hi> [1938] , trad. de l'allemand par Alexandre Vialatte, 224 pages, 140 x 205 mm. Collection Du monde entier, Gallimard-nouv. ISBN 2070235157.</p>`
+            `<p rend="review-date">1938</p>`
+        `</div>`
+`[...]`
 
-?
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-	
-[...]
-<text>
-    <front>
-[...]
-        <div type="review">
-            <p rend="review-title">La métamorphose</p>
-            <p rend="review-author">Franz Kafka</p>
-            <p rend="review-bibliography">Franz Kafka, <hi rend="italic">La métaporphose</hi> [1938] , trad. de l'allemand par Alexandre Vialatte, 224 pages, 140 x 205 mm. Collection Du monde entier, Gallimard-nouv. ISBN 2070235157.</p>
-            <p rend="review-date">1938</p>
-        </div>
-[...]
+### Note de l’auteur, note de la rédaction, erratum, remerciements
 
-Note de l’auteur, note de la rédaction, erratum, remerciements
-
-Xpath :
+### Xpath :
 
     Note de l’auteur
     /tei:TEI/tei:text/tei:front/tei:note[@resp='author']/tei:p
@@ -533,118 +376,65 @@ Xpath :
     Remerciements
     /tei:TEI/tei:text/tei:front/tei:div[@type='ack']/tei:p
 
-Exemple :
+### Exemple :
+`[...]`
+`<text>`
+    `<front>`
+`[...]`
+        `<div type="ack">`
+            `<p>Je remercie le site Blind Text Generator qui a fourni tout le faux-texte de ce document.</p>`
+        `</div>`
+        `<div type="correction">`
+            `<p>L'erratum permet de signaler les modifications apportées au texte après sa publication.</p>`
+        `</div>`
+        `<note resp="editor">`
+            `<p>`
+                `Le texte de ce document a été généré sur le site <ref target="http://www.blindtextgenerator.com/">http://www.blindtextgenerator.com</​ref>.`
+            `</p>`
+        `</note>`
+        `<note resp="author">`
+            `<p>`
+                `Les résumés français, anglais et espagnol sont des extraits de <hi rend="italic">La Métamorphose</hi> de Franz Kafka.`
+            `</p>`
+        `</note>`
+    `</front>`
+`[...]`
 
-?
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-	
-[...]
-<text>
-    <front>
-[...]
-        <div type="ack">
-            <p>Je remercie le site Blind Text Generator qui a fourni tout le faux-texte de ce document.</p>
-        </div>
-        <div type="correction">
-            <p>L'erratum permet de signaler les modifications apportées au texte après sa publication.</p>
-        </div>
-        <note resp="editor">
-            <p>
-                Le texte de ce document a été généré sur le site <ref target="http://www.blindtextgenerator.com/">http://www.blindtextgenerator.com</​ref>.
-            </p>
-        </note>
-        <note resp="author">
-            <p>
-                Les résumés français, anglais et espagnol sont des extraits de <hi rend="italic">La Métamorphose</hi> de Franz Kafka.
-            </p>
-        </note>
-    </front>
-[...]
-
-body
-Structure du texte et intertitres
+## body
+### Structure du texte et intertitres
 
 Le texte du document doit être structuré par des sections (balises <div>).
 
 Les intertitres doivent être indiqués comme premier élément de la section dans une balise <head>avec un attribut de la forme subtype="level1"
 
-Exemple :
+**Exemple **:
+`<text>`
+        `<div>`
+            `<head subtype="level1">1. ...</head>`
+            `<div>`
+                `<head subtype="level2">1.1. ...</head>`
+                `<p>...</p>`
+                `<div>`
+                    `<head subtype="level3">1.1.1. ...</head>`
+                    `<p>...</p>`
+                `</div>`
+                `<div>`
+                    `<head subtype="level3">1.1.2. ...</head>`
+                    `<p>...</p>`
+                `</div>`
+            `</div>`
+            `<div>`
+                `<head  subtype="level2">1.2. ...</head>`
+                `<p>...</p>`
+            `</div>`
+        `</div>`
+        `<div>`
+            `<head subtype="level1">2. ...</head>`
+            `<p>...</p>`
+        `</div>`
+`[...]`
 
-?
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-	
-<text>
-        <div>
-            <head subtype="level1">1. ...</head>
-            <div>
-                <head subtype="level2">1.1. ...</head>
-                <p>...</p>
-                <div>
-                    <head subtype="level3">1.1.1. ...</head>
-                    <p>...</p>
-                </div>
-                <div>
-                    <head subtype="level3">1.1.2. ...</head>
-                    <p>...</p>
-                </div>
-            </div>
-            <div>
-                <head  subtype="level2">1.2. ...</head>
-                <p>...</p>
-            </div>
-        </div>
-        <div>
-            <head subtype="level1">2. ...</head>
-            <p>...</p>
-        </div>
-[...]
-
-Notes de bas de page et notes de fin
+### Notes de bas de page et notes de fin
 
 Elles doivent être insérées dans le texte, dans des balises <note> avec un attribut place pour indiquer le type de note et un attribut n pour indiquer le numéro de la note. Le contenu de la note doit impérativment être placé dans un ou plusieurs paragraphes.
 
