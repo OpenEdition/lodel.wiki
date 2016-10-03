@@ -13,7 +13,7 @@ Révision 28/04/2015 : ajout des spécifications pour les exemples de linguistiq
 Révision 23/10/2015 : ajout des spécifications pour l'utilisation de `<persName>`  
 
 **Sommaire**  
-[teiHeader](#teiheader)  
+[I. teiHeader](#teiheader)  
 [Titre, sous-titre, surtitre, titres traduits](#titre-sous-titre-surtitre-titres-traduits)  
 [Auteurs, traducteurs, éditeurs scientifiques et leur description](#auteurs-traducteurs-%C3%A9diteurs-scientifiques-et-leur-description)  
 [Utilisation de <name>](#utilisation-de-la-balise-name)  
@@ -23,12 +23,12 @@ Révision 23/10/2015 : ajout des spécifications pour l'utilisation de `<persNam
 [Dates de publication papier et électronique](#index--mots-cl%C3%A9s-keywords--g%C3%A9ographie--chronologie--th%C3%A8mes)  
 [Date de publication électronique et barrière mobile](#date-de-publication-%C3%A9lectronique-et-barri%C3%A8re-mobile)  
 [Autres métadonnées](#autres-m%C3%A9tadonn%C3%A9es)  
-[text](#text)  
-[front](#text)  
+[II. text](#text)  
+[II.1. front](#text)  
 [Résumés](#r%C3%A9sum%C3%A9s)  
 [Notes de lecture et comptes rendus d’ouvrages](#notes-de-lecture-et-comptes-rendus-douvrages)  
 [Note de l’auteur, note de la rédaction, erratum, remerciements](#note-de-lauteur-note-de-la-r%C3%A9daction-erratum-remerciements)  
-[body](#body)  
+[II.2. body](#body)  
 [Structure du texte et intertitres](#structure-du-texte-et-intertitres)  
 [Notes de bas de page et notes de fin](#notes-de-bas-de-page-et-notes-de-fin)  
 [Mises en forme du texte : balises <hi>, attributs rend et rendition](#mises-en-forme-du-texte--balises--attributs-rend-et-rendition)  
@@ -39,6 +39,7 @@ Révision 23/10/2015 : ajout des spécifications pour l'utilisation de `<persNam
 [Illustrations](#illustrations)  
 [Code](#code)  
 [Exemples de linguistique](#exemples-de-linguistique)  
+[II.3. Code](#code)   
 [Bibliographie](#bibliographie)  
 [Annexes](#annexes)  
 
@@ -1046,7 +1047,9 @@ b 	c’est e vous avez voulu (H3 / I=) 	savoir comment on pouvait se
   	bibliographic reference for example 1b
   	definition for example 1b
 
-## Bibliographie
+## Back
+
+### Bibliographie
 
 La bibliographie se compose avec les balises <listBibl> et <bibl>. La bibliographie ne peut pas contenir de section <div>, à la place on utilise des balises <listBibl> et <head> pour placer des intertitres (voir le Xpath). Les balises <listBibl> peuvent donc être imbriquées en fonction de la structuration des niveaux de titres dans la bibliographie.
 
@@ -1087,7 +1090,7 @@ Exemple :
 [...]
 ```
 
-## Annexes
+### Annexes
 
 Les annexes doivent être placées dans une section de type « appendix ». Cette section peut contenir tous les éléments utilisables dans le <body> : citation, illustrations...
 
