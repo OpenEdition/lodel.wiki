@@ -601,20 +601,22 @@ _Exemple_ :
 ```
 
 _Résultat HTML_ :  
-                  <blockquote>
-                    <p class="citation">Citation : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel. </p>
-                  </blockquote>
-                  <blockquote class="citationbis">
-                    <p class="citationbis">Citation bis : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel. </p>
-                  </blockquote>
-                  <blockquote class="citationter">
-                    <p class="citationter">Citation ter : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel.</p>
-                  </blockquote>
-                  <p class="question">Question : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel.</p>
-                  <p class="reponse">Réponse : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel.  </p>
-                  <p class="paragraphesansretrait">Paragraphe sans retrait : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel. </p>
-                  <p class="encadre">Encadré : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel. </p>
-                  <p class="epigraphe">              <em>En se réveillant un matin après des rêves agités, Gregor Samsa se retrouva, dans son lit, métamorphosé en un monstrueux insecte.</em>               <br />               Franz Kafka,              <em>La métamorphose</em>            </p>  
+```html
+<blockquote>
+ <p class="citation">Citation : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel. </p>
+</blockquote>
+<blockquote class="citationbis">
+ <p class="citationbis">Citation bis : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel. </p>
+</blockquote>
+<blockquote class="citationter">
+ <p class="citationter">Citation ter : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel.</p>
+</blockquote>
+<p class="question">Question : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel.</p>
+<p class="reponse">Réponse : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel.  </p>
+<p class="paragraphesansretrait">Paragraphe sans retrait : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel. </p>
+<p class="encadre">Encadré : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel. </p>
+<p class="epigraphe">              <em>En se réveillant un matin après des rêves agités, Gregor Samsa se retrouva, dans son lit, métamorphosé en un monstrueux insecte.</em>               <br />               Franz Kafka,              <em>La métamorphose</em>            </p>  
+```
 				  
 ### Listes
 
@@ -663,22 +665,24 @@ _Exemple_ :
 ```
 
 _Résultat HTML_ :
+```html
 <ul class="texte">
-                    <li>Fusce fermentum.
-                      <ul class="texte">
-                        <li>Nullam cursus lacinia erat.</li>
-                        <li>Praesent blandit laoreet nibh. </li>
-                      </ul>
-                    </li>
-                    <li>Fusce convallis metus id felis luctus adipiscing.
-                      <ol class="texte">
-                        <li>Pellentesque egestas, </li>
-                        <li>neque sit amet convallis pulvinar,</li>
-                        <li>justo nulla eleifend augue, </li>
-                        <li>ac auctor orci leo non est. </li>
-                      </ol>
-                    </li>
-                  </ul>
+ <li>Fusce fermentum.
+  <ul class="texte">
+   <li>Nullam cursus lacinia erat.</li>
+   <li>Praesent blandit laoreet nibh. </li>
+  </ul>
+ </li>
+ <li>Fusce convallis metus id felis luctus adipiscing.
+   <ol class="texte">
+    <li>Pellentesque egestas, </li>
+    <li>neque sit amet convallis pulvinar,</li>
+    <li>justo nulla eleifend augue, </li>
+    <li>ac auctor orci leo non est. </li>
+  </ol>
+ </li>
+</ul>
+```
 ### Tableaux
 
 Les tableaux doivent être décrits à l'aide des balises <table>, <row> et <cell>. Les attributs rows et cols permettent la fusion de cellules.
@@ -789,7 +793,7 @@ _Exemple_ :
 [...]
 ```
 
-_Résultat HTML_ :  
+_Résultat HTML (rendu)_ :  
                   <table id="Table1" class="texte">
                     <tr>
                       <td rowspan="2">
@@ -891,7 +895,7 @@ _Exemple_ :
 [...]
 ```
 
-_Résultat HTML_ :  
+_Résultat HTML (rendu)_ :  
                   <p class="paragraphesansretrait"><a href="http://www.openedition.org/">OpenEdition : portail de ressources électroniques en sciences humaines et sociales</a></p>
 
 ### Illustrations
@@ -946,13 +950,15 @@ _Exemple_ :
     </code>
 </p>
 
-_Résultat HTML_ :
-                  <p class="paragraphesansretrait"></p>
-                  <pre><code class="brush: xml;">[...]
+_Résultat HTML_ :  
+````html
+<p class="paragraphesansretrait"></p>
+<pre><code class="brush: xml;">[...]
 &lt;ref target="http://www.openedition.org/​"&gt;
-	OpenEdition : portail de ressources électroniques en sciences humaines et sociales
+OpenEdition : portail de ressources électroniques en sciences humaines et sociales
 &lt;/ref&gt;
 [...]</code></pre>
+``` 
 
 ### Exemples de linguistique
 
@@ -995,7 +1001,7 @@ _Exemple simple_ :
 [...]
 ```
 
-_Résultat HTML_ :  
+_Résultat HTML (rendu)_ :  
                   <table class="example">              
                     <tr>
                       <td>01</td>                
@@ -1047,7 +1053,7 @@ _Exemples imbriqués (sous-exemples)_ :
 [...]
 ```
 
-_Résultat HTML_ :  
+_Résultat HTML (rendu)_ :  
                   <table class="example">              
                     <tr>
                       <td>1</td>
