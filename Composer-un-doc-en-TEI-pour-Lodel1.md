@@ -949,9 +949,9 @@ _Exemple_ :
 ]]>
     </code>
 </p>
-
+```
 _Résultat HTML_ :  
-````html
+```html
 <p class="paragraphesansretrait"></p>
 <pre><code class="brush: xml;">[...]
 &lt;ref target="http://www.openedition.org/​"&gt;
