@@ -462,14 +462,15 @@ Curabitur ullamcorper ultricies nisi<note place="foot" n="4">
 [...]
 ```
 
-_Résultat HTML_:
-
-                  <p class="paragraphesansretrait">Curabitur ullamcorper ultricies nisi<a class="footnotecall" id="bodyftn1" href="#ftn1">4</a>. Nam eget dui.<a class="endnotecall" id="bodyftn2" href="#ftn2">i</a></p>
-                  <h3 class="texte"><a href="#tocfrom3n10" id="tocto3n10">Mises en forme du texte : balises <span style="color:#000096;">&lt;hi&gt;</span>, attributs <em>rend</em> 							et <em>rendition</em></a></h3>
-                  <p class="texte">Pour appliquer des mises en forme du texte, il est possible d’utiliser la balise <span style="color:#000096;">&lt;hi&gt;</span> avec un attribut rend ayant pour valeur : italic, bold, sup, sub, uppercase, smallcaps, underline </p>
-                  <p class="texte">Il est également possible d’utiliser la balise <span style="color:#000096;">&lt;hi&gt;</span> avec un attribut rendition faisant référence à un style défini au format css dans la header (/tei:TEI/tei:teiHeader/tei:encodingDesc/tei:tagsDecl) </p>
-                  <p class="texte"><strong>Exemple :</strong></p>
-                  <p class="paragraphesansretrait"></p>
+_Résultat HTML_:  
+```html
+<p class="paragraphesansretrait">Curabitur ullamcorper ultricies nisi<a class="footnotecall" id="bodyftn1" href="#ftn1">4</a>. Nam eget dui.<a class="endnotecall" id="bodyftn2" href="#ftn2">i</a></p>
+<h3 class="texte"><a href="#tocfrom3n10" id="tocto3n10">Mises en forme du texte : balises <span style="color:#000096;">&lt;hi&gt;</span>, attributs <em>rend</em> 							et <em>rendition</em></a></h3>
+<p class="texte">Pour appliquer des mises en forme du texte, il est possible d’utiliser la balise <span style="color:#000096;">&lt;hi&gt;</span> avec un attribut rend ayant pour valeur : italic, bold, sup, sub, uppercase, smallcaps, underline </p>
+<p class="texte">Il est également possible d’utiliser la balise <span style="color:#000096;">&lt;hi&gt;</span> avec un attribut rendition faisant référence à un style défini au format css dans la header (/tei:TEI/tei:teiHeader/tei:encodingDesc/tei:tagsDecl) </p>
+<p class="texte"><strong>Exemple :</strong></p>
+<p class="paragraphesansretrait"></p>
+```
 
 ### Mises en forme du texte : balises hi, attributs rend et rendition
 
@@ -509,39 +510,40 @@ _Exemple_ :
         </div>
 [...]
 ```
-_Résultat HTML_ :  
-                  <p class="paragraphesansretrait"><em>Aenean <sup>commodo</sup></em> ligula eget dolor. Aenean massa. <em><strong>Cum sociis</strong></em> 							natoque <em><span style="text-decoration:underline;">penatibus et magnis</span></em> 							dis <em><strong><span style="text-decoration:underline;">parturient montes</span></strong></em>, nascetur <strong><span style="text-decoration:underline;">ridiculus mus</span></strong>.</p>
-                  <h3 class="texte"><a href="#tocfrom3n11" id="tocto3n11">Citations et styles de paragraphe (question, réponse, paragraphe sans retrait, encadré, épigraphe)</a></h3>
-                  <p class="texte">Les styles internes suivants sont déclarés dans le modèle éditorial</p>
-                  <p class="texte"><strong>Xpath  :</strong></p>
-                  <ul class="texte">
-                    <li>
-                      <p class="texte">Citation<br />//tei:q[@rend='quotation']</p>
-                    </li>
-                    <li>
-                      <p class="texte">Citation bis<br />//tei:q[@rend='quotation2']</p>
-                    </li>
-                    <li>
-                      <p class="texte">Citation ter<br />//tei:q[@rend='quotation3']</p>
-                    </li>
-                    <li>
-                      <p class="texte">Question<br />//tei:p[@rend='question']</p>
-                    </li>
-                    <li>
-                      <p class="texte">Réponse<br />//tei:p[@rend='answer']</p>
-                    </li>
-                    <li>
-                      <p class="texte">Paragraphe sans retrait<br />//tei:p[@rend='noindent']</p>
-                    </li>
-                    <li>
-                      <p class="texte">Encadré<br />//tei:p[@rend='box']</p>
-                    </li>
-                    <li>
-                      <p class="texte">Epigraphe<br />//tei:p[@rend='epigraph']</p>
-                    </li>
-                  </ul>
-                  <p class="texte"><strong>Exemple :</strong></p>
-                  <p class="paragraphesansretrait"></p>
+_Résultat HTML (rendu)_ :  
+
+<p class="paragraphesansretrait"><em>Aenean <sup>commodo</sup></em> ligula eget dolor. Aenean massa. <em><strong>Cum sociis</strong></em> 							natoque <em><span style="text-decoration:underline;">penatibus et magnis</span></em> 							dis <em><strong><span style="text-decoration:underline;">parturient montes</span></strong></em>, nascetur <strong><span style="text-decoration:underline;">ridiculus mus</span></strong>.</p>
+<h3 class="texte"><a href="#tocfrom3n11" id="tocto3n11">Citations et styles de paragraphe (question, réponse, paragraphe sans retrait, encadré, épigraphe)</a></h3>
+<p class="texte">Les styles internes suivants sont déclarés dans le modèle éditorial</p>
+<p class="texte"><strong>Xpath  :</strong></p>
+<ul class="texte">
+<li>
+ <p class="texte">Citation<br />//tei:q[@rend='quotation']</p>
+</li>
+<li>
+ <p class="texte">Citation bis<br />//tei:q[@rend='quotation2']</p>
+</li>
+<li>
+ <p class="texte">Citation ter<br />//tei:q[@rend='quotation3']</p>
+</li>
+<li>
+ <p class="texte">Question<br />//tei:p[@rend='question']</p>
+</li>
+<li>
+ <p class="texte">Réponse<br />//tei:p[@rend='answer']</p>
+</li>
+<li>
+ <p class="texte">Paragraphe sans retrait<br />//tei:p[@rend='noindent']</p>
+</li>
+<li>
+ <p class="texte">Encadré<br />//tei:p[@rend='box']</p>
+</li>
+<li>
+ <p class="texte">Epigraphe<br />//tei:p[@rend='epigraph']</p>
+</li>
+</ul>
+<p class="texte"><strong>Exemple :</strong></p>
+<p class="paragraphesansretrait"></p>
 
 ### Citations et styles de paragraphe (question, réponse, paragraphe sans retrait, encadré, épigraphe)
 
