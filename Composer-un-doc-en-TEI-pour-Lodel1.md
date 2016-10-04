@@ -464,7 +464,6 @@ Curabitur ullamcorper ultricies nisi<note place="foot" n="4">
 
 _Résultat HTML_:
 
-<p class="texte"><strong>Résultat :</strong></p>
                   <p class="paragraphesansretrait">Curabitur ullamcorper ultricies nisi<a class="footnotecall" id="bodyftn1" href="#ftn1">4</a>. Nam eget dui.<a class="endnotecall" id="bodyftn2" href="#ftn2">i</a></p>
                   <h3 class="texte"><a href="#tocfrom3n10" id="tocto3n10">Mises en forme du texte : balises <span style="color:#000096;">&lt;hi&gt;</span>, attributs <em>rend</em> 							et <em>rendition</em></a></h3>
                   <p class="texte">Pour appliquer des mises en forme du texte, il est possible d’utiliser la balise <span style="color:#000096;">&lt;hi&gt;</span> avec un attribut rend ayant pour valeur : italic, bold, sup, sub, uppercase, smallcaps, underline </p>
@@ -510,9 +509,39 @@ _Exemple_ :
         </div>
 [...]
 ```
-_Résultat HTML_ :
-
-Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.
+_Résultat HTML_ :  
+                  <p class="paragraphesansretrait"><em>Aenean <sup>commodo</sup></em> ligula eget dolor. Aenean massa. <em><strong>Cum sociis</strong></em> 							natoque <em><span style="text-decoration:underline;">penatibus et magnis</span></em> 							dis <em><strong><span style="text-decoration:underline;">parturient montes</span></strong></em>, nascetur <strong><span style="text-decoration:underline;">ridiculus mus</span></strong>.</p>
+                  <h3 class="texte"><a href="#tocfrom3n11" id="tocto3n11">Citations et styles de paragraphe (question, réponse, paragraphe sans retrait, encadré, épigraphe)</a></h3>
+                  <p class="texte">Les styles internes suivants sont déclarés dans le modèle éditorial</p>
+                  <p class="texte"><strong>Xpath  :</strong></p>
+                  <ul class="texte">
+                    <li>
+                      <p class="texte">Citation<br />//tei:q[@rend='quotation']</p>
+                    </li>
+                    <li>
+                      <p class="texte">Citation bis<br />//tei:q[@rend='quotation2']</p>
+                    </li>
+                    <li>
+                      <p class="texte">Citation ter<br />//tei:q[@rend='quotation3']</p>
+                    </li>
+                    <li>
+                      <p class="texte">Question<br />//tei:p[@rend='question']</p>
+                    </li>
+                    <li>
+                      <p class="texte">Réponse<br />//tei:p[@rend='answer']</p>
+                    </li>
+                    <li>
+                      <p class="texte">Paragraphe sans retrait<br />//tei:p[@rend='noindent']</p>
+                    </li>
+                    <li>
+                      <p class="texte">Encadré<br />//tei:p[@rend='box']</p>
+                    </li>
+                    <li>
+                      <p class="texte">Epigraphe<br />//tei:p[@rend='epigraph']</p>
+                    </li>
+                  </ul>
+                  <p class="texte"><strong>Exemple :</strong></p>
+                  <p class="paragraphesansretrait"></p>
 
 ### Citations et styles de paragraphe (question, réponse, paragraphe sans retrait, encadré, épigraphe)
 
@@ -570,24 +599,21 @@ _Exemple_ :
 ```
 
 _Résultat HTML_ :  
-
-    Citation : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel.  
-
-    Citation bis : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel.  
-
-    Citation ter : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel.  
-
-Question : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel.
-
-Réponse : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel.
-
-Paragraphe sans retrait : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel.
-
-Encadré : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel.
-
-En se réveillant un matin après des rêves agités, Gregor Samsa se retrouva, dans son lit, métamorphosé en un monstrueux insecte.
-Franz Kafka, La métamorphose
-
+                  <blockquote>
+                    <p class="citation">Citation : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel. </p>
+                  </blockquote>
+                  <blockquote class="citationbis">
+                    <p class="citationbis">Citation bis : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel. </p>
+                  </blockquote>
+                  <blockquote class="citationter">
+                    <p class="citationter">Citation ter : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel.</p>
+                  </blockquote>
+                  <p class="question">Question : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel.</p>
+                  <p class="reponse">Réponse : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel.  </p>
+                  <p class="paragraphesansretrait">Paragraphe sans retrait : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel. </p>
+                  <p class="encadre">Encadré : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus condimentum accumsan quam, non hendrerit lacus posuere vel. </p>
+                  <p class="epigraphe">              <em>En se réveillant un matin après des rêves agités, Gregor Samsa se retrouva, dans son lit, métamorphosé en un monstrueux insecte.</em>               <br />               Franz Kafka,              <em>La métamorphose</em>            </p>  
+				  
 ### Listes
 
 Il est possible d'utiliser des listes ordonnées ou non ordonées et bien-sûr de les imbriquer.
@@ -635,16 +661,22 @@ _Exemple_ :
 ```
 
 _Résultat HTML_ :
-
-    Fusce fermentum.
-        Nullam cursus lacinia erat.
-        Praesent blandit laoreet nibh.
-    Fusce convallis metus id felis luctus adipiscing.
-        Pellentesque egestas,
-        neque sit amet convallis pulvinar,
-        justo nulla eleifend augue,
-        ac auctor orci leo non est.
-
+<ul class="texte">
+                    <li>Fusce fermentum.
+                      <ul class="texte">
+                        <li>Nullam cursus lacinia erat.</li>
+                        <li>Praesent blandit laoreet nibh. </li>
+                      </ul>
+                    </li>
+                    <li>Fusce convallis metus id felis luctus adipiscing.
+                      <ol class="texte">
+                        <li>Pellentesque egestas, </li>
+                        <li>neque sit amet convallis pulvinar,</li>
+                        <li>justo nulla eleifend augue, </li>
+                        <li>ac auctor orci leo non est. </li>
+                      </ol>
+                    </li>
+                  </ul>
 ### Tableaux
 
 Les tableaux doivent être décrits à l'aide des balises <table>, <row> et <cell>. Les attributs rows et cols permettent la fusion de cellules.
@@ -755,73 +787,93 @@ _Exemple_ :
 [...]
 ```
 
-_Résultat HTML_ :
-
-Lots
-	
-
-Données 1
-	
-
-Données 2
-	
-
-Total
-
-Total 1ère partie
-	
-
-Total 2e partie
-
-1er lot
-	
-
-12 %
-	
-
-27 %
-	
-
-91 %
-	
-
-98 %
-
-26 %
-	
-
-45 %
-	
-
-97 %
-	
-
-92 %
-
-2nd lot
-	
-
-24 %
-	
-
-85 %
-	
-
-91 %
-	
-
-94 %
-
-54 %
-	
-
-54 %
-	
-
-92 %
-	
-
-92 %
+_Résultat HTML_ :  
+                  <table id="Table1" class="texte">
+                    <tr>
+                      <td rowspan="2">
+                        <p class="texte">Lots</p>
+                      </td>
+                      <td rowspan="2">
+                        <p class="texte">Données 1</p>
+                      </td>
+                      <td rowspan="2">
+                        <p class="texte">Données 2</p>
+                      </td>
+                      <td colspan="2">
+                        <p class="texte">Total</p>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <p class="texte">Total 1<sup>ère</sup> partie</p>
+                      </td>
+                      <td>
+                        <p class="texte">Total 2<sup>e</sup> partie</p>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td rowspan="2">
+                        <p class="texte"> 1<sup>er</sup> lot</p>
+                      </td>
+                      <td>
+                        <p class="texte">12 %</p>
+                      </td>
+                      <td>
+                        <p class="texte">27 %</p>
+                      </td>
+                      <td>
+                        <p class="texte">91 %</p>
+                      </td>
+                      <td>
+                        <p class="texte">98 %</p>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <p class="texte">26 %</p>
+                      </td>
+                      <td>
+                        <p class="texte">45 %</p>
+                      </td>
+                      <td>
+                        <p class="texte">97 %</p>
+                      </td>
+                      <td>
+                        <p class="texte">92 %</p>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td rowspan="2">
+                        <p class="texte">2<sup>nd</sup> lot</p>
+                      </td>
+                      <td>
+                        <p class="texte">24 %</p>
+                      </td>
+                      <td>
+                        <p class="texte">85 %</p>
+                      </td>
+                      <td>
+                        <p class="texte">91 %</p>
+                      </td>
+                      <td>
+                        <p class="texte">94 %</p>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <p class="texte">54 %</p>
+                      </td>
+                      <td>
+                        <p class="texte">54 %</p>
+                      </td>
+                      <td>
+                        <p class="texte">92 %</p>
+                      </td>
+                      <td>
+                        <p class="texte">92 %</p>
+                      </td>
+                    </tr>
+                  </table>
 
 ### Liens hypertextes
 
@@ -837,9 +889,8 @@ _Exemple_ :
 [...]
 ```
 
-_Résultat HTML_ :
-
-OpenEdition : portail de ressources électroniques en sciences humaines et sociales
+_Résultat HTML_ :  
+                  <p class="paragraphesansretrait"><a href="http://www.openedition.org/">OpenEdition : portail de ressources électroniques en sciences humaines et sociales</a></p>
 
 ### Illustrations
 
@@ -894,12 +945,12 @@ _Exemple_ :
 </p>
 
 _Résultat HTML_ :
-[...]
-<ref target="http://www.openedition.org/​">
-    OpenEdition : portail de ressources électroniques en sciences humaines et sociales
-</ref>
-[...]
-```
+                  <p class="paragraphesansretrait"></p>
+                  <pre><code class="brush: xml;">[...]
+&lt;ref target="http://www.openedition.org/​"&gt;
+	OpenEdition : portail de ressources électroniques en sciences humaines et sociales
+&lt;/ref&gt;
+[...]</code></pre>
 
 ### Exemples de linguistique
 
@@ -942,11 +993,24 @@ _Exemple simple_ :
 [...]
 ```
 
-_Résultat HTML_ :
-01 	quand vous dites vous êtes allé donner un cours (H4 / I++) 	en fait (H3 / I=)
-  	when you say you went to give a class 	in fact
-  	My bibliographic reference
-  	My definition (cf <gloss> dans la documentation de référence de la TEI)
+_Résultat HTML_ :  
+                  <table class="example">              
+                    <tr>
+                      <td>01</td>                
+                      <td>quand vous dites vous êtes allé donner un cours (H4 / I++)</td>                
+                      <td>en fait (H3 / I=)</td>              </tr>              
+                    <tr>
+                      <td> </td>                
+                      <td>when you say you went to give a class</td>                
+                      <td>in fact</td>              </tr>               
+                    <tr>
+                      <td> </td>
+                      <td class="bibl" colspan="2">My bibliographic reference</td>
+                    </tr>               
+                    <tr>
+                      <td> </td>
+                      <td class="gloss" colspan="2">My definition (cf &lt;gloss&gt; dans la documentation de référence de la TEI)</td>
+                    </tr>            </table>
 
 _Exemples imbriqués (sous-exemples)_ :
 
@@ -981,17 +1045,52 @@ _Exemples imbriqués (sous-exemples)_ :
 [...]
 ```
 
-_Résultat HTML_ :
-1 	
-a 	quand vous dites vous êtes allé donner un cours (H4 / I++) 	en fait (H3 / I=)
-  	when you say you went to give a class 	in fact
-  	bibliographic reference for example 1a
-  	definition for example 1a
-  	
-b 	c’est e vous avez voulu (H3 / I=) 	savoir comment on pouvait se
-  	it’s er you wanted 	to know how one could
-  	bibliographic reference for example 1b
-  	definition for example 1b
+_Résultat HTML_ :  
+                  <table class="example">              
+                    <tr>
+                      <td>1</td>
+                      <td>
+                        <table class="example">                
+                          <tr>
+                            <td>a</td>                  
+                            <td>quand vous dites vous êtes allé donner un cours (H4 / I++)</td>                  
+                            <td>en fait (H3 / I=)</td>                </tr>                
+                          <tr>
+                            <td> </td>                  
+                            <td>when you say you went to give a class</td>                  
+                            <td>in fact</td>                </tr>                
+                          <tr>
+                            <td> </td>
+                            <td class="bibl" colspan="2">bibliographic reference for example 1a</td>
+                          </tr>                
+                          <tr>
+                            <td> </td>
+                            <td class="gloss" colspan="2">definition for example 1a</td>
+                          </tr>              </table>
+                      </td>
+                    </tr>               
+                    <tr>
+                      <td> </td>
+                      <td>
+                        <table class="example">                
+                          <tr>
+                            <td>b</td>                  
+                            <td>c’est e vous avez voulu (H3 / I=)</td>                  
+                            <td>savoir comment on pouvait se</td>                </tr>                
+                          <tr>
+                            <td> </td>                  
+                            <td>it’s er you wanted</td>                  
+                            <td>to know how one could</td>                </tr>                
+                          <tr>
+                            <td> </td>
+                            <td class="bibl" colspan="2">bibliographic reference for example 1b</td>
+                          </tr>                
+                          <tr>
+                            <td> </td>
+                            <td class="gloss" colspan="2">definition for example 1b</td>
+                          </tr>              </table>
+                      </td>
+                    </tr>            </table>
 
 ## Back
 
