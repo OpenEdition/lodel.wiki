@@ -680,7 +680,7 @@ _Résultat HTML_ :
 ```
 ### Tableaux
 
-Les tableaux doivent être décrits à l'aide des balises <table>, <row> et <cell>. Les attributs rows et cols permettent la fusion de cellules.
+Les tableaux doivent être décrits à l'aide des balises `<table>`, `<row>` et `<cell>`. Les attributs rows et cols permettent la fusion de cellules.
 
 _Xpath_  :  
 - //tei:table  
