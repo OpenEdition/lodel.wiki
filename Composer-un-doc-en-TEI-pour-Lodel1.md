@@ -462,10 +462,10 @@ Curabitur ullamcorper ultricies nisi<note place="foot" n="4">
 [...]
 ```
 
-_Résultat HTML_:  
-```html
+_Résultat HTML (rendu)_:  
+
 <p class="paragraphesansretrait">Curabitur ullamcorper ultricies nisi<a class="footnotecall" id="bodyftn1" href="#ftn1">4</a>. Nam eget dui.<a class="endnotecall" id="bodyftn2" href="#ftn2">i</a></p>
-```
+
 
 ### Mises en forme du texte : balises hi, attributs rend et rendition
 
