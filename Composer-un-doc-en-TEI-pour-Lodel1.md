@@ -969,13 +969,13 @@ Des spécifications particulières ont été définies pour permettre la publica
 _Xpath_ :  
 - Exemple avec type (attribut 'type') et numéro (attribut 'n'). La valeur de l'attribut 'type' n'est pas imposée mais la recommandation est d'utiliser type="example".  
     //tei:quote[@type][@n]  
-- Les lignes sont définies dans des éléments <quote>  
+- Les lignes sont définies dans des éléments `<quote>`  
     //tei:quote[@type][@n]/tei:quote  
-- Les segments de chaque ligne à aligner verticalement sont définis dans des éléments <seg>  
+- Les segments de chaque ligne à aligner verticalement sont définis dans des éléments `<seg>`  
     //tei:quote[@type][@n]/tei:quote/tei:seg  
-- La référence bibliographique de l'exemple est définie dans un élément <bibl>  
+- La référence bibliographique de l'exemple est définie dans un élément `<bibl>`  
     //tei:quote[@type][@n]/tei:bibl  
-- La glose ou définition associée à l'exemple est définie dans un élément <gloss>  
+- La glose ou définition associée à l'exemple est définie dans un élément `<gloss>`  
     //tei:quote[@type][@n]/tei:gloss  
 
 _Exemple simple_ :
