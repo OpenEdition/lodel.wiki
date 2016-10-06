@@ -443,7 +443,7 @@ _Exemple_:
 
 ### Notes de bas de page et notes de fin
 
-Elles doivent être insérées dans le texte, dans des balises <note> avec un attribut place pour indiquer le type de note et un attribut n pour indiquer le numéro de la note. Le contenu de la note doit impérativment être placé dans un ou plusieurs paragraphes.
+Elles doivent être insérées dans le texte, dans des balises `<note>` avec un attribut place pour indiquer le type de note et un attribut n pour indiquer le numéro de la note. Le contenu de la note doit impérativement être placé dans un ou plusieurs paragraphes.
 
 _Xpath_:  
 - Note de bas de page  
