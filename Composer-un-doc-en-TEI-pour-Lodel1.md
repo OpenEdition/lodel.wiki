@@ -47,7 +47,7 @@ Révision 23/10/2015 : ajout des spécifications pour l'utilisation de `<persNam
 ## Titre, sous-titre, surtitre, titres traduits
 
 Veiller à ce que chaque titre :
-- constitue un seul paragraphe, sans saut de ligne (<lb />) ;  
+- constitue un seul paragraphe, sans saut de ligne (balise lb) ;  
 - soit affiché en minuscules sauf initiale ;  
 - ne soit pas terminé par un point.
 
