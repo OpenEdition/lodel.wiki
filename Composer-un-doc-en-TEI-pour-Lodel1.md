@@ -13,7 +13,7 @@ Révision 28/04/2015 : ajout des spécifications pour les exemples de linguistiq
 Révision 23/10/2015 : ajout des spécifications pour l'utilisation de `<persName>`  
 
 **Sommaire**  
-[I. teiHeader](#teiheader)  
+[I. **teiHeader**](#teiheader)  
 [Titre, sous-titre, surtitre, titres traduits](#titre-sous-titre-surtitre-titres-traduits)  
 [Auteurs, traducteurs, éditeurs scientifiques et leur description](#auteurs-traducteurs-%C3%A9diteurs-scientifiques-et-leur-description)  
 [Utilisation de <name>](#utilisation-de-la-balise-name)  
@@ -23,12 +23,12 @@ Révision 23/10/2015 : ajout des spécifications pour l'utilisation de `<persNam
 [Dates de publication papier et électronique](#index--mots-cl%C3%A9s-keywords--g%C3%A9ographie--chronologie--th%C3%A8mes)  
 [Date de publication électronique et barrière mobile](#date-de-publication-%C3%A9lectronique-et-barri%C3%A8re-mobile)  
 [Autres métadonnées](#autres-m%C3%A9tadonn%C3%A9es)  
-[II. text](#text)  
-[II.1. front](#text)  
+[II. **text**](#text)  
+[II.1. **front**](#text)  
 [Résumés](#r%C3%A9sum%C3%A9s)  
 [Notes de lecture et comptes rendus d’ouvrages](#notes-de-lecture-et-comptes-rendus-douvrages)  
 [Note de l’auteur, note de la rédaction, erratum, remerciements](#note-de-lauteur-note-de-la-r%C3%A9daction-erratum-remerciements)  
-[II.2. body](#body)  
+[II.2. **body**](#body)  
 [Structure du texte et intertitres](#structure-du-texte-et-intertitres)  
 [Notes de bas de page et notes de fin](#notes-de-bas-de-page-et-notes-de-fin)  
 [Mises en forme du texte : balises <hi>, attributs rend et rendition](#mises-en-forme-du-texte--balises-hi-attributs-rend-et-rendition)  
@@ -39,7 +39,7 @@ Révision 23/10/2015 : ajout des spécifications pour l'utilisation de `<persNam
 [Illustrations](#illustrations)  
 [Code](#code)  
 [Exemples de linguistique](#exemples-de-linguistique)  
-[II.3. Back](#back)
+[II.3. **back**](#back)  
 [Bibliographie](#bibliographie)  
 [Annexes](#annexes)  
 
