@@ -925,7 +925,7 @@ _Exemple_ :
 
 ### Code
 
-La balise <code> peut contenir des instructions de langages de programmation. Ce code doit être inclut dans un CDATA.
+La balise `<code>` peut contenir des instructions de langages de programmation. Ce code doit être inclut dans un CDATA.
 
 _Xpath_ :
 
