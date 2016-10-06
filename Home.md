@@ -29,7 +29,7 @@ Lodel existe depuis longtemps. La base de Lodel date de la première moitié des
 Donc pour résumer, la prise en main n'est pas simple et il faut disposer de compétences informatiques et de persévérance pour l'utiliser...
 
 ## Machine virtuelle
-[Une machine virtuelle avec une installation fonctionnelle de Lodel + OTX sous Debian est téléchargeable ici](http://lodel.org/download/vms). Elle permettra de tester facilement le logiciel et de comparer sa configuration avec une installation fonctionnelle.
+[Une machine virtuelle avec une installation fonctionnelle de Lodel + OTX sous Debian est téléchargeable ici](http://lodel.org/downloads/vms). Elle permettra de tester facilement le logiciel et de comparer sa configuration avec une installation fonctionnelle.
 
 ## Maquette
 La maquette (templates et CSS) utilisée par Revues.org n'est pas distribuée avec Lodel (la maquette distribuée a près de 15 ans et peut difficilement être utilisée en l'état). Pour produire un site avec Lodel, il faut donc prévoir de réaliser sa propre maquette en utilisant le langage de template de Lodel : Lodelscript. La documentation Lodelscript est disponible à cette adresse https://github.com/OpenEdition/lodel/wiki/Lodelscript et la maquette distribuée peut servir d'exemple.
