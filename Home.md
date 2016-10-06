@@ -58,4 +58,4 @@ Elle ne sera pas publiée avant mi 2017.
 C'est une version réécrite from scratch en python. Nous publierons des scripts permettant la migration des données de Lodel 1 vers Lodel 2, mais il faudra reprendre l'intégration des templates faits pour Lodel 0.8-1.0. La migration sera possible mais il est probable qu'elle ne sera pas triviale.
 
 Dans l'immédiat, nous espérons que la machine virtuelle et la correction d'OTX vous permettront d'avancer.
-N'hésitez pas à nous contacter pour toute question sur ce logiciel et l'édition électronique ouverte, merci !
+[N'hésitez pas à nous contacter](lodel@lodel.org) pour toute question sur ce logiciel et l'édition électronique ouverte, merci !
