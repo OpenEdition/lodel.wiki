@@ -1137,7 +1137,7 @@ _Exemple_ :
 
 ### Annexes
 
-Les annexes doivent être placées dans une section de type « appendix ». Cette section peut contenir tous les éléments utilisables dans le <body> : citation, illustrations...
+Les annexes doivent être placées dans une section de type « appendix ». Cette section peut contenir tous les éléments utilisables dans le `<body>` : citation, illustrations...
 
 _Xpath_:  
 -  /tei:TEI/tei:text/tei:back/tei:div[@type='appendix']  
