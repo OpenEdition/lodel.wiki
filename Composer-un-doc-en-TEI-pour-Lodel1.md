@@ -111,7 +111,7 @@ _Xpath_ :
 
 ### Description des contributeurs
 
-Pour chacun de ces contributeurs, il est possible de donner une description. La description générale du contributeur est donnée dans la balise <affiliation>. Il est également possible d'utiliser d'autres balises pour préciser l'affiliation, la fonction, le courriel, le préfixe et le site web.
+Pour chacun de ces contributeurs, il est possible de donner une description. La description générale du contributeur est donnée dans la balise `<affiliation>`. Il est également possible d'utiliser d'autres balises pour préciser l'affiliation, la fonction, le courriel, le préfixe et le site web.
 
 _Xpath_:  
 - Description d'auteur
