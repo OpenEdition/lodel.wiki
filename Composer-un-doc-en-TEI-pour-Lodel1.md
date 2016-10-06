@@ -465,11 +465,6 @@ Curabitur ullamcorper ultricies nisi<note place="foot" n="4">
 _Résultat HTML_:  
 ```html
 <p class="paragraphesansretrait">Curabitur ullamcorper ultricies nisi<a class="footnotecall" id="bodyftn1" href="#ftn1">4</a>. Nam eget dui.<a class="endnotecall" id="bodyftn2" href="#ftn2">i</a></p>
-<h3 class="texte"><a href="#tocfrom3n10" id="tocto3n10">Mises en forme du texte : balises <span style="color:#000096;">&lt;hi&gt;</span>, attributs <em>rend</em> 							et <em>rendition</em></a></h3>
-<p class="texte">Pour appliquer des mises en forme du texte, il est possible d’utiliser la balise <span style="color:#000096;">&lt;hi&gt;</span> avec un attribut rend ayant pour valeur : italic, bold, sup, sub, uppercase, smallcaps, underline </p>
-<p class="texte">Il est également possible d’utiliser la balise <span style="color:#000096;">&lt;hi&gt;</span> avec un attribut rendition faisant référence à un style défini au format css dans la header (/tei:TEI/tei:teiHeader/tei:encodingDesc/tei:tagsDecl) </p>
-<p class="texte"><strong>Exemple :</strong></p>
-<p class="paragraphesansretrait"></p>
 ```
 
 ### Mises en forme du texte : balises hi, attributs rend et rendition
