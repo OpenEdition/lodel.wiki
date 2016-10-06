@@ -1,5 +1,5 @@
 
-Le wiki de Lodel hébergé jusque-là à l'adresse <http://lodel.org/wiki> est en cours de migration et mise à jour sur GitHub. N'hésitez à pas contribuer à cette entreprise !
+Bienvenue sur le wiki de Lodel ! Pour une présentation générale de Lodel, visitez [lodel.org](http://lodel.org) .
 
 Les pages de documentation actuellement à jour sur GitHub sont les suivantes :
 * Migrations
@@ -16,8 +16,8 @@ Les pages de documentation actuellement à jour sur GitHub sont les suivantes :
 * [Plugins](Plugins)
 * [FAQ](FAQ)
 
-Lodel 
-Lodel est un logiciel libre. Il est développé à 99.9% par le Cléo qui produit les plateformes d'OpenEdition (dont Revues.org et OpenEdition Books). Le code est partagé sous licence GPL 2 sur GitHub mais notre équipe est réduite et a beaucoup évolué ces dernières années. Nous disposons de peu de temps pour répondre aux questions posées sur la liste. 
+# Lodel 
+Lodel est un logiciel libre. Il est développé à 99.9% par [le Cléo](http://cleo.openedition.org) qui produit les plateformes d'[OpenEdition](http://OpenEdition.org) (dont [Revues.org](http://revues.org) et [OpenEdition Books](http://Books.OpenEdition.org)). Le code est partagé [sous licence GPLv2](https://github.com/OpenEdition/lodel/blob/master/COPYING) sur GitHub mais notre équipe est réduite et a beaucoup évolué ces dernières années. Nous disposons de peu de temps pour répondre aux questions posées sur la liste. 
 Nous remercions au passage tous les abonnés qui prennent le temps de proposer des réponses.
 
 Lodel est peu documenté. Lire le code et les logs d'erreur est souvent la seule méthode pour résoudre les problèmes.
@@ -27,14 +27,14 @@ Lodel existe depuis longtemps. La base de Lodel date de la première moitié des
 
 Donc pour résumer, la prise en main n'est pas simple et il faut disposer de compétences informatiques et de persévérance pour l'utiliser...
 
-Machine virtuelle
-Comme l'a indiqué Bruno Cénou dans un précédent message, nous allons bientôt distribuer un machine virtuelle avec une installation fonctionnelle de Lodel + OTX. Elle permettra de tester facilement le logiciel et de comparer sa configuration avec une installation fonctionnelle.
+## Machine virtuelle
+[Une machine virtuelle avec une installation fonctionnelle de Lodel + OTX sous Debian est téléchargeable ici](http://lodel.org/download/vms). Elle permettra de tester facilement le logiciel et de comparer sa configuration avec une installation fonctionnelle.
 
-Maquette
-La maquette utilisée par Revues.org n'est pas distribuée avec Lodel. La maquette distribuée a près de 15 ans et peut difficilement être utilisée en l'état. Pour produire un site avec Lodel, il faut donc prévoir de réaliser sa propre maquette en utilisant le langage de template de Lodel : Lodelscript. La documentation Lodelscript est disponible à cette adressehttps://github.com/OpenEdition/lodel/wiki/Lodelscript et la maquette distribuée peut servir d'exemple.
+## Maquette
+La maquette (templates et CSS) utilisée par Revues.org n'est pas distribuée avec Lodel (la maquette distribuée a près de 15 ans et peut difficilement être utilisée en l'état). Pour produire un site avec Lodel, il faut donc prévoir de réaliser sa propre maquette en utilisant le langage de template de Lodel : Lodelscript. La documentation Lodelscript est disponible à cette adresse https://github.com/OpenEdition/lodel/wiki/Lodelscript et la maquette distribuée peut servir d'exemple.
 
 Autres services utilisés dans Revues.org mais qui ne sont pas compris dans Lodel
-Le Cléo produit pour la plateforme Revues.org des sites de revues basés sur Lodel, mais aussi des services qui ne sont pas produits par Lodel : entrepôt OAI, moteur de recherche, versions pdf et epubs des articles notamment. Ces fonctionnalités sont développées avec d'autres technologies. Vous ne les trouverez pas dans Lodel.
+Le Cléo produit pour la plateforme Revues.org des sites de revues basés sur Lodel, mais le site revues.org comprend aussi des services qui ne sont pas produits par Lodel : [entrepôt OAI](http://www.openedition.org/10914), [moteur de recherche](http://search.openedition.org/), versions pdf et epubs des articles notamment. Ces fonctionnalités sont développées avec d'autres technologies. Vous ne les trouverez pas dans Lodel.
 
 OTX
 OTX est l'application qui permet la conversion de fichiers de traitement de texte stylés en fichiers XML-TEI compatibles avec le modèle éditorial "Revues.org" distribué dans Lodel.
