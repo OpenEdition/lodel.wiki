@@ -408,9 +408,9 @@ _Exemple_:
 ## body
 ### Structure du texte et intertitres
 
-Le texte du document doit être structuré par des sections (balises <div>).
+Le texte du document doit être structuré par des sections (balises div).
 
-Les intertitres doivent être indiqués comme premier élément de la section dans une balise <head>avec un attribut de la forme subtype="level1"
+Les intertitres doivent être indiqués comme premier élément de la section dans une balise head avec un attribut de la forme subtype="level1"
 
 _Exemple_:
 ```xml
