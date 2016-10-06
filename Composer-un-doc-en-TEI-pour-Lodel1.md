@@ -20,7 +20,7 @@ Révision 23/10/2015 : ajout des spécifications pour l'utilisation de `<persNam
 [Utilisation de la balise persName](#utilisation-de-la-balise-persname)  
 [Description des contributeurs](#description-des-contributeurs)  
 [Index : Mots-clés, keywords... ; géographie ; chronologie ; thèmes](#index--mots-cl%C3%A9s-keywords--g%C3%A9ographie--chronologie--th%C3%A8mes)  
-[Dates de publication papier et électronique](#index--mots-cl%C3%A9s-keywords--g%C3%A9ographie--chronologie--th%C3%A8mes)  
+[Dates de publication papier et électronique](#dates-de-publication-papier-et-%C3%A9lectronique)  
 [Date de publication électronique et barrière mobile](#date-de-publication-%C3%A9lectronique-et-barri%C3%A8re-mobile)  
 [Autres métadonnées](#autres-m%C3%A9tadonn%C3%A9es)  
 [II. **text**](#text)  
