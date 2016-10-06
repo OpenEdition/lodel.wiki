@@ -469,9 +469,9 @@ _Résultat HTML_:
 
 ### Mises en forme du texte : balises hi, attributs rend et rendition
 
-Pour appliquer des mises en forme du texte, il est possible d’utiliser la balise <hi> avec un attribut rend ayant pour valeur : italic, bold, sup, sub, uppercase, smallcaps, underline
+Pour appliquer des mises en forme du texte, il est possible d’utiliser la balise `<hi>` avec un attribut rend ayant pour valeur : italic, bold, sup, sub, uppercase, smallcaps, underline
 
-Il est également possible d’utiliser la balise <hi> avec un attribut rendition faisant référence à un style défini au format css dans la header (/tei:TEI/tei:teiHeader/tei:encodingDesc/tei:tagsDecl)
+Il est également possible d’utiliser la balise `<hi>` avec un attribut rendition faisant référence à un style défini au format css dans la header (/tei:TEI/tei:teiHeader/tei:encodingDesc/tei:tagsDecl)
 
 _Exemple_ :
 ```xml
