@@ -1099,7 +1099,7 @@ _Résultat HTML (rendu)_ :
 
 ### Bibliographie
 
-La bibliographie se compose avec les balises <listBibl> et <bibl>. La bibliographie ne peut pas contenir de section <div>, à la place on utilise des balises <listBibl> et <head> pour placer des intertitres (voir le Xpath). Les balises <listBibl> peuvent donc être imbriquées en fonction de la structuration des niveaux de titres dans la bibliographie.
+La bibliographie se compose avec les balises `<listBibl>` et `<bibl>`. La bibliographie ne peut pas contenir de section `<div>`, à la place on utilise des balises `<listBibl>` et `<head>` pour placer des intertitres (voir le Xpath). Les balises `<listBibl>` peuvent donc être imbriquées en fonction de la structuration des niveaux de titres dans la bibliographie.
 
 _Xpath_ :  
 - Section bibliographie  
