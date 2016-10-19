@@ -1,7 +1,7 @@
 Documentation available on http://lodel.org/715
 This page will be updated soon (Oct. 6, 2016)!
 
-This documentation concerns the W3C schema that validates the OpenEdition TEI model. This validation notably includes the automatic encoding of bibliographic references produced by the Bilbo system.
+his documentation concerns the W3C schema that validates the OpenEdition TEI model. This validation notably includes the automatic encoding of bibliographic references produced by the Bilbo system.
 It complements the guidelines Creating a TEI document with Lodel 1.0.
 The W3C schema is available online at this address: http://www.lodel.org/ns/.
 Cette documentation s’applique au schéma W3C qui valide le modèle de TEI OpenEdition. Cette validation comprend notamment l’encodage bibliographique automatique réalisé par Bilbo.
@@ -9,8 +9,8 @@ Elle est complémentaire des recommandations d’encodage disponibles dans l’a
 Le schéma W3C est mis en ligne à cette adresse : http://www.lodel.org/ns/.
 
 Note about this documentation
-Validate an XML document with the W3C schema
-Description of the elements content
+To validate an XML document with the W3C schema
+Description of the content of the elements
 ab
 abbr
 affiliation
@@ -92,7 +92,7 @@ List of elements specific to Bilbo
 List of elements shared with Bilbo
 
 
-NOTE ABOUT THIS DOCUMENTATION
+###NOTE ABOUT THIS DOCUMENTATION
 
 The overall definition of each element and attribute is given by the TEI guidelines.
 
@@ -104,7 +104,7 @@ The specific use of the OpenEdition TEI elements is commented in the guidelines 
 
 When no further indication is provided, attributes are optional and their values match those of the TEI guidelines by default.
 
-VALIDATE AN XML DOCUMENT WITH THE W3C SCHEMA
+###VALIDATE AN XML DOCUMENT WITH THE W3C SCHEMA
 
 In order to validate an XML TEI document with the OpenEdition TEI schema:
 
@@ -114,771 +114,771 @@ In the TEI root tag, add these two attributes:
 
 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://www.lodel.org/​ns/​tei.openedition.1.0.xsd"
 
-DESCRIPTION OF THE ELEMENTS CONTENT
+###DESCRIPTION OF THE ELEMENTS CONTENT
 
-ab
-Attributes: @rend @rendition @subtype @type @xml:id @xml:lang
+###ab
+**Attributes:** @rend @rendition @subtype @type @xml:id @xml:lang
 
-Contained by: desc label application availability encodingDesc projectDesc publicationStmt sourceDesc body div front
+**Contained by:** desc label application availability encodingDesc projectDesc publicationStmt sourceDesc body div front
 
-May contain: s hi lb note pb ptr ref figure anchor
+**May contain:** s hi lb note pb ptr ref figure anchor
 
 (#PCDATA | hi | s | pb | lb | anchor | note | figure | ref | ptr)*
 
-abbr
-Attributes: @xml:id @xml:lang
+###abbr
+**Attributes:** @xml:id @xml:lang
 
-Contained by: bibl note
+**Contained by:** bibl note
 
-May contain: hi
+**May contain:** hi
 
 (#PCDATA | hi)*
 
-affiliation
-Attributes: @xml:id @xml:lang
+###affiliation
+**Attributes:** @xml:id @xml:lang
 
-Contained by: author editor
+**Contained by:** author editor
 
-May contain: s email hi lb note pb anchor
+**May contain:** s email hi lb note pb anchor
 
 (#PCDATA | hi | s | lb | pb | anchor | note | email)*
 
-anchor
-Attributes: @corresp @subtype @type @xml:id @xml:lang
+###anchor
+**Attributes:** @corresp @subtype @type @xml:id @xml:lang
 
-Contained by: s author bibl date desc editor email head hi item label listBibl name note p q ref title cell ab seg affiliation forename orgName persName roleName surname back body div front
+**Contained by:** s author bibl date desc editor email head hi item label listBibl name note p q ref title cell ab seg affiliation forename orgName persName roleName surname back body div front
 
-May contain: empty element
+**May contain:** empty element
 
 EMPTY
 
-appInfo
-Attributes: @xml:id @xml:lang
+###appInfo
+**Attributes:** @xml:id @xml:lang
 
-Contained by: encodingDesc
+**Contained by:** encodingDesc
 
-May contain: application
+**May contain:** application
 
 (application)+
 
-application
-Attributes: @ident @version @xml:id @xml:lang
+###application
+**Attributes:** @ident @version @xml:id @xml:lang
 
-Contained by: appInfo
+**Contained by:** appInfo
 
-May contain: desc label p ptr ref ab
+**May contain:** desc label p ptr ref ab
 
 ((desc | label)+, ((ref | ptr)* | (p | ab)*))
 
-author
-Attributes: @xml:id @xml:lang
+###author
+**Attributes:** @xml:id @xml:lang
 
-Contained by: bibl note titleStmt
+**Contained by:** bibl note titleStmt
 
-May contain: s email hi lb name note pb ptr ref anchor affiliation forename orgName persName roleName surname
+**May contain:** s email hi lb name note pb ptr ref anchor affiliation forename orgName persName roleName surname
 
 (#PCDATA | s | hi | lb | pb | ref | ptr | anchor | note | email | affiliation | surname | forename | orgName | roleName | name | persName)*
 
-availability
-Attributes: @status @xml:id @xml:lang
+###availability
+**Attributes:** @status @xml:id @xml:lang
 
 @status: optionnal, closed list of values: free, unknown, restricted
 
-Contained by: publicationStmt
+**Contained by:** publicationStmt
 
-May contain: p ab
+**May contain:** p ab
 
 (p | ab)+
 
-back
-Attributes: @xml:id @xml:lang
+###back
+**Attributes:** @xml:id @xml:lang
 
-Contained by: text
+**Contained by:** text
 
-May contain: lb pb anchor div
+**May contain:** lb pb anchor div
 
 (div | pb | lb | anchor)*
 
-bibl
-Attributes: @subtype @type @rend @rendition @xml:id @xml:lang
+###bibl
+**Attributes:** @subtype @type @rend @rendition @xml:id @xml:lang
 
-Contained by: body div listBibl note p quote relatedItem seg
+**Contained by:** body div listBibl note p quote relatedItem seg
 
-May contain: s abbr author biblScope date editor hi lb meeting note pb ptr pubPlace publisher ref relatedItem title edition extent anchor
+**May contain:** s abbr author biblScope date editor hi lb meeting note pb ptr pubPlace publisher ref relatedItem title edition extent anchor
 
 (#PCDATA | hi | s | pb | lb | anchor | note | ref | ptr | author | editor | meeting | edition | title | abbr | pubPlace | publisher | date | biblScope | relatedItem | extent)*
 
-biblFull
-Attributes: @xml:id @xml:lang
+###biblFull
+**Attributes:** @xml:id @xml:lang
 
-Contained by: sourceDesc
+**Contained by:** sourceDesc
 
-May contain: noteStmt publicationStmt titleStmt
+**May contain:** noteStmt publicationStmt titleStmt
 
 (titleStmt, publicationStmt, notesStmt?)
 
-biblScope
-Attributes: @unit @xml:id @xml:lang
+###biblScope
+**Attributes:** @unit @xml:id @xml:lang
 
 @unit: optionnal, open list of values: vol, issue, pp, ll, chap, part
 
-Contained by: bibl note
+**Contained by:** bibl note
 
-May contain: hi
+**May contain:** hi
 
 (#PCDATA | hi)*
 
-body
-Attributes: @xml:id @xml:lang
+###body
+**Attributes:** @xml:id @xml:lang
 
-Contained by: text
+**Contained by:** text
 
-May contain: head lb list note p bibl pb ptr q quote ref figure table ab anchor div
+**May contain:** head lb list note p bibl pb ptr q quote ref figure table ab anchor div
 
 (pb | lb | anchor | note | figure | p | ab | bibl | list | table | q | quote | ref | ptr)*, (head, (pb | lb | anchor | note | figure | p | ab | bibl | list | table | q | quote | ref | ptr )*)?, (div, (pb | lb | anchor)*)*
 
-cell
-Attributes: @cols @rend @rendition @rows @xml:id @xml:lang
+###cell
+**Attributes:** @cols @rend @rendition @rows @xml:id @xml:lang
 
-Contained by: row
+**Contained by:** row
 
-May contain: s hi lb note pb ptr ref table anchor
+**May contain:** s hi lb note pb ptr ref table anchor
 
 (#PCDATA | hi | s | pb | lb | anchor | note | ref | ptr | table)*
 
-code
-Attributes: @lang @xml:id @xml:lang
+###code
+**Attributes:** @lang @xml:id @xml:lang
 
-Contained by: p
+**Contained by:** p
 
-May contain: données textuelles uniquement
+**May contain:** données textuelles uniquement
 
 (#PCDATA)
 
-date
-Attributes: @when @xml:id @xml:lang
+###date
+**Attributes:** @when @xml:id @xml:lang
 
 @when: optionnal, may be empty
 
-Contained by: bibl meeting note edition publicationStmt
+**Contained by:** bibl meeting note edition publicationStmt
 
-May contain: s hi lb pb anchor
+**May contain:** s hi lb pb anchor
 
 (#PCDATA | hi | s | lb | pb | anchor)*
 
-desc
-Attributes: @xml:id @xml:lang
+###desc
+**Attributes:** @xml:id @xml:lang
 
-Contained by: application
+**Contained by:** application
 
-May contain: lb p pb ptr ref ab anchor
+**May contain:** lb p pb ptr ref ab anchor
 
 (#PCDATA | p | ab | pb | lb | anchor | ref | ptr)*
 
-div
-Attributes: @subtype @type @xml:id @xml:lang
+###div
+**Attributes:** @subtype @type @xml:id @xml:lang
 
-Contained by: back body div front
+**Contained by:** back body div front
 
-May contain: head lb list listBibl note p bibl pb ptr q quote ref figure table ab anchor div
+**May contain:** head lb list listBibl note p bibl pb ptr q quote ref figure table ab anchor div
 
 (((pb | lb | anchor | note | figure | p | ab | bibl | table | q | quote | ref | ptr)*, (head, (pb | lb | anchor | note | figure | p | ab | bibl | list | table | q | quote | ref | ptr)*)?, (div, (lb | pb | anchor)*)*) | listBibl)
 
-edition
-Attributes: @xml:id @xml:lang
+###edition
+**Attributes:** @xml:id @xml:lang
 
-Contained by: bibl note
+**Contained by:** bibl note
 
-May contain: date hi
+**May contain:** date hi
 
 (#PCDATA | hi | date)*
 
-editor
-Attributes: @role @xml:id @xml:lang
+###editor
+**Attributes:** @role @xml:id @xml:lang
 
 @role: optionnal, closed list of values: translator, excavationsdirector
 
-Contained by: bibl note titleStmt
+**Contained by:** bibl note titleStmt
 
-May contain: s email hi lb name note pb anchor affiliation forename orgName persName roleName surname ref ptr
+**May contain:** s email hi lb name note pb anchor affiliation forename orgName persName roleName surname ref ptr
 
 (#PCDATA | s | hi | lb | pb | ref | ptr | anchor | note | email | affiliation | surname | forename | orgName | roleName | name | persName)*
 
-email
-Attributes: @xml:id @xml:lang
+###email
+**Attributes:** @xml:id @xml:lang
 
-Contained by: author editor affiliation orgName roleName
+**Contained by:** author editor affiliation orgName roleName
 
-May contain: s hi lb note pb anchor
+**May contain:** s hi lb note pb anchor
 
 (#PCDATA | hi | s | lb | pb | anchor | note)*
 
-encodingDesc
-Attributes: @xml:id @xml:lang
+###encodingDesc
+**Attributes:** @xml:id @xml:lang
 
-Contained by: teiHeader
+**Contained by:** teiHeader
 
-May contain: p appInfo ProjectDesc tagsDecl ab
+**May contain:** p appInfo ProjectDesc tagsDecl ab
 
 (projectDesc | tagsDecl | appInfo | p | ab)+
 
-extent
-Attributes: @xml:id @xml:lang
+###extent
+**Attributes:** @xml:id @xml:lang
 
-Contained by: bibl note
+**Contained by:** bibl note
 
-May contain: hi
+**May contain:** hi
 
 (#PCDATA | hi)*
 
-figure
-Attributes: @xml:id @xml:lang
+###figure
+**Attributes:** @xml:id @xml:lang
 
-Contained by: p q ab seg body div
+**Contained by:** p q ab seg body div
 
-May contain: graphic
+**May contain:** graphic
 
 (graphic)
 
-fileDesc
-Attributes: @xml:id @xml:lang
+###fileDesc
+**Attributes:** @xml:id @xml:lang
 
-Contained by: teiHeader
+**Contained by:** teiHeader
 
-May contain: publicationStmt sourceDesc titleStmt
+**May contain:** publicationStmt sourceDesc titleStmt
 
 (titleStmt, publicationStmt, sourceDesc+)
 
-forename
-Attributes: @full @xml:id @xml:lang
+###forename
+**Attributes:** @full @xml:id @xml:lang
 
 @full: optionnal, closed list of values: yes, abb, init
 
-Contained by: author editor persName
+**Contained by:** author editor persName
 
-May contain: s hi lb note pb anchor
+**May contain:** s hi lb note pb anchor
 
 (#PCDATA | hi | s | lb | pb | anchor | note)*
 
-front
-Attributes: @xml:id @xml:lang
+###front
+**Attributes:** @xml:id @xml:lang
 
-Contained by: text
+**Contained by:** text
 
-May contain: lb note p pb ab anchor div
+**May contain:** lb note p pb ab anchor div
 
 (div | pb | lb | anchor | note | p | ab)*
 
-gloss
-Attributes: @xml:id @xml:lang
+###gloss
+**Attributes:** @xml:id @xml:lang
 
-Contained by: quote
+**Contained by:** quote
 
-May contain: hi lb note ptr ref anchor
+**May contain:** hi lb note ptr ref anchor
 
 (hi | lb | note | ptr | ref | anchor)*
 
-graphic
-Attributes: @url @xml:id @xml:lang
+###graphic
+**Attributes:** @url @xml:id @xml:lang
 
 @url: required
 
-Contained by: figure
+**Contained by:** figure
 
-May contain: empty element
+**May contain:** empty element
 
 EMPTY
 
-head
-Attributes: @subtype @type @xml:id @xml:lang
+###head
+**Attributes:** @subtype @type @xml:id @xml:lang
 
-Contained by: listBibl body div
+**Contained by:** listBibl body div
 
-May contain: s hi lb note pb ptr ref anchor
-
-(#PCDATA | hi | s | pb | lb | anchor | note | ref | ptr)*
-
-hi
-Attributes: @rend @rendition @xml:id @xml:lang
-
-Contained by: s abbr author bibl biblScope date editor email head hi item meeting name note p pubPlace publisher q ref title cell edition extent ab seg affiliation forename orgName persName roleName surname
-
-May contain: s hi lb note pb ptr ref anchor
+**May contain:** s hi lb note pb ptr ref anchor
 
 (#PCDATA | hi | s | pb | lb | anchor | note | ref | ptr)*
 
-idno
-Attributes: @type @xml:id @xml:lang
+###hi
+**Attributes:** @rend @rendition @xml:id @xml:lang
 
-Contained by: publicationStmt
+**Contained by:** s abbr author bibl biblScope date editor email head hi item meeting name note p pubPlace publisher q ref title cell edition extent ab seg affiliation forename orgName persName roleName surname
 
-May contain: données textuelles uniquement
+**May contain:** s hi lb note pb ptr ref anchor
+
+(#PCDATA | hi | s | pb | lb | anchor | note | ref | ptr)*
+
+###idno
+**Attributes:** @type @xml:id @xml:lang
+
+**Contained by:** publicationStmt
+
+**May contain:** données textuelles uniquement
 
 (#PCDATA)
 
-item
-Attributes: @xml:id @xml:lang
+###item
+**Attributes:** @xml:id @xml:lang
 
-Contained by: list
+**Contained by:** list
 
-May contain: s hi lb list note p pb ptr ref anchor
+**May contain:** s hi lb list note p pb ptr ref anchor
 
 (#PCDATA | hi | s | pb | lb | anchor | note | ref | ptr | p | list)*
 
-keywords
-Attributes: @scheme @xml:id @xml:lang
+###keywords
+**Attributes:** @scheme @xml:id @xml:lang
 
-Contained by: textClass
+**Contained by:** textClass
 
-May contain: list
+**May contain:** list
 
 (list)
 
-label
-Attributes: @xml:id @xml:lang
+###label
+**Attributes:** @xml:id @xml:lang
 
-Contained by: application
+**Contained by:** application
 
-May contain: lb p pb ab anchor
+**May contain:** lb p pb ab anchor
 
 (#PCDATA | p | ab | pb | lb | anchor)*
 
-language
-Attributes: @ident @xml:id @xml:lang
+###language
+**Attributes:** @ident @xml:id @xml:lang
 
 @ident: required
 
-Contained by: langUsage
+**Contained by:** langUsage
 
-May contain: données textuelles uniquement
+**May contain:** données textuelles uniquement
 
 (#PCDATA)
 
-langUsage
-Attributes: @xml:id @xml:lang
+###langUsage
+**Attributes:** @xml:id @xml:lang
 
-Contained by: profileDesc
+**Contained by:** profileDesc
 
-May contain: language
+**May contain:** language
 
 (langage)+
 
-lb
-Attributes: @xml:id @xml:lang
+###lb
+**Attributes:** @xml:id @xml:lang
 
-Contained by: s author bibl date desc editor email head hi item label listBibl name note p q quote ref title cell ab seg affiliation forename orgName persName roleName surname back body div front
+**Contained by:** s author bibl date desc editor email head hi item label listBibl name note p q quote ref title cell ab seg affiliation forename orgName persName roleName surname back body div front
 
-May contain: empty element
+**May contain:** empty element
 
 EMPTY
 
-link
-Attributes: @target @xml:id @xml:lang
+###link
+**Attributes:** @target @xml:id @xml:lang
 
 @target: required
 
-Contained by: bibl
+**Contained by:** bibl
 
-May contain: empty element
+**May contain:** empty element
 
 EMPTY
 
-list
-Attributes: @type @xml:id @xml:lang
+###list
+**Attributes:** @type @xml:id @xml:lang
 
 @type: optionnal, closed list of values: ordered, unordered
 
-Contained by: item note keywords body div
+**Contained by:** item note keywords body div
 
-May contain: item lb pb anchor
+**May contain:** item lb pb anchor
 
 (lb | pb | anchor)*, (item, (lb | pb | anchor)*)+
 
-listBibl
-Attributes: @xml:id @xml:lang
+###listBibl
+**Attributes:** @xml:id @xml:lang
 
-Contained by: listBibl div
+**Contained by:** listBibl div
 
-May contain: bibl head lb listBibl pb anchor
+**May contain:** bibl head lb listBibl pb anchor
 
 (lb | pb | anchor)*, (((bibl, (lb | pb | anchor)*)+, (listBibl, (lb | pb | anchor)*)*) | (head, (lb | pb | anchor | bibl)*, (listBibl, (lb | pb | anchor)*)*))
 
-meeting
-Attributes: @xml:id @xml:lang
+###meeting
+**Attributes:** @xml:id @xml:lang
 
-Contained by: bibl note
+**Contained by:** bibl note
 
-May contain: date hi
+**May contain:** date hi
 
 (#PCDATA | hi | date)*
 
-name
-Attributes: @full @xml:id @xml:lang
+###name
+**Attributes:** @full @xml:id @xml:lang
 
 @full: optionnal, closed list of values: yes, abb, init
 
-Contained by: author editor respStmt
+**Contained by:** author editor respStmt
 
-May contain: s hi lb note pb anchor
+**May contain:** s hi lb note pb anchor
 
 (#PCDATA | hi | s | lb | pb | anchor | note)*
 
-nameLink
-Attributes: @xml:id @xml:lang
+###nameLink
+**Attributes:** @xml:id @xml:lang
 
-Contained by: author
+**Contained by:** author
 
-May contain: hi lb pb anchor
+**May contain:** hi lb pb anchor
 
 (#PCDATA | hi | pb | lb | anchor)*
 
-note
-Attributes: @n @place @resp @subtype @type @xml:id @xml:lang
+###note
+**Attributes:** @n @place @resp @subtype @type @xml:id @xml:lang
 
 @place: optionnal, closed list of values: foot, end
 
-Contained by: s author bibl editor email head hi item name note p q ref title cell notesStmt ab seg affiliation forename orgName persName roleName surname body div front
+**Contained by:** s author bibl editor email head hi item name note p q ref title cell notesStmt ab seg affiliation forename orgName persName roleName surname body div front
 
-May contain: s abbr author bibl biblScope date editor hi lb list meeting note p pb ptr pubPlace publisher ref relatedItem title edition extent anchor
+**May contain:** s abbr author bibl biblScope date editor hi lb list meeting note p pb ptr pubPlace publisher ref relatedItem title edition extent anchor
 
 (#PCDATA | hi | s | pb | lb | anchor | note | ref | ptr | author | editor | meeting | edition | title | abbr | pubPlace | publisher | date | biblScope | relatedItem | extent | bibl | p | list)*
 
-notesStmt
-Attributes: @xml:id @xml:lang
+###notesStmt
+**Attributes:** @xml:id @xml:lang
 
-Contained by: biblFull
+**Contained by:** biblFull
 
-May contain: note
+**May contain:** note
 
 (note)+
 
-orgName
-Attributes: @xml:id @xml:lang
+###orgName
+**Attributes:** @xml:id @xml:lang
 
-Contained by: author editor respStmt
+**Contained by:** author editor respStmt
 
-May contain: s email hi lb note pb anchor
+**May contain:** s email hi lb note pb anchor
 
 (#PCDATA | hi | s | lb | pb | anchor | note | email)*
 
-p
-Attributes: @rend @rendition @xml:id @xml:lang
+###p
+**Attributes:** @rend @rendition @xml:id @xml:lang
 
-Contained by: desc item label note application availability encodingDesc projectDesc publicationStmt sourceDesc body div front
+**Contained by:** desc item label note application availability encodingDesc projectDesc publicationStmt sourceDesc body div front
 
-May contain: s bibl hi lb note pb ptr ref figure anchor code
+**May contain:** s bibl hi lb note pb ptr ref figure anchor code
 
 (#PCDATA | hi | s | pb | lb | anchor | note | figure | ref | ptr | bibl | code)*
 
-pb
-Attributes: @xml:id @xml:lang
+###pb
+**Attributes:** @xml:id @xml:lang
 
-Contained by: s author bibl date desc editor email head hi item label list listBibl name note p q quote ref title cell ab seg affiliation forename orgName persName roleName surname back body div front
+**Contained by:** s author bibl date desc editor email head hi item label list listBibl name note p q quote ref title cell ab seg affiliation forename orgName persName roleName surname back body div front
 
-May contain: empty element
+**May contain:** empty element
 
 EMPTY
 
-persName
-Attributes: @xml:id @xml:lang
+###persName
+**Attributes:** @xml:id @xml:lang
 
-Contained by: author editor respStmt
+**Contained by:** author editor respStmt
 
-May contain: s hi lb note pb anchor forename surname
+**May contain:** s hi lb note pb anchor forename surname
 
 (#PCDATA | s | hi | lb | pb | anchor | note | surname | forename)*
 
-profileDesc
-Attributes: @xml:id @xml:lang
+###profileDesc
+**Attributes:** @xml:id @xml:lang
 
-Contained by: teiHeader
+**Contained by:** teiHeader
 
-May contain: langUsage textClass
+**May contain:** langUsage textClass
 
 (langusage | textClass)*
 
-projectDesc
-Attributes: @xml:id @xml:lang
+###projectDesc
+**Attributes:** @xml:id @xml:lang
 
-Contained by: encodingDesc
+**Contained by:** encodingDesc
 
-May contain: p ab
+**May contain:** p ab
 
 ((p | ab)+
 
-ptr
-Attributes: @target @xml:id @xml:lang
+###ptr
+**Attributes:** @target @xml:id @xml:lang
 
 @target: required
 
-Contained by: s author bibl desc editor head hi item note p q quote cell application ab seg surname body div
+**Contained by:** s author bibl desc editor head hi item note p q quote cell application ab seg surname body div
 
-May contain: empty element
+**May contain:** empty element
 
 EMPTY
 
-publicationStmt
-Attributes: @xml:id @xml:lang
+###publicationStmt
+**Attributes:** @xml:id @xml:lang
 
-Contained by: biblFull fileDesc
+**Contained by:** biblFull fileDesc
 
-May contain: date p publisher availability idno ab
+**May contain:** date p publisher availability idno ab
 
 ((p | ab)+ | (publisher, (date | idno | availability)+))
 
-publisher
-Attributes: @xml:id @xml:lang
+###publisher
+**Attributes:** @xml:id @xml:lang
 
-Contained by: bibl note publicationStmt
+**Contained by:** bibl note publicationStmt
 
-May contain: hi
-
-(#PCDATA | hi)*
-
-pubPlace
-Attributes: @xml:id @xml:lang
-
-Contained by: bibl note
-
-May contain: hi
+**May contain:** hi
 
 (#PCDATA | hi)*
 
-q
-Attributes: @rend @rendition @xml:id @xml:lang
+###pubPlace
+**Attributes:** @xml:id @xml:lang
 
-Contained by: body div
+**Contained by:** bibl note
 
-May contain: s hi lb note pb ptr ref figure anchor
+**May contain:** hi
+
+(#PCDATA | hi)*
+
+###q
+**Attributes:** @rend @rendition @xml:id @xml:lang
+
+**Contained by:** body div
+
+**May contain:** s hi lb note pb ptr ref figure anchor
 
 (text | hi | s | pb | lb | anchor | note | figure | ref | ptr)*
 
-quote
-Attributes: @subtype @type @n @xml:id @xml:lang
+###quote
+**Attributes:** @subtype @type @n @xml:id @xml:lang
 
-Contained by: quote body div
+**Contained by:** quote body div
 
-May contain: bibl lb pb ptr quote ref anchor seg
+**May contain:** bibl lb pb ptr quote ref anchor seg
 
 (((bibl | lb | pb | anchor | ref | ptr)*, (quote, (bibl | lb | pb | anchor | ref | ptr)*)+) | (seg, (lb |pb |anchor | ref | ptr)*)+)
 
-ref
-Attributes: @subtype @target @type @xml:id @xml:lang
+###ref
+**Attributes:** @subtype @target @type @xml:id @xml:lang
 
 @target: required
 
-Contained by: s author bibl desc editor head hi item note p q quote cell application ab seg surname body div
+**Contained by:** s author bibl desc editor head hi item note p q quote cell application ab seg surname body div
 
-May contain: s hi lb note pb anchor
+**May contain:** s hi lb note pb anchor
 
 (#PCDATA | hi | s | pb | lb | anchor | note)*
 
-relatedItem
-Attributes: @subtype @type @xml:id @xml:lang
+###relatedItem
+**Attributes:** @subtype @type @xml:id @xml:lang
 
-Contained by: bibl note
+**Contained by:** bibl note
 
-May contain: bibl
+**May contain:** bibl
 
 (bibl)
 
-rendition
-Attributes: @scheme @xml:id @xml:lang
+###rendition
+**Attributes:** @scheme @xml:id @xml:lang
 
-Contained by: tagsDecl
+**Contained by:** tagsDecl
 
-May contain: données textuelles uniquement
-
-(#PCDATA)
-
-resp
-Attributes: @xml:id @xml:lang
-
-Contained by: respStmt
-
-May contain: données textuelles uniquement
+**May contain:** données textuelles uniquement
 
 (#PCDATA)
 
-respStmt
-Attributes: @xml:id @xml:lang
+###resp
+**Attributes:** @xml:id @xml:lang
 
-Contained by: titleStmt
+**Contained by:** respStmt
 
-May contain: name resp orgName persName
+**May contain:** données textuelles uniquement
+
+(#PCDATA)
+
+###respStmt
+**Attributes:** @xml:id @xml:lang
+
+**Contained by:** titleStmt
+
+**May contain:** name resp orgName persName
 
 ((resp+, (name | orgName | persName)+) | ((name | orgName | persName)+, resp+))
 
-roleName
+###roleName
 Attributes@subtype @type @xml:id @xml:lang
 
-Contained by: author editor
+**Contained by:** author editor
 
-May contain: s email hi lb note pb anchor
+**May contain:** s email hi lb note pb anchor
 
 (#PCDATA | hi | s | lb | pb | anchor | note | email)*
 
-row
-Attributes: @xml:id @xml:lang
+###row
+**Attributes:** @xml:id @xml:lang
 
-Contained by: table
+**Contained by:** table
 
-May contain: cell
+**May contain:** cell
 
 (cell)+
 
-s
-Attributes: @rend @rendition @xml:id @xml:lang
+###s
+**Attributes:** @rend @rendition @xml:id @xml:lang
 
-Contained by: author bibl date editor email head hi item name note p q ref title cell ab seg affiliation forename orgName persName roleName
+**Contained by:** author bibl date editor email head hi item name note p q ref title cell ab seg affiliation forename orgName persName roleName
 
-May contain: hi lb note pb ptr ref anchor
+**May contain:** hi lb note pb ptr ref anchor
 
 (#PCDATA | hi | pb | lb | anchor | note | ref | ptr)*
 
-seg
-Attributes: @rend @rendition @xml:id @xml:lang
+###seg
+**Attributes:** @rend @rendition @xml:id @xml:lang
 
-Contained by: quote
+**Contained by:** quote
 
-May contain: s hi lb note pb ptr ref figure anchor
+**May contain:** s hi lb note pb ptr ref figure anchor
 
 (text | hi | s | pb | lb | anchor | note | figure | ref | ptr)*
 
-sourceDesc
-Attributes: @xml:id @xml:lang
+###sourceDesc
+**Attributes:** @xml:id @xml:lang
 
-Contained by: fileDesc
+**Contained by:** fileDesc
 
-May contain: p biblFull ab
+**May contain:** p biblFull ab
 
 ((p | ab)+ | biblFull+)
 
-surname
-Attributes: @full @xml:id @xml:lang
+###surname
+**Attributes:** @full @xml:id @xml:lang
 
 @full: optionnal, closed list of values: yes, abb, init
 
-Contained by: author editor persName
+**Contained by:** author editor persName
 
-May contain: hi lb note pb ptr ref anchor
+**May contain:** hi lb note pb ptr ref anchor
 
 (#PCDATA | hi | pb | lb | anchor | note | ref | ptr)*
 
-table
-Attributes: @cols @rend @rendition @rows @xml:id @xml:lang
+###table
+**Attributes:** @cols @rend @rendition @rows @xml:id @xml:lang
 
-Contained by: cell body div
+**Contained by:** cell body div
 
-May contain: row
+**May contain:** row
 
 (row)+
 
-tagsDecl
-Attributes: @xml:id @xml:lang
+###tagsDecl
+**Attributes:** @xml:id @xml:lang
 
-Contained by: encodingDesc
+**Contained by:** encodingDesc
 
-May contain: rendition
+**May contain:** rendition
 
 (rendition)*
 
-TEI
-Attributes: @version @xml:id @xml:lang
+###TEI
+**Attributes:** @version @xml:id @xml:lang
 
-Contained by: root element
+**Contained by:** root element
 
-May contain: teiHeader text
+**May contain:** teiHeader text
 
 (teiHeader, text)
 
-teiHeader
-Attributes: @xml:id @xml:lang
+###teiHeader
+**Attributes:** @xml:id @xml:lang
 
-Contained by: TEI
+**Contained by:** TEI
 
-May contain: fileDesc encodingDesc profileDesc
+**May contain:** fileDesc encodingDesc profileDesc
 
 (fileDesc, encodingDesc?, profileDesc)
 
-text
-Attributes: @xml:id @xml:lang
+###text
+**Attributes:** @xml:id @xml:lang
 
-Contained by: TEI
+**Contained by:** TEI
 
-May contain: lb pb anchor back body front
+**May contain:** lb pb anchor back body front
 
 (front?, body, back?)
 
-textClass
-Attributes: @xml:id @xml:lang
+###textClass
+**Attributes:** @xml:id @xml:lang
 
-Contained by: profileDesc
+**Contained by:** profileDesc
 
-May contain: keywords
+**May contain:** keywords
 
 (keywords)*
 
-title
-Attributes: @level @rend @rendition @subtype @type @xml:id @xml:lang
+###title
+**Attributes:** @level @rend @rendition @subtype @type @xml:id @xml:lang
 
 @level: optionnal, open list of values: a, j, s, m, u
 
-Contained by: bibl note titleStmt
+**Contained by:** bibl note titleStmt
 
-May contain: s hi lb note pb figure anchor
+**May contain:** s hi lb note pb figure anchor
 
 (#PCDATA | s | hi | note | lb | pb | anchor | figure)*
 
-titleStmt
-Attributes: @xml:id @xml:lang
+###titleStmt
+**Attributes:** @xml:id @xml:lang
 
-Contained by: biblFull fileDesc
+**Contained by:** biblFull fileDesc
 
-May contain: author editor respStmt title
+**May contain:** author editor respStmt title
 
 (title+, (author | editor | respStmt)*)
 
-LIST OF ELEMENTS SPECIFIC TO BILBO
+###LIST OF ELEMENTS SPECIFIC TO BILBO
 
-abbr
+- abbr
 
-biblScope
+- biblScope
 
-edition
+- edition
 
-extent
+- extent
 
-link
+- link
 
-meeting
+- meeting
 
-nameLink
+- nameLink
 
-ptr
+- ptr
 
-pubPlace
+- pubPlace
 
-relatedItem
+- relatedItem
 
-LIST OF ELEMENTS SHARED WITH BILBO
+###LIST OF ELEMENTS SHARED WITH BILBO
 
-author
+- author
 
-bibl
+- bibl
 
-date
+- date
 
-editor
+- editor
 
-forename
+- forename
 
-listBibl
+- listBibl
 
-orgName
+- orgName
 
-publisher
+- publisher
 
-surname
+- surname
 
-title
+- title
