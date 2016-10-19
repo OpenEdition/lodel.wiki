@@ -90,8 +90,8 @@ Description of the content of the elements
 [textClass](#textClass)  
 [title](#title)  
 [titleStmt](#titleStmt)  
-[List of elements specific to Bilbo](#
-[List of elements shared with Bilbo](#
+[List of elements specific to Bilbo](#list-of-elements-specific-to-bilbo)
+[List of elements shared with Bilbo](##list-of-elements-shared-with-bilbo)
 
 ###NOTE ABOUT THIS DOCUMENTATION
 
