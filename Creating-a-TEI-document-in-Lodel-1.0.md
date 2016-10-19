@@ -38,7 +38,7 @@ Revision 10/23/2015 : specifications for `<persName>` added.
 [Hypertext links](#liens-hypertextes)  
 [Images](#illustrations)  
 [Code](#code)  
-[Linguistic examples](#Examples-de-linguistique)  
+[Linguistic examples](#Linguistic-examples)  
 [II.3. Back](#back)
 [Bibliography](#bibliographie)  
 [Annexes](#annexes)  
@@ -960,8 +960,7 @@ OpenEdition : portail de ressources électroniques en sciences humaines et socia
 
 ### Linguistic examples
 
-Specifications have been defined for linguistic examples with the following caracteristics:     
-- définition d'un type d'exemple     
+Specifications have been defined for linguistic examples with the following caracteristics: 
 - definition of a type for the example  
 - definition of a number for the example  
 - multiple lines for an example  
@@ -982,7 +981,7 @@ _Xpath_ :
 - Gloss or definition for the example is defined in a `<gloss>` element 
     //tei:quote[@type][@n]/tei:gloss  
 
-_Exemple simple_ :
+_Simple example_ :
 ```xml
 [...]
 <quote n="01" type="example">
