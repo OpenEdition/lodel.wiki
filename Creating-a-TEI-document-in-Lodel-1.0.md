@@ -510,8 +510,8 @@ _Exemple_ :
 _HTML rendering_ :  
 
 <p class="paragraphesansretrait"><em>Aenean <sup>commodo</sup></em> ligula eget dolor. Aenean massa. <em><strong>Cum sociis</strong></em> 							natoque <em><span style="text-decoration:underline;">penatibus et magnis</span></em> 							dis <em><strong><span style="text-decoration:underline;">parturient montes</span></strong></em>, nascetur <strong><span style="text-decoration:underline;">ridiculus mus</span></strong>.</p>
-<h3 class="texte"><a href="#tocfrom3n11" id="tocto3n11">Citations et styles de paragraphe (question, réponse, paragraphe sans retrait, encadré, épigraphe)</a></h3>
-<p class="texte">Les styles internes suivants sont déclarés dans le modèle éditorial</p>
+<h3 class="texte"><a href="#tocfrom3n11" id="tocto3n11">Quotations and paragraph styles</a></h3>
+<p class="texte">The following internal styles are declared in the editorial model</p>
 <p class="texte"><strong>Xpath  :</strong></p>
 <ul class="texte">
 <li>
@@ -527,27 +527,27 @@ _HTML rendering_ :
  <p class="texte">Question<br />//tei:p[@rend='question']</p>
 </li>
 <li>
- <p class="texte">Réponse<br />//tei:p[@rend='answer']</p>
+ <p class="texte">Answer<br />//tei:p[@rend='answer']</p>
 </li>
 <li>
- <p class="texte">Paragraphe sans retrait<br />//tei:p[@rend='noindent']</p>
+ <p class="texte">Paragraphe without indentation<br />//tei:p[@rend='noindent']</p>
 </li>
 <li>
- <p class="texte">Encadré<br />//tei:p[@rend='box']</p>
+ <p class="texte">Box<br />//tei:p[@rend='box']</p>
 </li>
 <li>
- <p class="texte">Epigraphe<br />//tei:p[@rend='epigraph']</p>
+ <p class="texte">Epigraph<br />//tei:p[@rend='epigraph']</p>
 </li>
 </ul>
-<p class="texte"><strong>Exemple :</strong></p>
+<p class="texte"><strong>Example :</strong></p>
 <p class="paragraphesansretrait"></p>
 
-### Citations et styles de paragraphe (question, réponse, paragraphe sans retrait, encadré, épigraphe)
+### Quotation and paragraph styles
 
 Les styles internes suivants sont déclarés dans le modèle éditorial
 
 _Xpath_  :  
-- Citation  
+- Quotation
     //tei:q[@rend='quotation']  
 - Quotation bis  
     //tei:q[@rend='quotation2']  
@@ -564,7 +564,7 @@ _Xpath_  :
 - Epigraph  
     //tei:p[@rend='epigraph']  
 
-_Exemple_ :
+_Example_ :
 ```xml
 [...]
 <q rend="quotation">
