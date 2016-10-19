@@ -1,6 +1,3 @@
-Documentation available on http://lodel.org/715
-This page will be updated soon (Oct. 6, 2016)!
-
 This documentation concerns the W3C schema that validates the OpenEdition TEI model. This validation notably includes the automatic encoding of bibliographic references produced by the Bilbo system.
 It complements the guidelines Creating a TEI document with Lodel 1.0.
 The W3C schema is available online at this address: http://www.lodel.org/ns/.
