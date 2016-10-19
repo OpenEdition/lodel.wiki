@@ -87,8 +87,8 @@ Le schéma W3C est mis en ligne à cette adresse : http://www.lodel.org/ns/.
 [textClass](#textClass)  
 [title](#title)  
 [titleStmt](#titleStmt)  
-[List of elements specific to Bilbo](#list-of-elements-specific-to-bilbo)
-[List of elements shared with Bilbo](#list-of-elements-shared-with-bilbo)
+[List of elements specific to Bilbo](#list-of-elements-specific-to-bilbo)  
+[List of elements shared with Bilbo](#list-of-elements-shared-with-bilbo)  
 
 ##NOTE ABOUT THIS DOCUMENTATION
 
