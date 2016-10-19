@@ -510,7 +510,8 @@ _Exemple_ :
 _HTML rendering_ :  
 
 <p class="paragraphesansretrait"><em>Aenean <sup>commodo</sup></em> ligula eget dolor. Aenean massa. <em><strong>Cum sociis</strong></em> 							natoque <em><span style="text-decoration:underline;">penatibus et magnis</span></em> 							dis <em><strong><span style="text-decoration:underline;">parturient montes</span></strong></em>, nascetur <strong><span style="text-decoration:underline;">ridiculus mus</span></strong>.</p>
-<h3 class="texte"><a href="#tocfrom3n11" id="tocto3n11">Quotations and paragraph styles</a></h3>
+
+### Quotation and paragraph styles
 <p class="texte">The following internal styles are declared in the editorial model</p>
 <p class="texte"><strong>Xpath  :</strong></p>
 <ul class="texte">
@@ -540,29 +541,7 @@ _HTML rendering_ :
 </li>
 </ul>
 <p class="texte"><strong>Example :</strong></p>
-<p class="paragraphesansretrait"></p>
-
-### Quotation and paragraph styles
-
-Les styles internes suivants sont déclarés dans le modèle éditorial
-
-_Xpath_  :  
-- Quotation
-    //tei:q[@rend='quotation']  
-- Quotation bis  
-    //tei:q[@rend='quotation2']  
-- Quotation ter  
-    //tei:q[@rend='quotation3']  
-- Question  
-    //tei:p[@rend='question']  
-- Answer  
-    //tei:p[@rend='answer']  
-- Paragraphs without indent   
-    //tei:p[@rend='noindent']  
-- Box  
-    //tei:p[@rend='box']  
-- Epigraph  
-    //tei:p[@rend='epigraph']  
+<p class="paragraphesansretrait"></p>  
 
 _Example_ :
 ```xml
