@@ -1,9 +1,11 @@
 Documentation available on http://lodel.org/715
 This page will be updated soon (Oct. 6, 2016)!
 
-his documentation concerns the W3C schema that validates the OpenEdition TEI model. This validation notably includes the automatic encoding of bibliographic references produced by the Bilbo system.
+This documentation concerns the W3C schema that validates the OpenEdition TEI model. This validation notably includes the automatic encoding of bibliographic references produced by the Bilbo system.
 It complements the guidelines Creating a TEI document with Lodel 1.0.
 The W3C schema is available online at this address: http://www.lodel.org/ns/.
+  
+**Résumé en Français**  
 Cette documentation s’applique au schéma W3C qui valide le modèle de TEI OpenEdition. Cette validation comprend notamment l’encodage bibliographique automatique réalisé par Bilbo.
 Elle est complémentaire des recommandations d’encodage disponibles dans l’article composer un document en TEI pour Lodel 1.0.
 Le schéma W3C est mis en ligne à cette adresse : http://www.lodel.org/ns/.
@@ -11,86 +13,85 @@ Le schéma W3C est mis en ligne à cette adresse : http://www.lodel.org/ns/.
 Note about this documentation
 To validate an XML document with the W3C schema
 Description of the content of the elements
-ab
-abbr
-affiliation
-anchor
-appInfo
-application
-author
-availability
-back
-bibl
-biblFull
-biblScope
-body
-cell
-code
-date
-desc
-div
-edition
-editor
-email
-encodingDesc
-extent
-figure
-fileDesc
-forename
-front
-gloss
-graphic
-head
-hi
-idno
-item
-keywords
-label
-language
-langUsage
-lb
-link
-list
-listBibl
-meeting
-name
-nameLink
-note
-notesStmt
-orgName
-p
-pb
-persName
-profileDesc
-projectDesc
-ptr
-publicationStmt
-publisher
-pubPlace
-q
-quote
-ref
-relatedItem
-rendition
-resp
-respStmt
-roleName
-row
-s
-seg
-sourceDesc
-surname
-table
-tagsDecl
-TEI
-teiHeader
-text
-textClass
-title
-titleStmt
-List of elements specific to Bilbo
-List of elements shared with Bilbo
-
+[ab](#ab)  
+[abbr](#abbr)  
+[affiliation](#affiliation)  
+[anchor](#anchor)  
+[appInfo](#appInfo)  
+[application](#application)  
+[author](#author)  
+[availability](#availability)  
+[back](#back)  
+[bibl](#bibl)  
+[biblFull](#biblFull)  
+[biblScope](#biblScope)  
+[body](#body)  
+[cell](#cell)  
+[code](#code)  
+[date](#date)  
+[desc](#desc)  
+[div](#div)  
+[edition](#edition)  
+[editor](#editor)  
+[email](#email)  
+[encodingDesc](#encodingDesc)  
+[extent](#extent)  
+[figure](#figure)  
+[fileDesc](#fileDesc)  
+[forename](#forename)  
+[front](#front)  
+[gloss](#gloss)  
+[graphic](#graphic)  
+[head](#head)  
+[hi](#hi)  
+[idno](#idno)  
+[item](#item)  
+[keywords](#keywords)  
+[label](#label)  
+[language](#language)  
+[langUsage](#langUsage)  
+[lb](#lb)  
+[link](#link)  
+[list](#list)  
+[listBibl](#listBibl)  
+[meeting](#meeting)  
+[name](#name)  
+[nameLink](#nameLink)  
+[note](#note)  
+[notesStmt](#notesStmt)  
+[orgName](#orgName)  
+[p](#p)  
+[pb](#pb)  
+[persName](#persName)  
+[profileDesc](#profileDesc)  
+[projectDesc](#projectDesc)  
+[ptr](#ptr)  
+[publicationStmt](#publicationStmt)  
+[publisher](#publisher)  
+[pubPlace](#pubPlace)  
+[q](#q)  
+[quote](#quote)  
+[ref](#ref)  
+[relatedItem](#relatedItem)  
+[rendition](#rendition)  
+[resp](#resp)  
+[respStmt](#respStmt)  
+[roleName](#roleName)  
+[row](#row)  
+[s](#s)  
+[seg](#seg)  
+[sourceDesc](#sourceDesc)  
+[surname](#surname)  
+[table](#table)  
+[tagsDecl](#tagsDecl)  
+[TEI](#TEI)  
+[teiHeader](#teiHeader)  
+[text](#text)  
+[textClass](#textClass)  
+[title](#title)  
+[titleStmt](#titleStmt)  
+[List of elements specific to Bilbo](#
+[List of elements shared with Bilbo](#
 
 ###NOTE ABOUT THIS DOCUMENTATION
 
