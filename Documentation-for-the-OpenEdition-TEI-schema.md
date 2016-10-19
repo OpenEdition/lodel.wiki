@@ -7,9 +7,9 @@ Cette documentation s’applique au schéma W3C qui valide le modèle de TEI Ope
 Elle est complémentaire des recommandations d’encodage disponibles dans l’article composer un document en TEI pour Lodel 1.0.
 Le schéma W3C est mis en ligne à cette adresse : http://www.lodel.org/ns/.
 
-Note about this documentation
-To validate an XML document with the W3C schema
-Description of the content of the elements
+[Note about this documentation](#note-about-this-documentation)  
+[How to validate an XML document with the W3C schema](#validate-an-xml-document-with-the-w3c-schema)  
+[Description of the elements content](#description-of-the-elements-content)  
 [ab](#ab)  
 [abbr](#abbr)  
 [affiliation](#affiliation)  
@@ -90,7 +90,7 @@ Description of the content of the elements
 [List of elements specific to Bilbo](#list-of-elements-specific-to-bilbo)
 [List of elements shared with Bilbo](##list-of-elements-shared-with-bilbo)
 
-###NOTE ABOUT THIS DOCUMENTATION
+##NOTE ABOUT THIS DOCUMENTATION
 
 The overall definition of each element and attribute is given by the TEI guidelines.
 
@@ -102,7 +102,7 @@ The specific use of the OpenEdition TEI elements is commented in the guidelines 
 
 When no further indication is provided, attributes are optional and their values match those of the TEI guidelines by default.
 
-###VALIDATE AN XML DOCUMENT WITH THE W3C SCHEMA
+##VALIDATE AN XML DOCUMENT WITH THE W3C SCHEMA
 
 In order to validate an XML TEI document with the OpenEdition TEI schema:
 
@@ -112,7 +112,7 @@ In the TEI root tag, add these two attributes:
 
 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://www.lodel.org/​ns/​tei.openedition.1.0.xsd"
 
-###DESCRIPTION OF THE ELEMENTS CONTENT
+##DESCRIPTION OF THE ELEMENTS CONTENT
 
 ###ab
 **Attributes:** @rend @rendition @subtype @type @xml:id @xml:lang
