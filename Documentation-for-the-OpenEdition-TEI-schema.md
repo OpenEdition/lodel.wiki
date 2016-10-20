@@ -3,9 +3,10 @@ It complements the guidelines Creating a TEI document with Lodel 1.0.
 The W3C schema is available online at this address: http://www.lodel.org/ns/.
   
 **Résumé en Français**  
-Cette documentation s’applique au schéma W3C qui valide le modèle de TEI OpenEdition. Cette validation comprend notamment l’encodage bibliographique automatique réalisé par Bilbo.
-Elle est complémentaire des recommandations d’encodage disponibles dans l’article composer un document en TEI pour Lodel 1.0.
+Cette documentation s’applique au schéma W3C/XML qui valide le modèle de TEI OpenEdition. Cette validation comprend notamment l’encodage bibliographique automatique réalisé par Bilbo.
+Elle est complémentaire des recommandations d’encodage disponibles [dans l’article composer un document en TEI pour Lodel 1.0](https://github.com/OpenEdition/lodel/wiki/Composer-un-document-en-TEI-pour-Lodel-1.0).
 Le schéma W3C est mis en ligne à cette adresse : http://www.lodel.org/ns/.
+Pour en savoir plus sur TEI, visitez [le site de la Text Encoding Initiative](http://www.tei-c.org/).
 
 [Note about this documentation](#note-about-this-documentation)  
 [How to validate an XML document with the W3C schema](#validate-an-xml-document-with-the-w3c-schema)  
