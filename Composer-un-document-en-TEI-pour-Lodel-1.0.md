@@ -14,35 +14,35 @@ Révision 28/04/2015 : ajout des spécifications pour les exemples de linguistiq
 Révision 23/10/2015 : ajout des spécifications pour l'utilisation de `<persName>`  
 
 **Sommaire**  
-[I. **teiHeader**](#teiheader)  
-[Titre, sous-titre, surtitre, titres traduits](#titre-sous-titre-surtitre-titres-traduits)  
-[Auteurs, traducteurs, éditeurs scientifiques et leur description](#auteurs-traducteurs-%C3%A9diteurs-scientifiques-et-leur-description)  
-[Utilisation de la balise name](#utilisation-de-la-balise-name)  
-[Utilisation de la balise persName](#utilisation-de-la-balise-persname)  
-[Description des contributeurs](#description-des-contributeurs)  
-[Index : Mots-clés, keywords... ; géographie ; chronologie ; thèmes](#index--mots-cl%C3%A9s-keywords--g%C3%A9ographie--chronologie--th%C3%A8mes)  
-[Dates de publication papier et électronique](#dates-de-publication-papier-et-%C3%A9lectronique)  
-[Date de publication électronique et barrière mobile](#date-de-publication-%C3%A9lectronique-et-barri%C3%A8re-mobile)  
-[Autres métadonnées](#autres-m%C3%A9tadonn%C3%A9es)  
-[II. **text**](#text)  
-[II.1. **front**](#text)  
-[Résumés](#r%C3%A9sum%C3%A9s)  
-[Notes de lecture et comptes rendus d’ouvrages](#notes-de-lecture-et-comptes-rendus-douvrages)  
-[Note de l’auteur, note de la rédaction, erratum, remerciements](#note-de-lauteur-note-de-la-r%C3%A9daction-erratum-remerciements)  
-[II.2. **body**](#body)  
-[Structure du texte et intertitres](#structure-du-texte-et-intertitres)  
-[Notes de bas de page et notes de fin](#notes-de-bas-de-page-et-notes-de-fin)  
-[Mises en forme du texte : balises hi, attributs rend et rendition](#mises-en-forme-du-texte--balises-hi-attributs-rend-et-rendition)  
-[Citations et styles de paragraphe (question, réponse, paragraphe sans retrait, encadré, épigraphe)  ](#citations-et-styles-de-paragraphe-question-r%C3%A9ponse-paragraphe-sans-retrait-encadr%C3%A9-%C3%A9pigraphe)  
-[Listes](#listes)  
-[Tableaux](#tableaux)  
-[Liens hypertextes](#liens-hypertextes)  
-[Illustrations](#illustrations)  
-[Code](#code)  
-[Exemples de linguistique](#exemples-de-linguistique)  
-[II.3. **back**](#back)  
-[Bibliographie](#bibliographie)  
-[Annexes](#annexes)  
+- [I. **teiHeader**](#teiheader)  
+  - [Titre, sous-titre, surtitre, titres traduits](#titre-sous-titre-surtitre-titres-traduits)  
+  - [Auteurs, traducteurs, éditeurs scientifiques et leur description](#auteurs-traducteurs-%C3%A9diteurs-scientifiques-et-leur-description)  
+  - [Utilisation de la balise name](#utilisation-de-la-balise-name)  
+  - [Utilisation de la balise persName](#utilisation-de-la-balise-persname)  
+  - [Description des contributeurs](#description-des-contributeurs)  
+  - [Index : Mots-clés, keywords... ; géographie ; chronologie ; thèmes](#index--mots-cl%C3%A9s-keywords--g%C3%A9ographie--chronologie--th%C3%A8mes)  
+  - [Dates de publication papier et électronique](#dates-de-publication-papier-et-%C3%A9lectronique)  
+  - [Date de publication électronique et barrière mobile](#date-de-publication-%C3%A9lectronique-et-barri%C3%A8re-mobile)  
+  - [Autres métadonnées](#autres-m%C3%A9tadonn%C3%A9es)  
+- [II. **text**](#text)  
+  - [II.1. **front**](#text)  
+    - [Résumés](#r%C3%A9sum%C3%A9s)  
+    - [Notes de lecture et comptes rendus d’ouvrages](#notes-de-lecture-et-comptes-rendus-douvrages)  
+    - [Note de l’auteur, note de la rédaction, erratum, remerciements](#note-de-lauteur-note-de-la-r%C3%A9daction-erratum-remerciements)  
+  - [II.2. **body**](#body)  
+    - [Structure du texte et intertitres](#structure-du-texte-et-intertitres)  
+    - [Notes de bas de page et notes de fin](#notes-de-bas-de-page-et-notes-de-fin)  
+    - [Mises en forme du texte : balises hi, attributs rend et rendition](#mises-en-forme-du-texte--balises-hi-attributs-rend-et-rendition)  
+    - [Citations et styles de paragraphe (question, réponse, paragraphe sans retrait, encadré, épigraphe)  ](#citations-et-styles-de-paragraphe-question-r%C3%A9ponse-paragraphe-sans-retrait-encadr%C3%A9-%C3%A9pigraphe)  
+    - [Listes](#listes)  
+    - [Tableaux](#tableaux)  
+    - [Liens hypertextes](#liens-hypertextes)  
+    - [Illustrations](#illustrations)  
+    - [Code](#code)  
+    - [Exemples de linguistique](#exemples-de-linguistique)  
+  - [II.3. **back**](#back)  
+    - [Bibliographie](#bibliographie)  
+    - [Annexes](#annexes)  
 
 # teiHeader
 ## Titre, sous-titre, surtitre, titres traduits
@@ -53,15 +53,15 @@ Veiller à ce que chaque titre :
 - ne soit pas terminé par un point.
 
 _Xpath_:  
-- Titre
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='main']  
-- Sous-titre
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='sub']  
-- Surtitre
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='sup']  
-- Titres traduits
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='alt' and @xml:lang]  
-- Pour les titres traduits, l'attribut "xml:lang" est obligatoire avec un valeur au format ISO 639-1.
+- Titre :  ```xml /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='main']```
+
+- Sous-titre : ```xml /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='sub']```
+
+- Surtitre : ```xml /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='sup']```
+
+- Titres traduits : ```xml /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='alt' and @xml:lang]```
+
+- Pour les titres traduits, l'attribut ```xml xml:lang``` est obligatoire avec un valeur au format ISO 639-1.
 
 _Exemple_:  
 ```xml	
