@@ -217,7 +217,7 @@ Si la date de publication électronique n’est pas indiquée dans le document, 
 
 _Xpath_:  
 - Date de publication électronique : ```/tei:TEI/tei:teiHeader/tei:fileDesc/tei:publicationStmt/tei:date``` avec une date au format : JJ/MM/AAAA  
-- Date de publication papier :  ```/tei:TEI/tei:teiHeader/tei:fileDesc/tei:sourceDesc/tei:biblFull/tei:publicationStmt/tei:date``` avec une date au format : JJ/MM/AAAA  
+- Date de publication papier : ```/tei:TEI/tei:teiHeader/tei:fileDesc/tei:sourceDesc/tei:biblFull/tei:publicationStmt/tei:date``` avec une date au format : JJ/MM/AAAA  
 
 _Exemple_:
 ```xml
@@ -245,21 +245,13 @@ Pour les revues adhérant à Revues.org et utilisant la fonction de « barrière
 ## Autres métadonnées
 
 _Xpath_:  
-- Langue
-    ```/tei:TEI/tei:teiHeader/tei:profileDesc/tei:langUsage/tei:language```
-    avec une valeur au format ISO 639-1  
-- Pagination
-    ```/tei:TEI/tei:teiHeader/tei:fileDesc/tei:sourceDesc/tei:biblFull/tei:publicationStmt/tei:idno[@type='pp']```
-    La pagination papier d’un document peut être renseignée de différentes façons : en chiffres romains et petites capitales (V-XXV), en chiffres arabes (5-25).  
-    Toutes les valeurs sont valides. On indique la pagination sans les mentions p. ou pp., celles-ci étant généralement pris en charge par la maquette.  
-- Numéro du document
-    ```/tei:TEI/tei:teiHeader/tei:fileDesc/tei:publicationStmt/tei:idno[@type='documentnumber']```
-    Il s’agit d’une information éditoriale qui peut être affichée dans la maquette dans la référence électronique du document. Le numéro de document peut être utilisé, par exemple, pour faciliter la citation des documents électroniques.  
-- Licence
-    ```/tei:TEI/tei:teiHeader/tei:fileDesc/tei:publicationStmt/tei:availability ``` 
-- Notice bibliographique du document
-    ```/tei:TEI/tei:teiHeader/tei:fileDesc/tei:sourceDesc/tei:biblFull/tei:notesStmt/tei:note[@type='bibl']```
-    Il est possible d'indiquer ici la référence bibliographique de l'édition papier de ce document.  
+- Langue : ```/tei:TEI/tei:teiHeader/tei:profileDesc/tei:langUsage/tei:language``` avec une valeur au format ISO 639-1  
+- Pagination : ```/tei:TEI/tei:teiHeader/tei:fileDesc/tei:sourceDesc/tei:biblFull/tei:publicationStmt/tei:idno[@type='pp']```
+  - La pagination papier d’un document peut être renseignée de différentes façons : en chiffres romains et petites capitales (V-XXV), en chiffres arabes (5-25).  
+  - Toutes les valeurs sont valides. On indique la pagination sans les mentions p. ou pp., celles-ci étant généralement pris en charge par la maquette.  
+- Numéro du document :  ```/tei:TEI/tei:teiHeader/tei:fileDesc/tei:publicationStmt/tei:idno[@type='documentnumber']``` Il s’agit d’une information éditoriale qui peut être affichée dans la maquette dans la référence électronique du document. Le numéro de document peut être utilisé, par exemple, pour faciliter la citation des documents électroniques.  
+- Licence : ```/tei:TEI/tei:teiHeader/tei:fileDesc/tei:publicationStmt/tei:availability ``` 
+- Notice bibliographique du document :  ```/tei:TEI/tei:teiHeader/tei:fileDesc/tei:sourceDesc/tei:biblFull/tei:notesStmt/tei:note[@type='bibl']``` Il est possible d'indiquer ici la référence bibliographique de l'édition papier de ce document.  
 
 _Exemple_:
 ```xml
@@ -297,9 +289,7 @@ _Exemple_:
 ### Résumés
 
 _Xpath_:  
-- Résumés
-    ```/tei:TEI/tei:text/tei:front/tei:div[@type='abstract' and @xml:lang]```  
-    Comme pour les titres traduits, l'attribut ```xml:lang``` est obligatoire avec un valeur au format ISO 639-1.  
+- Résumés : ```/tei:TEI/tei:text/tei:front/tei:div[@type='abstract' and @xml:lang]```  Comme pour les titres traduits, l'attribut ```xml:lang``` est obligatoire avec un valeur au format ISO 639-1.  
 
 _Exemple_:
 ```xml
@@ -333,14 +323,10 @@ Ces informations permettront un meilleur référencement et donneront la possibi
 Ces indications ne remplacent pas le titre du document. Il est nécessaire d’indiquer ce dernier, même s’il reprend les éléments indiqués par les styles « œuvre commentée ».
 
 _Xpath_:  
-- Titre de l’œuvre commentée  
-    ```/tei:TEI/tei:text/tei:front/tei:div[@type='review']/tei:p[@rend='review-title']``` 
-- Auteur de l’œuvre commentée  
-    ```/tei:TEI/tei:text/tei:front/tei:div[@type='review']/tei:p[@rend='review-author']```
-- Notice bibliographique de l’œuvre commentée  
-    ```/tei:TEI/tei:text/tei:front/tei:div[@type='review']/tei:p[@rend='review-bibliography']```
-- Date de publication de l’œuvre commentée  
-    ```/tei:TEI/tei:text/tei:front/tei:div[@type='review']/tei:p[@rend='review-date']```
+- Titre de l’œuvre commentée : ```/tei:TEI/tei:text/tei:front/tei:div[@type='review']/tei:p[@rend='review-title']``` 
+- Auteur de l’œuvre commentée : ```/tei:TEI/tei:text/tei:front/tei:div[@type='review']/tei:p[@rend='review-author']```
+- Notice bibliographique de l’œuvre commentée : ```/tei:TEI/tei:text/tei:front/tei:div[@type='review']/tei:p[@rend='review-bibliography']```
+- Date de publication de l’œuvre commentée : ```/tei:TEI/tei:text/tei:front/tei:div[@type='review']/tei:p[@rend='review-date']```
 
 _Exemple_:
 ```xml
@@ -360,16 +346,11 @@ _Exemple_:
 ### Note de l’auteur, note de la rédaction, erratum, remerciements
 
 _Xpath_:  
-- Note de l’auteur  
-    ```/tei:TEI/tei:text/tei:front/tei:note[@resp='author']/tei:p```
-- Note de la rédaction  
-    ```/tei:TEI/tei:text/tei:front/tei:note[@resp='editor']/tei:p```
-- Erratum  
-    ```/tei:TEI/tei:text/tei:front/tei:div[@type='correction']/tei:p```
-- Dédicace  
-    ```/tei:TEI/tei:text/tei:front/tei:div[@type='dedication']/tei:p```
-- Remerciements  
-    ```/tei:TEI/tei:text/tei:front/tei:div[@type='ack']/tei:p```
+- Note de l’auteur : ```/tei:TEI/tei:text/tei:front/tei:note[@resp='author']/tei:p```
+- Note de la rédaction : ```/tei:TEI/tei:text/tei:front/tei:note[@resp='editor']/tei:p```
+- Erratum : ```/tei:TEI/tei:text/tei:front/tei:div[@type='correction']/tei:p```
+- Dédicace : ```/tei:TEI/tei:text/tei:front/tei:div[@type='dedication']/tei:p```
+- Remerciements : ```/tei:TEI/tei:text/tei:front/tei:div[@type='ack']/tei:p```
  
 _Exemple_:
 ```xml
@@ -402,7 +383,7 @@ _Exemple_:
 
 Le texte du document doit être structuré par des sections (balises div).
 
-Les intertitres doivent être indiqués comme premier élément de la section dans une balise head avec un attribut de la forme subtype="level1"
+Les intertitres doivent être indiqués comme premier élément de la section dans une balise head avec un attribut de la forme ```subtype="level1"```
 
 _Exemple_:
 ```xml
