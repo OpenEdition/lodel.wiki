@@ -424,7 +424,7 @@ _HTML result_:
 
 To apply text layouts, you can use the `<hi>` tag with a rend attribute with the following value: italic, bold, sup, sub, uppercase, smallcaps, underline.
 
-You can also use the `<hi>` tag with a rendition attribute referring to a defined css format style in the header (/tei:TEI/tei:teiHeader/tei:encodingDesc/tei:tagsDecl)  
+You can also use the `<hi>` tag with a rendition attribute referring to a defined css format style in the header (`/tei:TEI/tei:teiHeader/tei:encodingDesc/tei:tagsDecl`)  
 
 _Exemple_ :
 ```xml
@@ -463,38 +463,18 @@ _HTML rendering_ :
 <p class="paragraphesansretrait"><em>Aenean <sup>commodo</sup></em> ligula eget dolor. Aenean massa. <em><strong>Cum sociis</strong></em> 							natoque <em><span style="text-decoration:underline;">penatibus et magnis</span></em> 							dis <em><strong><span style="text-decoration:underline;">parturient montes</span></strong></em>, nascetur <strong><span style="text-decoration:underline;">ridiculus mus</span></strong>.</p>
 
 ### Quotation and paragraph styles
-<p class="texte">The following internal styles are declared in the editorial model</p>
-<p class="texte"><strong>Xpath  :</strong></p>
-<ul class="texte">
-<li>
- <p class="texte">Citation<br />//tei:q[@rend='quotation']</p>
-</li>
-<li>
- <p class="texte">Citation bis<br />//tei:q[@rend='quotation2']</p>
-</li>
-<li>
- <p class="texte">Citation ter<br />//tei:q[@rend='quotation3']</p>
-</li>
-<li>
- <p class="texte">Question<br />//tei:p[@rend='question']</p>
-</li>
-<li>
- <p class="texte">Answer<br />//tei:p[@rend='answer']</p>
-</li>
-<li>
- <p class="texte">Paragraphe without indentation<br />//tei:p[@rend='noindent']</p>
-</li>
-<li>
- <p class="texte">Box<br />//tei:p[@rend='box']</p>
-</li>
-<li>
- <p class="texte">Epigraph<br />//tei:p[@rend='epigraph']</p>
-</li>
-</ul>
-<p class="texte"><strong>Example :</strong></p>
-<p class="paragraphesansretrait"></p>  
+The following internal styles are declared in the editorial model.
+_Xpath_:
+- Citation: `//tei:q[@rend='quotation']`
+- Citation bis: `//tei:q[@rend='quotation2']`
+- Citation ter: `//tei:q[@rend='quotation3']`
+- Question: `//tei:p[@rend='question']`
+- Answer: `//tei:p[@rend='answer']`
+- Paragraphe without indentation: `//tei:p[@rend='noindent']`
+- Box: `//tei:p[@rend='box']`
+- Epigraph: `//tei:p[@rend='epigraph']`
 
-_Example_ :
+_Example_:
 ```xml
 [...]
 <q rend="quotation">
@@ -550,10 +530,8 @@ _HTML result_ :
 Ordered or non-ordered lists are possible and can be interlinked.
 
 _Xpath_  :  
-- Elements of non-ordered list  
-    //tei:list[@type='unordered']/tei:item  
-- Elements of ordered list  
-    //tei:list[@type='ordered']/tei:item  
+- Elements of non-ordered list: `//tei:list[@type='unordered']/tei:item`  
+- Elements of ordered list: `//tei:list[@type='ordered']/tei:item`  
 
 _Exemple_ :
 ```xml
@@ -615,9 +593,9 @@ _HTML result_ :
 Tables should be formatted using `<table>`, `<row>` and `<cell>` tags. The attributes rows and cols enable fusion of cells.
 
 _Xpath_  :  
-- //tei:table  
-- //tei:row  
--  //tei:cell[@rows and @cols]  
+- `//tei:table`  
+- `//tei:row`  
+- `//tei:cell[@rows and @cols]`  
  
 _Exemple_ :
 ```xml
@@ -810,8 +788,8 @@ _HTML rendering_ :
 
 ### Hypertext links
 
-_Xpath_  :  
-- //tei:ref[@target]
+_Xpath_:  
+- `//tei:ref[@target]`
 
 _Exemple_ :
 ```xml
@@ -831,7 +809,7 @@ To insert images in a document, you should create a zip archive	containing the T
 
 To insert an illustration in the document, use the <graphic> tag and indicate the path for the image in theurl attribute.
 
-Titles, captions and credits for the image should be styled in the	paragraphs with a rend="figure-title",rend="figure-legend" or rend="figure-license" attribute.
+Titles, captions and credits for the image should be styled in the paragraphs with a rend="figure-title",rend="figure-legend" or rend="figure-license" attribute.
 
 If you are using the thumbnail filter developed by OpenEdition, you must respect the following paragraph order:  
   
@@ -840,11 +818,11 @@ If you are using the thumbnail filter developed by OpenEdition, you must respect
 - Image caption   
 - Image credits  
 
-None of the descriptive elements (title, caption,	credits) are obligatory.  
+None of the descriptive elements (title, caption, credits) are required.  
 
 _Exemple_ :
-```
-[...]xml
+```xml
+[...]
 <p rend="figure-title">Fonctionnement d'Opentext</p>
 <p>
     <figure>
@@ -862,7 +840,7 @@ The `<code>` tag can contain programming language instructions. This code should
 
 _Xpath_ :
 
-    //tei:p/tei:code
+    `//tei:p/tei:code`
 
 _Exemple_ :
 ```xml
@@ -900,16 +878,11 @@ Specifications have been defined for linguistic examples with the following cara
 - nested examples (definition of sub-examples)   
 
 _Xpath_ :  
-- Example with type ('type' attribute) et number ('n' attribute). The value of the type attribute is not restricted but the recommandation is to use type="example".  
-    //tei:quote[@type][@n]  
-- Lines are defined in `<quote>` elements  
-    //tei:quote[@type][@n]/tei:quote  
-- Segments of each lines are defined in `<seg>` elements  
-    //tei:quote[@type][@n]/tei:quote/tei:seg  
-- Bibliographic reference for the example is defined in a `<bibl>` element  
-    //tei:quote[@type][@n]/tei:bibl  
-- Gloss or definition for the example is defined in a `<gloss>` element 
-    //tei:quote[@type][@n]/tei:gloss  
+- Example with type ('type' attribute) et number ('n' attribute). The value of the type attribute is not restricted but the recommandation is to use type="example". `//tei:quote[@type][@n]`  
+- Lines are defined in `<quote>` elements: `//tei:quote[@type][@n]/tei:quote`  
+- Segments of each lines are defined in `<seg>` elements: `//tei:quote[@type][@n]/tei:quote/tei:seg`  
+- Bibliographic reference for the example is defined in a `<bibl>` element: `//tei:quote[@type][@n]/tei:bibl`  
+- Gloss or definition for the example is defined in a `<gloss>` element: `//tei:quote[@type][@n]/tei:gloss`  
 
 _Simple example_ :
 ```xml
@@ -1036,12 +1009,9 @@ Bibliographies are created using the `<listBibl>` and `<bibl>` tags. The bibliog
 
 
 _Xpath_ :  
-- Bibliography section  
-    /tei:TEI/tei:text/tei:back/tei:div[@type='bibliography']/tei:listBibl  
-- Bibliographical reference  
-    /tei:TEI/tei:text/tei:back/tei:div[@type='bibliography']//tei:listBibl/tei:bibl  
-- Section titles  
-    /tei:TEI/tei:text/tei:back/tei:div[@type='bibliography']//tei:listBibl/tei:head[@subtype='leveln']
+- Bibliography section: `/tei:TEI/tei:text/tei:back/tei:div[@type='bibliography']/tei:listBibl`  
+- Bibliographical reference: `/tei:TEI/tei:text/tei:back/tei:div[@type='bibliography']//tei:listBibl/tei:bibl`  
+- Section titles: `/tei:TEI/tei:text/tei:back/tei:div[@type='bibliography']//tei:listBibl/tei:head[@subtype='leveln']`
     où 'leveln' peut prendre toutes les valeurs comprises entre 'level1' et 'level6'.  
 
 _Exemple_ :
@@ -1074,7 +1044,7 @@ _Exemple_ :
 Annexes should be placed in an “appendix” type section. The section can contain all elements applicable in the `<body>`: quotations, illustrations, etc.  
 
 _Xpath_:  
--  /tei:TEI/tei:text/tei:back/tei:div[@type='appendix']  
+-  `/tei:TEI/tei:text/tei:back/tei:div[@type='appendix']`  
 
 _Exemple_:
 ```xml
