@@ -893,16 +893,11 @@ Des spécifications particulières ont été définies pour permettre la publica
 - possibilité d'imbriquer des exemples (définition de sous-exemples)  
 
 _Xpath_ :  
-- Exemple avec type (attribut 'type') et numéro (attribut 'n'). La valeur de l'attribut 'type' n'est pas imposée mais la recommandation est d'utiliser type="example".  
-    //tei:quote[@type][@n]  
-- Les lignes sont définies dans des éléments `<quote>`  
-    //tei:quote[@type][@n]/tei:quote  
-- Les segments de chaque ligne à aligner verticalement sont définis dans des éléments `<seg>`  
-    //tei:quote[@type][@n]/tei:quote/tei:seg  
-- La référence bibliographique de l'exemple est définie dans un élément `<bibl>`  
-    //tei:quote[@type][@n]/tei:bibl  
-- La glose ou définition associée à l'exemple est définie dans un élément `<gloss>`  
-    //tei:quote[@type][@n]/tei:gloss  
+- Exemple avec type (attribut 'type') et numéro (attribut 'n'). La valeur de l'attribut 'type' n'est pas imposée mais la recommandation est d'utiliser type="example". : ```//tei:quote[@type][@n]```
+- Les lignes sont définies dans des éléments `<quote>` :  ```//tei:quote[@type][@n]/tei:quote``` 
+- Les segments de chaque ligne à aligner verticalement sont définis dans des éléments `<seg>` :  ```//tei:quote[@type][@n]/tei:quote/tei:seg```  
+- La référence bibliographique de l'exemple est définie dans un élément `<bibl>` : ```//tei:quote[@type][@n]/tei:bibl```  
+- La glose ou définition associée à l'exemple est définie dans un élément `<gloss>` :  ```//tei:quote[@type][@n]/tei:gloss```  
 
 _Exemple simple_ :
 ```xml
@@ -1028,13 +1023,9 @@ _Résultat HTML (rendu)_ :
 La bibliographie se compose avec les balises `<listBibl>` et `<bibl>`. La bibliographie ne peut pas contenir de section `<div>`, à la place on utilise des balises `<listBibl>` et `<head>` pour placer des intertitres (voir le Xpath). Les balises `<listBibl>` peuvent donc être imbriquées en fonction de la structuration des niveaux de titres dans la bibliographie.
 
 _Xpath_ :  
-- Section bibliographie  
-    /tei:TEI/tei:text/tei:back/tei:div[@type='bibliography']/tei:listBibl  
-- Référence bibliographique  
-    /tei:TEI/tei:text/tei:back/tei:div[@type='bibliography']//tei:listBibl/tei:bibl  
-- Intertitres  
-    /tei:TEI/tei:text/tei:back/tei:div[@type='bibliography']//tei:listBibl/tei:head[@subtype='leveln']
-    où 'leveln' peut prendre toutes les valeurs comprises entre 'level1' et 'level6'.  
+- Section bibliographie : ```/tei:TEI/tei:text/tei:back/tei:div[@type='bibliography']/tei:listBibl```
+- Référence bibliographique : ```/tei:TEI/tei:text/tei:back/tei:div[@type='bibliography']//tei:listBibl/tei:bibl```  
+- Intertitres :  ```/tei:TEI/tei:text/tei:back/tei:div[@type='bibliography']//tei:listBibl/tei:head[@subtype='leveln']```  où 'leveln' peut prendre toutes les valeurs comprises entre 'level1' et 'level6'.  
 
 _Exemple_ :
 ```xml
@@ -1065,8 +1056,7 @@ _Exemple_ :
 
 Les annexes doivent être placées dans une section de type « appendix ». Cette section peut contenir tous les éléments utilisables dans le `<body>` : citation, illustrations...
 
-_Xpath_:  
--  /tei:TEI/tei:text/tei:back/tei:div[@type='appendix']  
+_Xpath_:  ```/tei:TEI/tei:text/tei:back/tei:div[@type='appendix'] ```
 
 _Exemple_:
 ```xml
