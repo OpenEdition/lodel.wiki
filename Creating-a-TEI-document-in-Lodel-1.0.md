@@ -158,12 +158,9 @@ As for author names, spelling and the case used in index entries should always b
 
 _Xpath_:  
 - Keywords: `/tei:TEI/tei:teiHeader/tei:profileDesc/tei:textClass/tei:keywords[@scheme='keyword' and xml:lang]/tei:list/tei:item`. `xml:lang`attribute is required (ISO 639-1).  
-- Geographical index
-    /tei:TEI/tei:teiHeader/tei:profileDesc/tei:textClass/tei:keywords[@scheme='geographical']/tei:list/tei:item  
-- Chronological index
-    /tei:TEI/tei:teiHeader/tei:profileDesc/tei:textClass/tei:keywords[@scheme='chronological']/tei:list/tei:item  
-- Thematic index
-    /tei:TEI/tei:teiHeader/tei:profileDesc/tei:textClass/tei:keywords[@scheme='subject']/tei:list/tei:item
+- Geographical index: `/tei:TEI/tei:teiHeader/tei:profileDesc/tei:textClass/tei:keywords[@scheme='geographical']/tei:list/tei:item`  
+- Chronological index: `/tei:TEI/tei:teiHeader/tei:profileDesc/tei:textClass/tei:keywords[@scheme='chronological']/tei:list/tei:item`  
+- Thematic index: `/tei:TEI/tei:teiHeader/tei:profileDesc/tei:textClass/tei:keywords[@scheme='subject']/tei:list/tei:item`
 
 _Example_:
 ```xml
@@ -201,14 +198,8 @@ The publication dates of print and electronic issues of a document should be dis
 If the electronic publication date is not indicated in the document, it will	be automatically set by Lodel during import at the date of import. If the document is reloaded into Lodel, if the date of electronic publication is	not indicated in the document, it will be automatically set when the	document is reloaded. In order to retain a stable electronic publication	date, in the event the document is reloaded, the publication date should be	indicated in the document imported into Lodel.  
 
 _Xpath_:  
-- Electronic publication date
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:publicationStmt/tei:date
-    with the date in the DD/MM/YYYY format  
-- Print publication date
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:sourceDesc/tei:biblFull/tei:publicationStmt/tei:date
-    with the date in the DD/MM/YYYY format
-
-Example  
+- Electronic publication date: `/tei:TEI/tei:teiHeader/tei:fileDesc/tei:publicationStmt/tei:date`  with the date in the DD/MM/YYYY format  
+- Print publication date: `/tei:TEI/tei:teiHeader/tei:fileDesc/tei:sourceDesc/tei:biblFull/tei:publicationStmt/tei:date` with the date in the DD/MM/YYYY format
 
 _Example_:
 ```xml
@@ -236,20 +227,11 @@ For Revues.org journals published with an “embargo period”, Lodel uses	the e
 ## OTHER METADATA
 
 _Xpath_:  
-- Language
-    /tei:TEI/tei:teiHeader/tei:profileDesc/tei:langUsage/tei:language
-    with a value in ISO 639-1 format  
-- Pagination
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:sourceDesc/tei:biblFull/tei:publicationStmt/tei:idno[@type='pp']
-    The print pagination of a document can be set in various ways:	in Roman numbers or and small capitals (V-XXV), or Arabic numbes	(5-25). All values are valid. Pagination is indicated without using	entering p. or pp., as these are generally added automatically.   	
-- Document number
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:publicationStmt/tei:idno[@type='documentnumber']
-    This is editorial information that can be displayed in the	layout and in the document’s electronic reference. The document	number can be used, for example, to facilitate the citation of	electronic documents.  
-- Licence
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:publicationStmt/tei:availability  
-- Bibliographical notice for the document
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:sourceDesc/tei:biblFull/tei:notesStmt/tei:note[@type='bibl']  
-    Here you can note the bibliographical reference of the	document’s print edition  
+- Language: `/tei:TEI/tei:teiHeader/tei:profileDesc/tei:langUsage/tei:language` with a value in ISO 639-1 format  
+- Pagination: `/tei:TEI/tei:teiHeader/tei:fileDesc/tei:sourceDesc/tei:biblFull/tei:publicationStmt/tei:idno[@type='pp']`.   The print pagination of a document can be set in various ways:	in Roman numbers or and small capitals (V-XXV), or Arabic numbes	(5-25). All values are valid. Pagination is indicated without using	entering p. or pp., as these are generally added automatically.   	
+- Document number: `/tei:TEI/tei:teiHeader/tei:fileDesc/tei:publicationStmt/tei:idno[@type='documentnumber']`. This is editorial information that can be displayed in the layout and in the document’s electronic reference. The document number can be used, for example, to facilitate the citation of	electronic documents.  
+- Licence: `/tei:TEI/tei:teiHeader/tei:fileDesc/tei:publicationStmt/tei:availability`  
+- Bibliographical notice for the document: `/tei:TEI/tei:teiHeader/tei:fileDesc/tei:sourceDesc/tei:biblFull/tei:notesStmt/tei:note[@type='bibl']`. Here you can note the bibliographical reference of the	document’s print edition  
 
 _Example_:
 ```xml
@@ -287,9 +269,8 @@ _Example_:
 ### Summaries
 
 _Xpath_:  
-- Summaries
-    /tei:TEI/tei:text/tei:front/tei:div[@type='abstract' and @xml:lang]  
-    As for translated titles, the "xml:lang"	attribute is obligatory with a value in ISO 639-1 format.  
+- Summaries: `/tei:TEI/tei:text/tei:front/tei:div[@type='abstract' and @xml:lang]`  
+    As for translated titles, the `xml:lang` attribute is required with a value in ISO 639-1 format.  
 
 _Example_:
 ```xml
@@ -312,25 +293,21 @@ _Example_:
 
 ### Reading notes and reviews
 
-Reading notes and reviews should be styled separately, in separate files.	They should not be entitled “Reading notes”.
+Reading notes and reviews should be styled separately, in separate files. They should not be entitled “Reading notes”.
 
-If the entry does not have its own distinct title, the “Title” style is	applied to author and title of the reviewed work. It is also possible to	style bibliographical elements (publisher, place and year of	publishing…) as a “subtitle”; this means the bibliographical notice also	features in the summary.
+If the entry does not have its own distinct title, the “Title” style is	applied to author and title of the reviewed work. It is also possible to	style bibliographical elements (publisher, place and year of	publishing…) as a “subtitle”; this means the bibliographical notice also features in the summary.
 
-The title, author name, bibliographical notice and date of publication of reviewed works can also be styled as descriptive elements of the	document.
+The title, author name, bibliographical notice and date of publication of reviewed works can also be styled as descriptive elements of the document.
 
-This information allows for better referencing and offers the possibility	to create specific indexes (an index of authors of reviewed works for	example). This information may be displayed in the layout.
+This information allows for better referencing and offers the possibility to create specific indexes (an index of authors of reviewed works for	example). This information may be displayed in the layout.
 
-The document should also be given a title, even if the title is the same	as content featuring in the “reviewed work” styles.  
+The document should also be given a title, even if the title is the same as content featuring in the “reviewed work” styles.  
 
 _Xpath_:  
-- Title of the reviewed work   
-    /tei:TEI/tei:text/tei:front/tei:div[@type='review']/tei:p[@rend='review-title']  
-- Author of the reviewed work  
-    /tei:TEI/tei:text/tei:front/tei:div[@type='review']/tei:p[@rend='review-author']  
-- Bibliographical notice of the reviewed work  
-    /tei:TEI/tei:text/tei:front/tei:div[@type='review']/tei:p[@rend='review-bibliography']  
-- Publication date of the reviewed work  
-    /tei:TEI/tei:text/tei:front/tei:div[@type='review']/tei:p[@rend='review-date']  
+- Title of the reviewed work: `/tei:TEI/tei:text/tei:front/tei:div[@type='review']/tei:p[@rend='review-title']`  
+- Author of the reviewed work: `/tei:TEI/tei:text/tei:front/tei:div[@type='review']/tei:p[@rend='review-author']`  
+- Bibliographical notice of the reviewed work: `/tei:TEI/tei:text/tei:front/tei:div[@type='review']/tei:p[@rend='review-bibliography']`  
+- Publication date of the reviewed work: `/tei:TEI/tei:text/tei:front/tei:div[@type='review']/tei:p[@rend='review-date']`  
 
 _Example_:
 ```xml
@@ -351,16 +328,11 @@ _Example_:
 
 
 _Xpath_:  
-- Author notes  
-    /tei:TEI/tei:text/tei:front/tei:note[@resp='author']/tei:p  
-- Editor notes  
-    /tei:TEI/tei:text/tei:front/tei:note[@resp='editor']/tei:p  
-- Erratum  
-    /tei:TEI/tei:text/tei:front/tei:div[@type='correction']/tei:p  
-- Dedications  
-    /tei:TEI/tei:text/tei:front/tei:div[@type='dedication']/tei:p  
-- Acknowledgements  
-    /tei:TEI/tei:text/tei:front/tei:div[@type='ack']/tei:p  
+- Author notes: `/tei:TEI/tei:text/tei:front/tei:note[@resp='author']/tei:p`  
+- Editor notes: `/tei:TEI/tei:text/tei:front/tei:note[@resp='editor']/tei:p`  
+- Erratum: `/tei:TEI/tei:text/tei:front/tei:div[@type='correction']/tei:p`  
+- Dedications: `/tei:TEI/tei:text/tei:front/tei:div[@type='dedication']/tei:p`  
+- Acknowledgements: `/tei:TEI/tei:text/tei:front/tei:div[@type='ack']/tei:p`  
  
 _Example_:
 ```xml
@@ -426,13 +398,11 @@ _Example_:
 
 ### Footnotes and endnotes
 
-Footnotes and endnotes should be inserted in the text using note tags with a place attribute to indicate the type of note and an n attribute to indicate the note number. The note content should imperatively be placed in one	or several paragraphs.  
+Footnotes and endnotes should be inserted in the text using note tags with a place attribute to indicate the type of note and an n attribute to indicate the note number. The note content should imperatively be placed in one or several paragraphs.  
 
 _Xpath_:  
-- Footnotes  
-    //tei:note[@place='foot' and @n]/tei:p  
-- Endnotes  
-    //tei:note[@place='end'and @n]/tei:p  
+- Footnotes: `//tei:note[@place='foot' and @n]/tei:p`  
+- Endnotes: `//tei:note[@place='end'and @n]/tei:p ` 
 
 _Example_:
 ```xml
