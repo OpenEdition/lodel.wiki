@@ -478,60 +478,19 @@ _Exemple_ :
 ```
 _Résultat HTML (rendu)_ :  
 
-<p class="paragraphesansretrait"><em>Aenean <sup>commodo</sup></em> ligula eget dolor. Aenean massa. <em><strong>Cum sociis</strong></em> 							natoque <em><span style="text-decoration:underline;">penatibus et magnis</span></em> 							dis <em><strong><span style="text-decoration:underline;">parturient montes</span></strong></em>, nascetur <strong><span style="text-decoration:underline;">ridiculus mus</span></strong>.</p>
-<h3 class="texte"><a href="#tocfrom3n11" id="tocto3n11">Citations et styles de paragraphe (question, réponse, paragraphe sans retrait, encadré, épigraphe)</a></h3>
-<p class="texte">Les styles internes suivants sont déclarés dans le modèle éditorial</p>
-<p class="texte"><strong>Xpath  :</strong></p>
-<ul class="texte">
-<li>
- <p class="texte">Citation<br />//tei:q[@rend='quotation']</p>
-</li>
-<li>
- <p class="texte">Citation bis<br />//tei:q[@rend='quotation2']</p>
-</li>
-<li>
- <p class="texte">Citation ter<br />//tei:q[@rend='quotation3']</p>
-</li>
-<li>
- <p class="texte">Question<br />//tei:p[@rend='question']</p>
-</li>
-<li>
- <p class="texte">Réponse<br />//tei:p[@rend='answer']</p>
-</li>
-<li>
- <p class="texte">Paragraphe sans retrait<br />//tei:p[@rend='noindent']</p>
-</li>
-<li>
- <p class="texte">Encadré<br />//tei:p[@rend='box']</p>
-</li>
-<li>
- <p class="texte">Epigraphe<br />//tei:p[@rend='epigraph']</p>
-</li>
-</ul>
-<p class="texte"><strong>Exemple :</strong></p>
-<p class="paragraphesansretrait"></p>
+<p><em>Aenean <sup>commodo</sup></em> ligula eget dolor. Aenean massa. <em><strong>Cum sociis</strong></em> 							natoque <em><span style="text-decoration:underline;">penatibus et magnis</span></em> 							dis <em><strong><span style="text-decoration:underline;">parturient montes</span></strong></em>, nascetur <strong><span style="text-decoration:underline;">ridiculus mus</span></strong>.</p>
+
 
 ### Citations et styles de paragraphe (question, réponse, paragraphe sans retrait, encadré, épigraphe)
-
 Les styles internes suivants sont déclarés dans le modèle éditorial
-
-_Xpath_  :  
-- Citation  
-    //tei:q[@rend='quotation']  
-- Citation bis  
-    //tei:q[@rend='quotation2']  
-- Citation ter  
-    //tei:q[@rend='quotation3']  
-- Question  
-    //tei:p[@rend='question']  
-- Réponse  
-    //tei:p[@rend='answer']  
-- Paragraphe sans retrait  
-    //tei:p[@rend='noindent']  
-- Encadré  
-    //tei:p[@rend='box']  
-- Epigraphe  
-    //tei:p[@rend='epigraph']  
+- Citation : ```//tei:q[@rend='quotation']```
+- Citation bis : ```//tei:q[@rend='quotation2']```
+- Citation ter : ```//tei:q[@rend='quotation3']```
+- Question : ```//tei:p[@rend='question']```
+- Réponse : ```//tei:p[@rend='answer']```
+- Paragraphe sans retrait : ```//tei:p[@rend='noindent']```
+- Encadré : ```//tei:p[@rend='box']```
+- Epigraphe : ```//tei:p[@rend='epigraph']```
 
 _Exemple_ :
 ```xml
@@ -589,10 +548,8 @@ _Résultat HTML_ :
 Il est possible d'utiliser des listes ordonnées ou non ordonées et bien-sûr de les imbriquer.
 
 _Xpath_  :  
-- Éléments de liste non-ordonnée  
-    //tei:list[@type='unordered']/tei:item  
-- Éléments de liste ordonnée  
-    //tei:list[@type='ordered']/tei:item  
+- Éléments de liste non-ordonnée  : ```//tei:list[@type='unordered']/tei:item``` 
+- Éléments de liste ordonnée : ```//tei:list[@type='ordered']/tei:item```
 
 _Exemple_ :
 ```xml
@@ -654,9 +611,9 @@ _Résultat HTML_ :
 Les tableaux doivent être décrits à l'aide des balises `<table>`, `<row>` et `<cell>`. Les attributs rows et cols permettent la fusion de cellules.
 
 _Xpath_  :  
-- //tei:table  
-- //tei:row  
--  //tei:cell[@rows and @cols]  
+- ```//tei:table```  
+- ```//tei:row``` 
+- ```//tei:cell[@rows and @cols]```
  
 _Exemple_ :
 ```xml
@@ -850,7 +807,7 @@ _Résultat HTML (rendu)_ :
 ### Liens hypertextes
 
 _Xpath_  :  
-- //tei:ref[@target]
+- ```//tei:ref[@target]```
 
 _Exemple_ :
 ```xml
@@ -881,8 +838,8 @@ En cas d’utilisation du filtre de vignettisation développé par OpenEdition, 
 Aucun des ces élements descriptifs (titre, légende, crédit) n’est obligatoire.
 
 _Exemple_ :
-```
-[...]xml
+```xml
+[...]
 <p rend="figure-title">Fonctionnement d'Opentext</p>
 <p>
     <figure>
@@ -896,11 +853,9 @@ _Exemple_ :
 
 ### Code
 
-La balise `<code>` peut contenir des instructions de langages de programmation. Ce code doit être inclut dans un CDATA.
+La balise ```<code>``` peut contenir des instructions de langages de programmation. Ce code doit être inclut dans un CDATA.
 
-_Xpath_ :
-
-    //tei:p/tei:code
+_Xpath_ : ```//tei:p/tei:code```
 
 _Exemple_ :
 ```xml
