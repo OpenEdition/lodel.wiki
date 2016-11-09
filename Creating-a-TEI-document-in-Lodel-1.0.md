@@ -52,15 +52,10 @@ Make sure that each title:
 - Does not finish with a fullstop.
 
 _Xpath_:  
-- Title
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='main']  
-- Subtitle
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='sub']  
-- Suptitle
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='sup']  
-- Translated title
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='alt' and @xml:lang]  
-- Pout les titres traduits, l'attribut "xml:lang"	est obligatoire avec un valeur au format ISO 639-1.
+- Title: `/tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='main']`
+- Subtitle: `/tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='sub']` 
+- Suptitle: `/tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='sup']`  
+- Translated title: `/tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='alt' and @xml:lang]`  `xml:lang` attribute is required (ISO 639-1).
 
 _Example_:  
 ```xml	
@@ -76,38 +71,32 @@ _Example_:
 [...]
 ```
 
-### AUTHORS, TRANSLATORS, ACADEMIC EDITOR AND THEIR	DESCRIPTION
+### AUTHORS, TRANSLATORS, ACADEMIC EDITOR AND THEIR DESCRIPTION
 
-You can, of course, associate several authors, translators and editors to the document.
+You can associate several authors, translators and editors to the document.
 
 2 possible encodings for person names : `<name>` ou `<persName>`
   
 ### Using the name tag
 
-Make sure both first names and surnames are displayed in this order and in small case, apart from the first letter. This order is important as Lodel	detects the first name as the first word and the surname as the second when	the document is imported. In the case of a composite surname, non-breaking spaces (http://en.wikipedia.org/​wiki/​Non-breaking_space) should be used between the different parts of the composite surname to help Lodel correctly distinguish first names and surnames. Non-breaking spaces are not necessary for composite first names.
+Make sure both first names and surnames are displayed in this order and in small case, apart from the first letter. This order is important as Lodel detects the first name as the first word and the surname as the second when	the document is imported. In the case of a composite surname, non-breaking spaces (http://en.wikipedia.org/​wiki/​Non-breaking_space) should be used between the different parts of the composite surname to help Lodel correctly distinguish first names and surnames. Non-breaking spaces are not necessary for composite first names.
 
 You must always use the same form for author names. Pay special attention to	the case and spelling of first names. E.g. If two documents from the same author are imported into Lodel, and the author is spelled John-Arthur Smith in the first and John Arthur	Smith, without the hyphen, in the second, Lodel will consider them	as two different authors and will create separate entries in the author	index.  
 
-_Xpath_ :
-- Author
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:name
-- Translator
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor[@role='translator']/tei:name
-- Editor
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor[not(@role)]/tei:name
+_Xpath_:
+- Author: `/tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:name`
+- Translator: `/tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor[@role='translator']/tei:name`
+- Editor: `/tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor[not(@role)]/tei:name`
 
 ### Using the name PersName tag
 
-_Xpath_ :  
-- Author
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:persName/tei:forename
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:persName/tei:surname  
-- Translator
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor[@role='translator']/tei:persName/tei:forename
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor[@role='translator']/tei:persName/tei:surname  
-- Editor
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor[not(@role)]/tei:persName/tei:forename
-    /tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor[not(@role)]/tei:persName/tei:surname
+_Xpath_:  
+- Author: `/tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:persName/tei:forename`
+    `/tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:persName/tei:surname`  
+- Translator: `/tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor[@role='translator']/tei:persName/tei:forename`
+    `/tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor[@role='translator']/tei:persName/tei:surname`  
+- Editor: `/tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor[not(@role)]/tei:persName/tei:forename`
+    `/tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:editor[not(@role)]/tei:persName/tei:surname`
 
 ### Contributor description
 
