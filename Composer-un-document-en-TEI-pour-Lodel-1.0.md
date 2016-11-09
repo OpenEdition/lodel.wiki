@@ -419,10 +419,8 @@ _Exemple_:
 Elles doivent être insérées dans le texte, dans des balises `<note>` avec un attribut place pour indiquer le type de note et un attribut n pour indiquer le numéro de la note. Le contenu de la note doit impérativement être placé dans un ou plusieurs paragraphes.
 
 _Xpath_:  
-- Note de bas de page  
-    //tei:note[@place='foot' and @n]/tei:p  
-- Note de fin  
-    //tei:note[@place='end'and @n]/tei:p  
+- Note de bas de page : ```//tei:note[@place='foot' and @n]/tei:p ```
+- Note de fin : ```//tei:note[@place='end'and @n]/tei:p```
 
 _Exemple_:
 ```xml
