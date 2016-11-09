@@ -1,1 +1,1 @@
-Cette documentation est maintenant disponible sur le wiki du dépôt Git du schéma TEI d'OpenEdition : [https://github.com/OpenEdition/tei.openedition/wiki/Documentation-TEI-Openedition](https://github.com/OpenEdition/tei.openedition/wiki/Documentation-TEI-Openedition)
+Cette documentation est maintenant disponible sur le wiki du dépôt Git du schéma TEI d'OpenEdition : [https://github.com/OpenEdition/tei.openedition/wiki/Composer-un-document-en-TEI-pour-Lodel-1.0](https://github.com/OpenEdition/tei.openedition/wiki/Composer-un-document-en-TEI-pour-Lodel-1.0)
