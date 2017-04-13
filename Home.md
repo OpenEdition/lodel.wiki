@@ -1,7 +1,6 @@
 
-Bienvenue sur le wiki de Lodel !   ![lodel](https://github.com/OpenEdition/lodel/blob/master/share/images/lodel_BN.png)
-
-<img src="https://github.com/OpenEdition/lodel/blob/master/share/images/lodel_couleur.png" width="48">
+Bienvenue sur le wiki de Lodel !   
+<img src="https://github.com/OpenEdition/lodel/blob/master/share/images/lodel_couleur.png" width="120">
 
 Lodel est un logiciel d’édition électronique simple d'utilisation et adaptable à des usages particuliers. Il appartient à la famille des gestionnaires de contenus (en anglais, Content management system, CMS) et s’est spécialisé dans l’édition de textes longs et complexes dans un environnement éditorial très structuré. [Pour une présentation générale de Lodel, visitez lodel.org](http://lodel.org) . Ce wiki contient la documentation technique.
 
