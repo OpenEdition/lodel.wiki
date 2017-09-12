@@ -1913,7 +1913,7 @@ Le LET est mal fermé.
 
 ESCAPE est mal fermé.
 
-##Messages renvoyés par le parseur PHP ou SQL
+## Messages renvoyés par le parseur PHP ou SQL
 
 `Fatal error: Call to undefined function: boucle_ma_boucle()`
 
@@ -1923,10 +1923,10 @@ Vous essayer d’appeler une boucle prédéfinie qui n’existe pas, vérifiez l
 
 Une boucle base de données contient des informations qui ne correspondent pas à la base de données, vérifiez que les attributs TABLE et WHERE contiennent bien des tables et des champs existants dans la base de données.
 
-#Les tags wiki par défauts
+# Les tags wiki par défauts
 
 La syntaxe wiki pouvant être utilisée par lodel est la suivante :
-##de types bloc
+## de types bloc
 
 * Paragraphe : 2 sauts de lignes
 * Trait HR : ==== (4 signes "égale" ou plus) + saut de ligne
@@ -1939,7 +1939,7 @@ La syntaxe wiki pouvant être utilisée par lodel est la suivante :
 * citation (blockquote) : un ou plusieurs > + texte + saut de ligne
 * Définitions : ;terme : définition + saut de ligne (le : doit être encadré par des espaces)
 
-##de type inline
+## de type inline
 
 * emphase forte (gras) : __texte__ (2 underscores)
 * emphase simple (italique) : ''texte'' (deux apostrophes)
