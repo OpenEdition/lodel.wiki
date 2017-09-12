@@ -1096,7 +1096,7 @@ Certaines fonctions peuvent accepter des paramètres qui sont passés entre pare
 
 Ces fonctions sont écrites en PHP et dépendent donc du contexte dans lequel vous utilisez Lodelscript. Lodel comporte certains filtres prédéfinis, stockés dans le fichier <nowiki>lodel/scripts/textfunc.php</nowiki>. Si vous souhaitez ajouter des filtres personnalisés dans les sources de Lodel, créez le fichier <nowiki>lodel/scripts/textfunc_local.php</nowiki>, et insérez vos filtres dans ce fichier.
   
-##wiki
+## wiki
   
 Si vous souhaitez permettre à vos utilisateurs d’utiliser la syntaxe wiki dans leurs formulaires vous disposer du filtre `|wiki`.
 
@@ -1114,19 +1114,19 @@ Données entrées dans la variable `[#NOTES]`:
 	<p> Voici mes mots en italiques et aussi en gras.</p>
 
 
-##tocss
+## tocss
 
 Le filtre 'tocss' (lire "to css") effectue les nettoyages et les transformations pour traduire les styles importés par le traitement de texte en balises HTML.
 
 Elle donne alors des classes du type :
 
-	class="nom_du_style">texte du div.</div>
+	<div class="nom_du_style">texte du div.</div>
 
 Cette fonction est importante et doit être appliquée à tous les champs qui comportent plus d'un paragraphe importés par l'intermédiaire de servOO ou OTX.
 
 Par défaut, les niveaux de titre sont codés `<div class="sectionx">` où x est le niveau du titre. En ajoutant le paramètre heading : `[#VAR|tocss('heading')]` au filtre tocss, les niveaux de titre sont codés `<hx>` comme recommandé en XHTML.
 
-##lettrine
+## lettrine
 
 Permet d’extraire la première lettre d’un texte contenu dans une variable avant de l'afficher avec un style particulier.
 
@@ -1144,7 +1144,7 @@ Permet d’extraire la première lettre d’un texte contenu dans une variable a
 
 	<p><span class="lettrine">L</span>es sanglots longs des violons de l'automne, blessent mon coeur d'une langueur monotone</p>
 
-##multiline
+## multiline
 
 Permet de passer à la ligne tout les x caractères sans couper les mots sauf si un mot fait plus de x caractères. Le nombre de caractères par lignes doit être passé en variable. Cette fonction est très utile pour les balises <textarea> afin d’éviter d’avoir un ascenseur horizontal.
 
@@ -1175,7 +1175,7 @@ Note : le comportement par défaut des navigateurs ne nécessite plus l’utilis
 	</form>
 
 
-##nbsp
+## nbsp
 
 Cette fonction renvoie un espace insécable si la variable est vide. Cela permet d'éviter les cases vides dans les tables.
 
@@ -1195,7 +1195,7 @@ Si par exemple on a un titre, mais parfois pas de sous-titre dans un tableau, on
 	<tr><td>Bilan annuel</td><td>de l'association lodel</td></tr>
 
 
-##strtoupper, strtolower
+## strtoupper, strtolower
 
 Passe toutes les lettres de la variable en majuscules et minuscules respectivement.
 
@@ -1217,7 +1217,7 @@ Passe toutes les lettres de la variable en majuscules et minuscules respectiveme
 	Le texte modifié : C'EST LA RENTRÉE, LES ÉLÈVES SONT EN CLASSE.<br />
 
 
-##majuscule
+## majuscule
 Met en majuscule la première lettre du texte.
 
 **variables** :
@@ -1236,7 +1236,7 @@ Met en majuscule la première lettre du texte.
 	Le texte modifié : C’est la rentrée, les élèves sont en classe.<br />
 
 
-##textebrut
+## textebrut
 
 Cette fonction transforme la variable en supprimant toutes les balises HTML et en remplaçant les espaces insécables, les tabulations et les retours à la ligne par des espaces.
 
@@ -1262,7 +1262,7 @@ Cette fonction transforme la variable en supprimant toutes les balises HTML et e
 Ce filtre est utile pour le <TITLE> d'une page HTML par exemple. Attention toutefois avec les écritures non latines, l'affichage du titre dans la barre d'état du logiciel peut être incorrecte dans les navigateurs actuels.
 
 
-##cuttext
+## cuttext
 
 Équivalent de la fonction couper en Lodelscript 0.7. 
 Affiche les n premiers caractères d’une variable et ajoute la chaîne « … » à la fin de l’extrait. Le nombre de caractères est passé à la fonction. Cette fonction est utile pour afficher le début d’un article sur une page d’accueil par exemple.
@@ -1295,7 +1295,7 @@ Cette fonction gère automatiquement les balises HTML qui se trouveraient dans v
 	Le texte modifié : Les sanglots longs des violons de ...<br />
 
 
-##couperpara
+## couperpara
 
 Cette fonction permet de n’afficher que les n premiers paragraphes d’une variable.
 
@@ -1326,7 +1326,7 @@ Cette fonction permet de n’afficher que les n premiers paragraphes d’une var
 	<p>Deuxième paragraphe</p>
 
 
-##humandate
+## humandate
 
 Permet d’afficher une date dans un format du type 01 janvier 2003. Si l’année est supérieure à 9000, la fonction renvoie « jamais » et si l’année est nulle la fonction n’affiche rien.
 
@@ -1346,7 +1346,7 @@ Permet d’afficher une date dans un format du type 01 janvier 2003. Si l’ann�
 	Le texte a été écrit le 31 juillet 1981.
 
 
-##formateddate, formatedtime
+## formateddate, formatedtime
 
 Les fonctions formattedate et formatedtime permettent de formater respectivement une date ou un « timestamp ». Le format de sortie est à préciser ainsi :
 
@@ -1354,7 +1354,7 @@ Les fonctions formattedate et formatedtime permettent de formater respectivement
 
 Donnera « Mercredi 31 mars 2004 », en effet '%A' signifie « jour de la semaine », '%d' numéro du mois et ainsi de suite. Référence complète des codes de formatage : <http://fr2.php.net/manual/fr/function.strftime.php>
 
-##tocable
+## tocable
 
 Permet de rendre rétrocliquable les titres. S'utilise avec la boucle prédéfinies TOC (voir supra).
 
@@ -1386,17 +1386,17 @@ Note : cette fonction nécessite l’installation de la librairie GD 2.0.1 et du
 
 
 
-##removefootnotes, removeennotes et removenotes
+## removefootnotes, removeennotes et removenotes
 
 Supprime les renvois vers les notes de bas de page, les fins de notes et toutes les notes respectivement.
 
-##isadate
+## isadate
 
 Cette fonction renvoie vraie si la variable n’est pas une date vide. On l'utilise donc dans des tests :
 
 	<IF COND=''[#DATEPUBLI|isadate]''>c'est bien une date !<ELSE>Ce n'est pas une date…</IF>
 
-##replacequotationmark
+## replacequotationmark
 
 Permet de remplacer les guillemets contenus dans la variable par l’entité html correspondante (&quot;)
 
@@ -1421,7 +1421,7 @@ Permet de remplacer les guillemets contenus dans la variable par l’entité htm
 
 
 
-##Filtres pour les champs multi-langues
+## Filtres pour les champs multi-langues
 
 	[#RESUME|multilingue("fr")] est équivalent à [#RESUME:FR].
 
@@ -1429,7 +1429,7 @@ Ce filtre peut néanmoins être intéressant dans le cas de filtrages automatis�
 
 	[#RESUME|humanlang] : renvoie la langue de la variable sous sa forme lisible « français » et non fr par exemple.
 
-##replace
+## replace
 
 Identique à la fonction PHP str_replace :
 
@@ -1445,7 +1445,7 @@ Identique à la fonction PHP str_replace :
 **résultat** : 
 	"Ce document est en anglais !"
 
-##reg_replace
+## reg_replace
 
 Identique à la fonction PHP preg_replace.
 
@@ -1462,103 +1462,103 @@ Identique à la fonction PHP preg_replace.
 
 	"Ce document est pour Lodel dans sa version actuelle !"
 
-##today et today_with_hour
+## today et today_with_hour
 
 Retournent la date du jour avec ou sans l'heure
 
-##hideifearlier
+## hideifearlier
 
 Retourne le texte si la date est dépassée, sinon retourne une chaine vide
 
-##imagewidth et imageheight
+## imagewidth et imageheight
 
 Retournent la largeur ou la hauteur d'une image
 
-##nicefilesize
+## nicefilesize
 
 Renvoie la taille d'un fichier, mais formate joliment avec des kilos et mégas
 
-##paranumber
+## paranumber
 
 Numerotation des paragraphes : ajoute un <nowiki><span class="paranumber"></nowiki> contenant une ancre avec le numero du paragraphe aux paragraphes ayant le style texte par défaut. Les paramètres sont modifiables dans le template et écrasent les paramètres par défaut.
 
-##formatstring
+## formatstring
 
 Affiche l'argument selon le format (utilise la fonction PHP sprintf)
 
-##ishtml
+## ishtml
 
 Retourne true si le texte comporte des balises HTML
 
-##defaultvalue
+## defaultvalue
 
 Retourne la valeur du paramètre si la variable est vide ou null
 
-##removeimages
+## removeimages
 
 Supprime les images contenues dans le texte
 
-##removetags
+## removetags
 
 Supprime les balises HTML spécifiés passés en paramètres
 
-##removelinks
+## removelinks
 
 Supprime les liens contenus dans le texte
 
-##getFileType
+## getFileType
 
 Renvoie le type seul d'un fichier (UNIX-Like uniquement)
 
-##mysql2TS
+## mysql2TS
 
 Transforme une date MySql en timestamp UNIX 
 
-##time2Date
+## time2Date
 
 Transforme un timestamp MySql en date (format anglais) 
 
-##date2Time
+## date2Time
 
 Transforme un timestamp MySql en date MySql 
 
-##LSgmstrftime
+## LSgmstrftime
 
 Formate une date/heure GMT/CUT en fonction de la configuration locale (pour LS) 
 
-##formatIdentifier
+## formatIdentifier
 
 Création d'un identifier à partir d'une chaine de caractères
 
-##cleanBadChars
+## cleanBadChars
 
 Nettoyage des caractères windows illegaux + nettoyage pour flux XML
 
-##HTML2XML
+## HTML2XML
 
 Conversion entités html en entités xml 
 
-##getParentByType
+## getParentByType
 
 récupère l'ID du parent d'une entité en fonction de son type
 
-##cryptEmails
+## cryptEmails
 
 Crypte les emails pour qu'ils ne soient pas reconnaissable par les robots spam. Ce filtre ajoute dans la source HTML des spans cachés dans le contenu du lien, supprime le contenu du href du lien. Lors du clic sur le lien par l'utilisateur, du code JavaScript recompose le <nowiki>mailto:</nowiki>.
 
-##cleanCallNotes
+## cleanCallNotes
 
 Nettoie les mises en forme locales sur les appels de notes
 
-##highlight_code
+## highlight_code
 
 Coloration syntaxique de code (HTML et XML)
 
-##lexplode
+## lexplode
 
 Wrapper de la fonction PHP 'explode'
 
-##Fonctions diverses (réservées à l'interface de lodel)
+## Fonctions diverses (réservées à l'interface de lodel)
 
 Voici la liste de fonctions existantes, mais conçues pour l'interface de Lodel.
 * function yes : renvoie "checked" si vrai
@@ -1569,7 +1569,7 @@ Voici la liste de fonctions existantes, mais conçues pour l'interface de Lodel.
 * function isabsolute : permet de savoir si un lien est absolu
 * function strip_tags_keepnotes(keeptags) Enleve les tags HTML qui gardent les footnotes et les endnotes de OpenOffice
 
-##Filtres PHP et développements
+## Filtres PHP et développements
 
 Les fonctions php qui modifient les chaînes de caractères peuvent être utilisées directement comme des filtres lodelscript.
 
@@ -1581,7 +1581,7 @@ Consultez la liste des fonctions sur les chaînes de caractères dans la documen
 
 Vous pouvez développer vos propres filtres. Pour cela consultez les sources de Lodel et le fichier textfunc.php.
 
-##Combinaisons de modificateurs de variables
+## Combinaisons de modificateurs de variables
 
 Il est possible d’appliquer plusieurs fonctions à une variable. Il suffit de mettre bout à bout les noms des fonctions séparés par le caractères ‘|’ (pipe). Les fonctions seront exécutées de gauche à droite. Attention, l'ordre des filtres a une incidence sur le résultat. Il est donc important de réfléchir à l'ordre d'exécution des filtres.
 
@@ -1601,8 +1601,8 @@ Il est possible d’appliquer plusieurs fonctions à une variable. Il suffit de 
 	&quot;LES SANGLOTS LONGS DES VIOLONS DE L'AUTOMNE, BLESSENT MON COEUR D'UNE LANGUEUR MONOTONE&quot;<br />
 
 
-#Macros et fonctions
-##Macros
+# Macros et fonctions
+## Macros
 Les macros sont des extraits de template qui sont utilisés plusieurs fois dans un template ou dans plusieurs templates déférents. Les macros peuvent être définies et regroupées dans des fichiers qu’il faut inclure dans le fichier template grâce à l’instruction suivante :
 
 	<USE MACROFILE="macro.html">
@@ -1659,7 +1659,7 @@ Exemple :
 	<br />
 
 
-##Fonctions
+## Fonctions
 Il est aussi possible de définir en Lodelscript des fonctions, avec la balise <DEFFUNC>. La définition des arguments se fait avec les attributs REQUIRED, pour les arguments obligatoires, et OPTIONAL pour les arguments optionnels. Il est possible de ne mettre que des arguments optionnels, ou que des arguments obligatoires.<br />
 N.B : les variables définies à l'intérieur d'une fonction ne sont pas accessibles à l'extérieur de la fonction.
 
@@ -1708,14 +1708,14 @@ Par exemple, pour définir une fonction avec 2 arguments obligatoires et un argu
 	<p>La bordure est de 0.</p>
 
 
-##Inclusion de fichiers template
+## Inclusion de fichiers template
 
 Il est possible d’inclure un fichier template dans un autre fichier template lorsqu’ils sont situés dans le même répertoire tpl. La syntaxe est la suivante :
 
 	<USE TEMPLATEFILE="fichier">
 
-#Intégrer PHP à Lodelscript
-##Php dans lodelscript
+# Intégrer PHP à Lodelscript
+## PHP dans lodelscript
 
 Il est possible d'intégrer du code PHP à du code lodelscript. Pour cela, il suffit d'utiliser les balises d'ouverture et de fermeture de php : <?php et ?>
 
@@ -1726,7 +1726,7 @@ Il est possible d'intégrer du code PHP à du code lodelscript. Pour cela, il su
 
 Attention cependant, ce code ne sera exécuté que lorsque les templates seront compilés. Ensuite, le résultat sera mis en cache.
 
-##La gestion du cache : BLOCK, ESCAPE et REFRESH
+## La gestion du cache : BLOCK, ESCAPE et REFRESH
 
 On peut vouloir que ce code ne soit pas exécuté ni mis en cache, mais obligatoirement exécuté au moment où l'internaute demande la page.
 
@@ -1763,7 +1763,7 @@ Depuis Lodel 0.9, il est possible de découper un template par bloc, ceux-ci aya
 	   Ceci est un bloc qui sera rafraichit toutes les 600 secondes indépendamment du template, et est encodé en UTF-8.
 	 </BLOCK>
 
-#Jeu de caractères
+# Jeu de caractères
 
 Lodel produit par défaut des caractères en UTF-8 ce qui permet de supporter d'afficher des caractères spéciaux mais aussi de gérer les alphabets non latins.
 
@@ -1775,7 +1775,7 @@ Votre template sera ensuite traduit automatiquement en UTF-8 par Lodel.
 
 Les attributs `VERSION` et `LANG` ne sont pas utilisées actuellement mais devrait l'être. Il donne de toute façon une information utile.
 
-#Multilinguisme
+# Multilinguisme
 
 Les éléments qui permettent la gestion du multilinguisme dans Lodel sont les suivants :
 
@@ -1790,8 +1790,8 @@ Pour récupérer toutes les langues utilisées pour un champ multilingue donné,
 
 4. le paramètre "lang" à passer en GET dans l'url qui redéfinit la valeur de la variable Lodelscript `[#SITELANG]` . Ex. http://monsite_sous_lodel.com/?lang=de définira `[#SITELANG]` à "de" (les variables de traductions "de" seront utilisées)  et il est possible d'utiliser une syntaxe Lodelscript de ce type `[#RESUME:#SITELANG]` pour afficher le résumé dans la langue de navigation. Attention, `[#SITELANG]` ne prend la valeur du paramètre lang que lorsqu'on navigue dans le site  en étant non-logué. Dans le cas contraire, c'est la langue de l'interface définie pour l'utilisateur loguée  qui définie la variable `[#SITELANG]`. Pour faire des tests, une solution consiste à utiliser 2 navigateurs dont 1 non-logué dans Lodel.
 
-#Liste des messages d’erreur
-##Messages renvoyés par le parseur LodelScript
+# Liste des messages d’erreur
+## Messages renvoyés par le parseur LodelScript
 
 `Unable to read file $in` :
 
