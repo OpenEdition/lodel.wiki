@@ -55,7 +55,7 @@
   - [Messages renvoyés par le parseur PHP ou SQL](#messages-renvoyés-par-le-parseur-php-ou-sql)
 - [Les tags wiki par défauts](#les-tags-wiki-par-défauts)
   - [de types bloc](#de-types-bloc)
-  - [de type inlin](#de-type-inlin)
+  - [de type inline](#de-type-inline)
 
 
 ------------------------
