@@ -14,6 +14,9 @@
 - [Multilinguisme] (#multilinguisme)
 - [Liste des messages d’erreur] (#liste-des-messages-derreur)
 
+------------------------
+
+
 # Préface
 ## À propos
 Cette documentation a été rédigée par Julien Dubuc.
@@ -1358,7 +1361,7 @@ Donnera « Mercredi 31 mars 2004 », en effet '%A' signifie « jour de la semain
 
 Permet de rendre rétrocliquable les titres. S'utilise avec la boucle prédéfinies TOC (voir supra).
 
-##vignette
+## vignette
 
 Cette fonction permet d’afficher la miniature d’une image dont l’url est contenue dans la variable. L’url de l’image est remplacée par celle de la miniature. La largeur de la vignette doit être passée en paramètre de la fonction.
 
