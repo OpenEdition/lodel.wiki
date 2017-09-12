@@ -14,8 +14,8 @@
 - [Multilinguisme] (#multilinguisme)
 - [Liste des messages d’erreur] (#liste-des-messages-derreur)
 
-#Préface
-##À propos
+# Préface
+## À propos
 Cette documentation a été rédigée par Julien Dubuc.
 Version initiale : 0.1 appliquée à Lodelscript 0.5 pour Lodel 0.5.
 Date de création : 05 mai 2003
@@ -26,10 +26,10 @@ Contributeurs :
 * Pierre-Alain Mignot pour l'adaptation à la version >= 0.8.1 (juillet 2008).
 * Jean-François Rivière (mise à jour 2014).
 
-##Prérequis
+## Prérequis
 Pour lire cette documentation, il est nécessaire de connaître assez bien les langages de mise en page sur internet : HTML, XHTML. Des notions de CSS sont aussi importantes. Enfin, pour aller plus loin, il est bon de connaître les rudiments de SQL, mais cela n'est pas nécessaire.
 
-##Notations
+## Notations
 Quelques conventions de notations sont utilisées dans cette documentation. Les exemples de code sont signalés dans un cadre. Un texte en gras avant une portion de code indique la nature du code :
 * **variables** : les variables et leurs valeurs utilisées pour l’exemple.
 * **template** : le fichier template
@@ -37,7 +37,7 @@ Quelques conventions de notations sont utilisées dans cette documentation. Les 
 
 Lorsque la syntaxe indiquée pour utiliser une instruction comporte des parties en italique cela signifie que ces parties sont optionnelles.
 
-##Principe de fonctionnement
+## Principe de fonctionnement
 LodelScript est un langage de template qui est composé de balises HTML classiques et de code de plus haut niveau spécifique à LodelScript, comme des variables ou des boucles. Ce langage permet de définir l’aspect graphique d’un site dynamique sans pour autant connaître de langage de programmation et de langage d’interrogation de bases de données comme SQL.
 
 Lodelscript a été développé parallèlement au logiciel Lodel, mais peut très bien être adapté à d'autres systèmes de gestion des données. Cette documentation fera souvent référence à Lodel, si vous utilisez lodelscript dans un autre contexte, il vous faudra adapter quelques exemples.
@@ -58,7 +58,7 @@ Ce code sera interprété et permettra de générer une page dynamiquement :
 
 Techniquement, au premier accès à une page, le fichier template correspondant est transformé en code PHP. Le code PHP est ensuite exécuté puis conservé en cache tant que le fichier de template n’a pas été modifié. Pour les accès suivants à la page, le code PHP sera directement exécuté ou son résultat sera pris dans le cache.
 
-#Variables
+# Variables
 
 Cinq types de variables peuvent être distinguées dans le lodelscript :
 
@@ -69,7 +69,7 @@ Cinq types de variables peuvent être distinguées dans le lodelscript :
 * les variables de traduction qui permettent la traduction de l'interface de navigation (lodel 0.8+)
 
 Si vous le souhaitez, vous pouvez utiliser le système des options du site dans l'interface d'administration de Lodel, pour attribuer une valeur fixe à une variable. Ces variables sont définies dans des groupes, et accessibles dans les templates de la manière suivante :
-    [#OPTIONS.NOM_GROUPE.NOM_VARIABLE]
+    `[#OPTIONS.NOM_GROUPE.NOM_VARIABLE]`
 
 Dans le cadre de l'utilisation normale de Lodel les variables les plus courantes sont automatiquement disponibles dans les maquettes en fonction du contexte. Ainsi, si vous visualisez un document, en y accédant par `index.php?id=12`, alors la variable `[#TITRE]` donnera le titre du document consulté.
 
@@ -119,7 +119,7 @@ Pour afficher la version anglaise de la variable RESUME :
 	[#RESUME:EN]
 
 
-##Définition d'un variable
+## Définition d'un variable
 Il est également possible d’assigner des valeurs aux variables directement dans le fichier template en utilisant la syntaxe suivante :
 
 	<LET VAR="NOMVARIABLE">valeur</LET>
@@ -152,7 +152,7 @@ La valeur peut contenir du code HTML et du code LodelScript :
 **N.B.** : la syntaxe `[avant(#VARIABLE)après]` n'est plus valide en 0.8. Pour afficher le texte seulement si `#VARIABLE` n'est pas vide, il faut désormais utiliser la syntaxe des tests avec la commande `<IF>` ou bien encore les possibilités ouvertes par `<ALTERNATIVE>`.
 Les variables sont définies localement, c'est-à-dire qu'un variable définie dans une boucle ne sera accessible qu'à l'intérieur de celle-ci. Pour accéder à une variable définie dans une boucle hors de celle-ci il faut utilise un variable globale/
 
-##Variables globales
+## Variables globales
 Depuis Lodel 0.9, il est possible de définir et d'accéder aux variables globales du context, par exemple pour accéder à une variable récupérées dans une boucle à l'extérieure de celle-ci. 
 
 On définit une variable globale en ajoutant un attribut `GLOBAL="1"` à l'élément `<LET>`.
@@ -170,16 +170,16 @@ Un variable globale est accessible de la même manière qu'une variable locale m
 ## Débuggage
 Toutes les variables Lodelscript sont disponibles dans un tableau php $context. 
 Donc en ajoutant dans le template 
-
+```
 	<?php
 	  var_dump($context);
 	?>
-
+```
 on peut vérifier les variables Lodelscript disponibles.
 
 
 
-##Variables de traduction
+## Variables de traduction
 Les variables de traductions (traductions de tous les éléments d'interfaces définis dans la maquette) sont éditables dans l'interface d'administration de Lodel : onglet administration > administrer les traductions du site. On peut ajouter des traductions du site dans différentes langues + renseigner les traductions de toutes les variables dans ces langues.
 
 Pour créer une variable de langue dans un template (fichiers contenus dans le répertoire tpl/ du site Lodel), il suffit de l'appeler en utilisant la syntaxe suivante : `[@MA_VARIABLE_TRADUCTION]`. Une fois la variable de traduction ajoutée dans le template, il suffit de se rendre dans l'interface d'administration de Lodel onglet administration > administrer les traductions du site et de cliquer sur le lien "Rechercher toutes les variables dans tous les templates".
@@ -187,7 +187,7 @@ Pour créer une variable de langue dans un template (fichiers contenus dans le r
 La variable Lodelscript `[#SITELANG]` contient la langue de navigation du site (par défaut prend la valeur définie comme langue principale dans les métadonnées du site : onglet administration  > options du site)
 En fonction de la variable `[#SITELANG]` Lodel utilisera la valeur des variables de traductions dans la langue correspondante.
 
-#Tableaux
+# Tableaux
 
 Depuis Lodel 0.9, il est possible  d'utiliser l'attribut ARRAY avec l'élément LET pour créer des tableaux :
 
@@ -237,7 +237,7 @@ Pour accéder à un élément d'un tableau, il faut utiliser la syntaxe suivante
 
 Une tableau peut être défini de manière locale ou globale (en utilisant l'attribut `GLOBAL="1"`) de la même manière que pour les variables.
 
-#Commentaires
+# Commentaires
 
 Pour insérer des commentaires dans le fichier template, il faut utiliser la syntaxe suivante :
 
@@ -249,8 +249,8 @@ Ces commentaires n’apparaissent pas dans la page HTML qui sera générée à p
 	<!-- blabla -->
 
 
-#Conditions
-##Syntaxe
+# Conditions
+## Syntaxe
 
 L’instruction `<IF>` permet d’exécuter une partie du template si une certaine condition est remplie. Ici la variable 'test' est un entier pouvant être égale à 0, 1 ou une autre valeur.
 
@@ -265,7 +265,7 @@ L’instruction `<IF>` permet d’exécuter une partie du template si une certai
 
 Note : les blocs `<ELSEIF />` et `<ELSE/>` sont facultatifs.
 
-##Conditions simples
+## Conditions simples
 
 Les conditions sont composées d’une ou deux variables ou constantes et d’un opérateur.
 
@@ -293,20 +293,20 @@ Les conditions sont composées d’une ou deux variables ou constantes et d’un
 
 Il existe plusieurs opérateurs :
 
-* var1 EQ var2 (==) : Vrai si var1 est égal à var2
-* var1 NE var2 (!=) : Vrai si var1 n'est pas égal à var2
-* var1 GT var2 (>) : Vrai si var1 est supérieur à var2
-* var1 LT var2 (<) : Vrai si var1 est inférieur à var2
-* var1 GE var2 (>=) : Vrai si var1 est supérieur ou égal à var2
-* var1 LE var2 (<=) : Vrai si var1 est inférieur ou égal à var2
-* var1 % var2 : Vrai si var1 n'est pas divisible par var2
-* !var1 : Vrai si var1 est vide, égale à zéro ou à faux (inverse donc la condition : vrai devient faux et faux devient vrai).
-* var1 Vrai si var1 n’est pas vide ou est différente de zéro
-* var1 AND var2 Vrai si var1 et var2 sont vraies (toutes les deux)
-* var1 OR var2 Vrai si var1 ou var2 sont vraies (au moins une des deux)
-* var1 LIKE /lodel\-\d+/ : vrai si var1 matche 'lodel-[0-9]' (expression régulières)
-* var1 SEQ var2 (===) : Vrai si var1 est égal à var2 et est du même type
-* var1 SNE var2 (!==) : Vrai si var1 n'est pas égal à var2 en fonction du type
+* `var1 EQ var2 (==)` : Vrai si var1 est égal à var2
+* `var1 NE var2 (!=)` : Vrai si var1 n'est pas égal à var2
+* `var1 GT var2 (>)` : Vrai si var1 est supérieur à var2
+* `var1 LT var2 (<)` : Vrai si var1 est inférieur à var2
+* `var1 GE var2 (>=)` : Vrai si var1 est supérieur ou égal à var2
+* `var1 LE var2 (<=)` : Vrai si var1 est inférieur ou égal à var2
+* `var1 % var2` : Vrai si var1 n'est pas divisible par var2
+* `!var1` : Vrai si var1 est vide, égale à zéro ou à faux (inverse donc la condition : vrai devient faux et faux devient vrai).
+* `var1` Vrai si var1 n’est pas vide ou est différente de zéro
+* `var1 AND var2` Vrai si var1 et var2 sont vraies (toutes les deux)
+* `var1 OR var2` Vrai si var1 ou var2 sont vraies (au moins une des deux)
+* `var1 LIKE /lodel\-\d+/` : vrai si var1 matche 'lodel-[0-9]' (expression régulières)
+* `var1 SEQ var2 (===)` : Vrai si var1 est égal à var2 et est du même type
+* `var1 SNE var2 (!==)` : Vrai si var1 n'est pas égal à var2 en fonction du type
 
 Note : var1 et var2 peuvent être des variables [#VAR] ou bien des constantes sous forme de nombres ou sous forme de chaînes de caractères. Les chaînes de caractères doivent être entourées de guillemets simples : 'article'
 
@@ -332,7 +332,7 @@ Exemples
 
 
 
-##Conditions complexes
+## Conditions complexes
 
 Il est possible de combiner plusieurs opérateurs afin d’obtenir des conditions plus évoluées. Il est conseillé de mettre entre parenthèses chaque condition simple afin d’éviter les problèmes de priorité des opérateurs et de gagner en lisibilité.
 
@@ -346,7 +346,7 @@ Il est possible de combiner plusieurs opérateurs afin d’obtenir des condition
 	</IF>
 
 
-##Conditions utilisant les expressions régulières
+## Conditions utilisant les expressions régulières
 
 Il peut être utile de comparer une valeur en utilisant des expressions régulières. Pour ceci, il faut utiliser le mot clé 'LIKE' et encadrer l'expression régulière. La recherche ne prend pas compte de la casse.
 
@@ -414,7 +414,7 @@ Affichera :
 		2 => string 'en' (length=2)
 
 
-##Switch
+## Switch
 Cette condition est similaire au Switch de PHP. La syntaxe est la suivante :
 
 	<SWITCH TEST="[#TYPE]"> // test du switch sur la variable [#TYPE]
@@ -433,13 +433,13 @@ Cette condition est similaire au Switch de PHP. La syntaxe est la suivante :
 	</SWITCH>
 
 
-#Boucles
+# Boucles
 
 Les boucles permettent d’exécuter plusieurs fois une opération avec des variables dont les valeurs peuvent changer à chaque passage. Les valeurs de ces variables peuvent être extraites de la base de données directement (cas des boucles base de données) ou bien générées par une fonction PHP prédéfinie par un développeur (cas des boucles prédéfinies).
 
 Ces variables sont locales à la boucle, c'est-à-dire qu’elles ne sont pas accessibles en dehors de la boucle et masquent les variables de même nom qui auraient été définies avant la boucle.
 
-##Boucle foreach
+## Boucle foreach
 Cette boucle est similaire à celle de PHP. Les clés du tableau sont passées dans la variable `key` et les valeurs dans la variable `value`.
 L'exemple suivant va afficher les résumés dans différentes langues (on suppose que la variable 'language' est un tableau contenant des langues (`français=>fr, english=>en, español=>es, deutsch=>de`)) :
 
@@ -451,8 +451,8 @@ L'exemple suivant va afficher les résumés dans différentes langues (on suppos
 	</LOOP>
 
 
-##Boucles base de données
-###Quelques exemples : pour les familiers de SQL
+## Boucles base de données
+### Quelques exemples : pour les familiers de SQL
 
 Les boucles base de données permettent d’extraire les données directement de la base de données et s’utilisent comme le montrent les exemples suivants. Ces exemples sont repris et commentés dans la section suivante.
 
@@ -501,7 +501,7 @@ Si on souhaite afficher les 10 derniers articles publiés, classés par date des
 	</LOOP>
 
 
-###Syntaxe normale : LOOP, TABLE, WHERE, ORDER, LIMIT
+### Syntaxe normale : LOOP, TABLE, WHERE, ORDER, LIMIT
 
 Le corps de la boucle est compris entre les balises `<DO>` et `</DO>`, c'est cette partie qui sera affichée à chaque passage de la boucle.
 
@@ -585,7 +585,7 @@ Si on souhaite afficher les 10 derniers articles publiés, classés par date des
 	   </DO>
 	</LOOP>
 
-###Pagination des résultats : SPLIT
+### Pagination des résultats : SPLIT
 L'attribut `SPLIT` permet d'afficher les résultats d'une boucle sur plusieurs pages. L'affichage des pages de résultats est géré par la macro PRINT_PAGE_SCALE (définie dans share/macros.html) : elle doit être appelée dans l'une des balises `AFTER` ou `BEFORE` de la boucle. Par exemple, pour afficher 10 résultats par page :
 
 	<LOOP NAME="articles_publies_par_date_affiches_par_10" TABLE="textes" WHERE="status GT 0" WHERE="type EQ 'article'" ORDER="datepubli DESC" SPLIT="10">
@@ -600,7 +600,7 @@ L'attribut `SPLIT` permet d'afficher les résultats d'une boucle sur plusieurs p
 N.B : les attributs `LIMIT` et `SPLIT` ne peuvent pas être utilisés simultanément dans une même boucle.
 
 
-###2 variables renvoyées par les boucles : COUNT, NBRESULTS
+### 2 variables renvoyées par les boucles : COUNT, NBRESULTS
 Si vous souhaitez savoir combien de résultats vous allez afficher : les boucles sur base de données définissent systématiquement les deux variables suivantes :
 
 * `[#COUNT]` qui donne le numéro de l'enregistrement ;
@@ -608,7 +608,7 @@ Si vous souhaitez savoir combien de résultats vous allez afficher : les boucles
 
 Veuillez consulter la section consacrée aux possibilités d'affichage avancé avec DOFIRST pour pouvoir bien utiliser ces variables.
 
-###Débuggage : SHOWSQL
+### Débuggage : SHOWSQL
 Si vous voulez voir la requête SQL générée par une boucle (pour débugger notamment), vous pouvez utiliser l'attribut `SHOWSQL` :
 
 	<LOOP NAME="tous_les_textes" TABLE="textes" SHOWSQL="1">
@@ -618,7 +618,7 @@ Si vous voulez voir la requête SQL générée par une boucle (pour débugger no
 	</LOOP>
 
 
-###Utilisation de iddocument, idperson et identry dans la clause WHERE
+### Utilisation de iddocument, idperson et identry dans la clause WHERE
 
 iddocument, idperson et identry et permette d'effectuer des jointures automatiques entre les tables d'entités et les tables d'index ou d'index de personnes.
 
@@ -658,15 +658,16 @@ Idem depuis le template associé à une personne (l'id de la personne courante=[
 	</LOOP>
 
 
-###Commandes avancées : GROUPBY, SELECT, HAVING
+### Commandes avancées : GROUPBY, SELECT, HAVING
 
 Les commandes suivantes sont beaucoup moins utilisées dans le cadre de l'utilisation simple de Lodel.
 
 Les commandes `GROUPBY`, `HAVING` et `SELECT`` permettent d'utiliser des fonctions d'agrégation pour compter ou pour chercher le maximum, le minimum, la moyenne, la somme etc d'un groupe d'enregistrements.
 
-GROUPBY forme un « agrégat », c'est à dire qu'il va écraser un ensemble de données, en général une suite de ligne en éliminant certains doublons.
+`GROUPBY` forme un « agrégat », c'est à dire qu'il va écraser un ensemble de données, en général une suite de ligne en éliminant certains doublons.
 
 Ainsi, si nous avons les enregistrements suivants :
+```
 <table>
 <tr>
 <th>Statut</th>
@@ -694,13 +695,13 @@ Ainsi, si nous avons les enregistrements suivants :
 <td>29/07/01</td>
 </tr>
 </table>
-
+```
 Et si nous appelons ces données par la commande :
-
-	<LOOP NAME="un_article_par_auteur" TABLE="textes" GROUPBY="auteur">
-
+```
+<LOOP NAME="un_article_par_auteur" TABLE="textes" GROUPBY="auteur">
+```
 L'instruction GROUPBY va identifier qu'il y a 2 enregistrements ayant le même auteur et va les regrouper pour n'en garder qu'un seul :
-
+```
 <table>
 <tr>
 <th>Statut</th>
@@ -723,18 +724,18 @@ L'instruction GROUPBY va identifier qu'il y a 2 enregistrements ayant le même a
 <td>14/02/03</td>
 </tr>
 </table>
-
+```
 
 `SELECT` permet de faire des boucles qui contiennent des instructions spécifiques du langage SQL, en particulier les fonctions natives de MySQL, comme `count()` qui retourne non les résultats, mais le nombre de résultats.
 
 Pour savoir combien de textes sont publiés, on peut écrire :
-
+```
 	<LOOP NAME="count_documents" TABLE="textes" SELECT="count(*) as total" WHERE="status GT 0">
 	   <DO>
 		  <p>Il y a actuellement [#TOTAL] documents publiés.</p>
 	   </DO>
 	</LOOP>
-
+```
 
 `SELECT="count(*) as total"` permet ici de ne pas sélectionner toutes les données des documents, mais de ne donner que leur nombre. La précision `as total` signifie que ce nombre sera attribué à la variable lodelscript `[#TOTAL]` que nous utiliserons ensuite dans le template.
 
@@ -765,7 +766,7 @@ La commande `SELECT` combinée à la commande SQL `as` permet aussi de définir 
 	</LOOP>
 
 
-###Combinaisons (AND, OR)
+### Combinaisons (AND, OR)
 
 Les critères spécifiés grâce à l’attribut WHERE peuvent être très fins grâce à des opérateurs et des fonctions, nous vous recommandons de lire un document traitant de la commande WHERE. Par exemple sur le site de MySQL : <http://www.mysql.com>
 
@@ -776,8 +777,9 @@ Quelques exemples de `WHERE` avec des opérateurs d'addition :
 Cette boucle va sélectionner les 10 derniers documents publiés (ordonnés par date, limités à 10 et statut GT '0') qui ne sont contenus ni dans la rubrique 'actualites', ni dans la rubrique 'annuaire'. Grâce à `AND`, vous pouvez donc combiner des conditions.
 
 `OR` permet de grouper des conditions avec une alternative :
-
-	<LOOP NAME="maboucle" TABLE="textes" ORDER="datepubli DESC" WHERE="parent ne 'actualites' OR parent ne 'annuaire' WHERE="statut gt 0" LIMIT="0,10">
+```
+<LOOP NAME="maboucle" TABLE="textes" ORDER="datepubli DESC" WHERE="parent ne 'actualites' OR parent ne 'annuaire' WHERE="statut gt 0" LIMIT="0,10">
+```
 
 On obtient dans ce cas, les documents qui appartiennent soit à la rubrique actualités, soit à la rubrique annuaire.
 
@@ -789,10 +791,10 @@ Quelques pointeurs pour aller plus loin sur les fonctions :
 * (NOT) IN, (NOT) BETWEEN : <http://dev.mysql.com/doc/refman/5.0/fr/comparison-operators.html>
 * AND, OR : <http://dev.mysql.com/doc/refman/5.0/fr/logical-operators.html>
 
-##Possibilités d'affichage évoluées dans les boucles
+## Possibilités d'affichage évoluées dans les boucles
 
 Il est possible de définir dans une boucle du code à exécuter suivant certains cas, comme par exemple pour le premier enregistrement ou lorsqu’il n’y a pas de résultats retournés. Pour pouvoir utiliser ces fonctionnalités, la boucle doit être définie avec des balises supplémentaires comme ci-dessous :
-
+```
 	<LOOP NAME="ma_boucle" TABLE="table1" TABLE="table2" WHERE="critere1" ORDER="ordre1">
 	   <BEFORE>
 		  code exécuté avant l’affichage des enregistrements
@@ -813,11 +815,11 @@ Il est possible de définir dans une boucle du code à exécuter suivant certain
 		  code exécuté si aucun enregistrement n’est trouvé
 	   </ALTERNATIVE>
 	</LOOP>
-
+```
 
 Note : ces balises supplémentaires peuvent être utilisées indépendamment les unes des autres.
 
-###Alternative
+### Alternative
 
 La balise `<ALTERNATIVE>` permet de spécifier le code qui sera exécuté s’il n’y aucun enregistrement trouvé. Cette balise ne fonctionne que pour les boucles sur les bases de données (c'est à dire ne fonctionne pas pour les boucles de type prédéfini).
 
@@ -843,7 +845,7 @@ Exemple, en considérant que la table textes ne contient pas d'article :
 	Aucun article trouvé.
 
 
-###Dofirst & Dolast
+### Dofirst & Dolast
 
 Permettent de spécifier un code particulier pour les premier et dernier enregistrements. Ces balises ne fonctionnent que pour les boucles base de données (c'est à dire ne fonctionne pas pour les boucles de type prédéfini).
 
@@ -873,7 +875,7 @@ Exemple :
 	<p>Document écrit par : Ghislain Picard, François Lermigeaux et Gautier Poupeau.</p>
 
 
-###Before & After
+### Before & After
 
 Permettent de spécifier du code qui sera exécuté avant le premier enregistrement ou après le dernier enregistrement. Ces balises fonctionnent avec les boucles de base de données et les boucles prédéfinies uniquement si le code de la fonction PHP le prévoit, ce qui est généralement le cas.
 
@@ -946,7 +948,7 @@ Cette boucle va appeler la fonction PHP prédéfinie correspondant au nom « nom
 
 Ces boucles sont codées en PHP et dépendent donc du contexte dans lequel vous utilisez lodelscript. Lodel comporte certaines boucles prédéfinies, sur lesquelles nous allons nous appuyer, mais vous pouvez très bien en coder de nouvelles. Voir le fichier boucles.php dans les sources de Lodel pour ajouter des boucles personnalisées.
 
-###La boucle TOC
+### La boucle TOC
 
 Cette fonction permet de générer la table des matières d’un document, celui-ci doit avoir été convenablement stylé dans votre traitement de texte avec l'utilisation des styles titre1, 2, 3 etc.
 
@@ -975,7 +977,7 @@ Si vous voulez que chaque titre à l’intérieur de votre texte soit un lien qu
 
 Voir la section consacrée aux filtres pour cela.
 
-###Les liens PREVIOUS / NEXT
+### Les liens PREVIOUS / NEXT
 
 Les boucles PREVIOUS et NEXT permettent de faire dynamiquement des liens d'une entité vers les entités suivantes et précédentes.
 
@@ -1003,7 +1005,7 @@ Il est possible de spécifier plusieurs types :
 
 La boucle exporte toutes les variables de la table entités : `[#ID]`, `[#IDPARENT]`, `[#STATUT]`... ainsi que le nom du type de l'entité : `[#TYPE]`.
 
-###Les listes suivants / précédents
+### Les listes suivants / précédents
 
 Dans une boucle, quelle qu’elle soit, il est très facile de construire des liens « suivants » et « précédents » pour naviguer dans des listes de résultats, par exemple de 10 en 10.
 
@@ -1024,7 +1026,7 @@ Voici un exemple qui liste les titres de tous les documents, de 20 en 20 en les 
 
 Les variables `[#NEXTURL]` et `[#PREVOUSURL]` pointent directement vers la bonne page. Les tests ci-dessus permettent de n'afficher les liens que s'ils restent des résultats.
 
-###La boucle EXTRAIT_IMAGES
+### La boucle EXTRAIT_IMAGES
 
 Cette boucle va chercher à l'intérieur d'un document les images qui y sont contenues pour les rendre disponibles. Vous pouvez alors afficher une image tirée d'un document sans pour autant l'afficher complètement.
 
@@ -1049,7 +1051,7 @@ La variable `[#IMAGE]` contient tout le tag HTML : `<img src=''chemin/vers/image
 
 Variables disponibles : "src","alt","border","style","class","name".
 
-###La boucle PARAGRAPHES
+### La boucle PARAGRAPHES
 
 Elle permet de parcourir les paragraphes d'un texte les uns après les autres.
 
@@ -1060,7 +1062,7 @@ Elle demande un argument TEXT, qui sera le texte parcouru par la boucle. Les par
 	</LOOP>
 
 
-###La boucle RSS
+### La boucle RSS
 
 Elle permet à Lodel de lire un flux RSS, c'est à dire un fil de syndication, proposé par un autre site que le vôtre. Il suffit de la mettre en place dans vos templates pour que vous puissez afficher des informations proposées par d'autres sites.
 
@@ -1080,7 +1082,7 @@ La boucle générale s'appelle avec le nom rss, elle correspond à l'ensemble du
 	</LOOP>
 
 
-#Modification des **variables** : fonctions filtres ou pipes
+# Modification des **variables** : fonctions filtres ou pipes
 
 Il est possible d’appliquer des fonctions aux variables pour les modifier au moment de l'affichage. Cela est particulièrement utile pour conserver des informations dans la base de données tout en les adaptant à votre mise en page : mise en majuscules, raccourcir un texte long, enlever des mises en forme, etc.
 
