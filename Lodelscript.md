@@ -1793,7 +1793,7 @@ Pour récupérer toutes les langues utilisées pour un champ multilingue donné,
 
 4. le paramètre "lang" à passer en GET dans l'url qui redéfinit la valeur de la variable Lodelscript `[#SITELANG]` . Ex. http://monsite_sous_lodel.com/?lang=de définira `[#SITELANG]` à "de" (les variables de traductions "de" seront utilisées)  et il est possible d'utiliser une syntaxe Lodelscript de ce type `[#RESUME:#SITELANG]` pour afficher le résumé dans la langue de navigation. Attention, `[#SITELANG]` ne prend la valeur du paramètre lang que lorsqu'on navigue dans le site  en étant non-logué. Dans le cas contraire, c'est la langue de l'interface définie pour l'utilisateur loguée  qui définie la variable `[#SITELANG]`. Pour faire des tests, une solution consiste à utiliser 2 navigateurs dont 1 non-logué dans Lodel.
 
-# Liste des messages d’erreur
+# Liste des messages d'erreur
 ## Messages renvoyés par le parseur LodelScript
 
 `Unable to read file $in` :
