@@ -38,7 +38,7 @@
     - [La boucle EXTRAIT_IMAGES](#la-boucle-extrait_images)
     - [La boucle PARAGRAPHES](#la-boucle-paragraphes)
     - [La boucle RSS](#la-boucle-rss)
-- [Modification des **variables** : fonctions filtres ou pipes](#modification-des-variables--fonctions-filtres-ou-pipes)
+- [Modification des variables : fonctions filtres ou pipes](#modification-des-variables--fonctions-filtres-ou-pipes)
   - [Filtres PHP et développements](#filtres-php-et-développements)
   - [Combinaisons de modificateurs de variables](#combinaisons-de-modificateurs-de-variables)
 - [Macros et fonctions](#macros-et-fonctions)
@@ -1129,7 +1129,7 @@ La boucle générale s'appelle avec le nom rss, elle correspond à l'ensemble du
 	</LOOP>
 
 
-# Modification des **variables** : fonctions filtres ou pipes
+# Modification des variables : fonctions filtres ou pipes
 
 Il est possible d’appliquer des fonctions aux variables pour les modifier au moment de l'affichage. Cela est particulièrement utile pour conserver des informations dans la base de données tout en les adaptant à votre mise en page : mise en majuscules, raccourcir un texte long, enlever des mises en forme, etc.
 
