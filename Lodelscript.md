@@ -34,7 +34,7 @@
   - [Boucles prédéfinies ](#boucles-prédéfinies-)
     - [La boucle TOC](#La-boucle-toc)
     - [Les liens PREVIOUS / NEXT](#les-liens-previous--next)
-    - [Les listes suivants / précédents](#les-listes-suivants-/-précédents)
+    - [Les listes suivants / précédents](#les-listes-suivants--précédents)
     - [La boucle EXTRAIT_IMAGES](#la-boucle-extrait_images)
     - [La boucle PARAGRAPHES](#la-boucle-paragraphes)
     - [La boucle RSS](#la-boucle-rss)
