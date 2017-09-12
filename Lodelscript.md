@@ -4,7 +4,7 @@
   - [Notations](#notations)
   - [Principe de fonctionnement](#principe-de-fonctionnement)
 - [Variables](#Variables)
-  - [Définition d'un variable](#définition-d'un-variable)
+  - [Définition d'un variable](#définition-dun-variable)
   - [Variables globales](#variables-globales)
   - [Débuggage](#débuggage)
   - [Variables de traduction](#variables-de-traduction)
