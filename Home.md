@@ -6,16 +6,16 @@ Lodel est un logiciel d’édition électronique simple d'utilisation et adaptab
 
 Les pages de documentation actuellement à jour sur GitHub sont les suivantes :
 * Migrations
-    * [Migration Lodel 0.7 vers Lodel 0.8 et 0.9] (Migration-Lodel-0.7-vers-Lodel-0.8-et-0.9)
+    * [Migration Lodel 0.7 vers Lodel 0.8 et 0.9](Migration-Lodel-0.7-vers-Lodel-0.8-et-0.9)
     * [Migration Lodel 0.8 vers Lodel 0.9](Migration-Lodel-0.8-vers-Lodel-0.9)
-    * [Migration Lodel 0.9 vers Lodel 1.0] (Migration-Lodel-0.9-vers-Lodel-1.0)
+    * [Migration Lodel 0.9 vers Lodel 1.0](Migration-Lodel-0.9-vers-Lodel-1.0)
 * Modèles de documents
-    * [Modèle de document pour LibreOffice] (Modèle-de-document-pour-LibreOffice)
+    * [Modèle de document pour LibreOffice](Modèle-de-document-pour-LibreOffice)
     * [Modèle de document pour Microsoft Word](Modèle-de-document-pour-Microsoft-Word)
 * TEI pour OpenEdition
-    * [Composer un document en TEI pour Lodel 1.0] (Composer-un-document-en-TEI-pour-Lodel-1.0)
+    * [Composer un document en TEI pour Lodel 1.0](Composer-un-document-en-TEI-pour-Lodel-1.0)
     * [Creating a TEI document in Lodel 1.0](Creating-a-TEI-document-in-Lodel-1.0)
-    * [Documentation for the OpenEdition TEI schema] (Documentation-for-the-OpenEdition-TEI-schema)
+    * [Documentation for the OpenEdition TEI schema](Documentation-for-the-OpenEdition-TEI-schema)
 * [Lodelscript](Lodelscript)
 * [Plugins](Plugins)
 * [FAQ](FAQ)
