@@ -27,9 +27,9 @@ Nous remercions au passage tous les abonnés qui prennent le temps de proposer d
 Lodel est peu documenté. Lire le code et les logs d'erreur est souvent la seule méthode pour résoudre les problèmes.
 Pour lire les logs d'erreurs, il faut y avoir accès, ce qui n'est pas toujours le cas dans les hébergements mutualisés.
 Lodel n'est pas bien "packagé". Nous l'utilisons au Cléo sous Debian, mais nous n'avons pas testé d'autres environnements d'installation. Dans d'autres configurations, il est possible que des adaptations soient nécessaires.
-Lodel existe depuis longtemps. La base de Lodel date de la première moitié des années 2000. Il a évolué sur cette base. Il est daté, en particulier dans sa conception et dans certaines librairies utilisées (pear par exemple).
+Lodel existe depuis longtemps. La base de Lodel date de la première moitié des années 2000. Il est daté, en particulier dans sa conception et dans certaines librairies utilisées (pear par exemple), et le logiciel a évolué sur cette base. Depuis l'été 2017, nous avons engagé une reprise de la maintenance évolutive de Lodel. 
 
-Donc pour résumer, la prise en main n'est pas simple et il faut disposer de compétences informatiques et de persévérance pour l'utiliser...
+Donc pour résumer, la prise en main n'est pas simple et il faut disposer de compétences informatiques et de persévérance pour l'utiliser... Vous l'aurez compris, si vous chercher une solution simple à mettre en œuvre, Lodel n'est probablement pas la meilleure option.
 
 ## Machine virtuelle
 [Une machine virtuelle avec une installation fonctionnelle de Lodel + OTX sous Debian est téléchargeable ici](http://lodel.org/downloads/vms). Elle permettra de tester facilement le logiciel et de comparer sa configuration avec une installation fonctionnelle.
@@ -53,12 +53,4 @@ Comme pour Lodel, nous utilisons OTX dans un environnement Debian 7/8. Nous ne l
 # Maison des revues
 La maison des revues http://maisondesrevues.org/ est le site d'accompagnement éditorial des revues de Revues.org qui publient sur la plateforme avec Lodel mais bénéficient également des autres services cités plus haut (pdf, epub, oai, maquette...). Donc cette documentation contient des informations relatives à Lodel mais aussi des informations relatives à d'autres services de la plateforme.
 
-Vous l'aurez compris, si vous chercher une solution simple à mettre en œuvre, Lodel n'est probablement pas la meilleure option.
-
-# Lodel 2
-Terminons en précisant que le Cléo continue d'utiliser Lodel pour mettre en œuvre OpenEdition et que nous avons commencé à travailler sur une nouvelle version (Lodel 2) qui sera distribuée sur GitHub sous Licence AGPL.
-Elle ne sera pas publiée avant mi 2017.
-C'est une version réécrite from scratch en python. Nous publierons des scripts permettant la migration des données de Lodel 1 vers Lodel 2, mais il faudra reprendre l'intégration des templates faits pour Lodel 0.8-1.0. La migration sera possible mais il est probable qu'elle ne sera pas triviale.
-
-Dans l'immédiat, nous espérons que la machine virtuelle et la correction d'OTX vous permettront d'avancer.
 [N'hésitez pas à nous contacter](lodel@lodel.org) pour toute question sur ce logiciel et l'édition électronique ouverte, merci !
