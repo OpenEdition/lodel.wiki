@@ -1,13 +1,9 @@
-Le modèle de document pour Word est disponible sur le dépôt GitHub dans la branche suivante : <https://github.com/OpenEdition/lodel/tree/model-word>.  
-Des versions taguées sont également disponible dans le dépôt GitHub : model-word-vXX.  
-La dernière version est disponible en téléchargement à l'adresse suivante : 
-https://github.com/OpenEdition/lodel/archive/model-word-v3.1.5.zip  
+La dernière version des modèles Word pour le stylage Lodel est disponible en téléchargement à l'adresse suivante : https://github.com/OpenEdition/revuesorg_word_templates/releases
 
-Le version 3 est constituée d'une archive zip qui contient :
-* le modèle _revuesorg_fr.dot_, qui contient les styles déclarés dans le modèle éditorial de Revues.org distribué avec Lodel (modèle à utiliser par défaut) ;
-* le modèle _revuesorg_complet.dot_, qui contient un plus grand nombre de styles (résumés dans des langues supplémentaires, index supplémentaires, etc.). L’utilisation de ce modèle de document nécessite la modification du modèle éditorial dans Lodel ;
-* les modèles _macros_revuesorg_win.dot_ et ''macros_revuesorg_mac.dot''. Ces deux modèles contiennent des macros qui permettent d’automatiser certaines corrections de stylage et d’erreurs typographiques (une version pour Windows et une version pour MacOS).
-* _documentation_modele_revuesorg.doc_ : la documentation d'installation et d'utilisation des macros
+Deux fichiers sont disponibles au téléchargement :
+
+* L'archive modeles_revuesorg_xxx.zip contient l'ensemble des modèles et macros à utiliser pour le stylage.
+* Le fichier setup_modeles_revuesorg_xxx.exe est un installateur automatique de ces modèles pour Windows.
 
 Cette version du modèle de document introduit des macros Word qui permettent d'automatiser la correction et le nettoyage des textes. Ces macros permettent de gagner **beaucoup** de temps dans la préparation des textes. Les macros disponibles à ce jour (20/07/2011) sont les suivantes  : 
 * Macros de corrections de stylage
