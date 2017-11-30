@@ -1,11 +1,11 @@
 
-C'est archi buggé ne perdez pas de temps avec ce logiciel !!!
-
 La procédure suivante est basé sur celle publiée dans le billet sur le blog : <http://blog.lodel.org/81>.
 
 La migration de Lodel 0.8 vers Lodel 0.9 est moins compliquée que de la 0.7 vers la 0.8.
 
-Seuls quelques modifications dans la base de données sont à effectuer, ainsi que l’ajout de deux paramètres dans le lodelconfig.php.
+ATTENTION la procédure de migration reste une action délicate!
+
+Seules quelques modifications dans la base de données sont à effectuer, ainsi que l’ajout de deux paramètres dans le lodelconfig.php.
 
 Également, il vous faudra ajuster vos fichiers de configurations (`lodelconfig.php` ET `siteconfig.php`) en suivant les fichiers de configuration de la distribution (respectivement `/lodel-0.9/install/plateform/lodelconfig-default.php` et `lodel-0.9/src/siteconfig.php` (ou `siteconfigroot.php` si vous avez installé Lodel en mode mono-site)).
 
