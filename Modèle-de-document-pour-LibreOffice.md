@@ -1,5 +1,6 @@
-# WARNING (April, 2018)
-**Cette version du modèle de document pour LibreOffice/OpenOffice ne fonctionne pas et doit être considérée comme obsolète. **
+# WARNING / ATTENTION (Avril 2018)
+**Cette version du modèle de document pour LibreOffice/OpenOffice ne fonctionne pas et doit être considérée comme obsolète. **  
+
 **Nous testons actuellement une nouvelle version.**
 
 # Introduction
