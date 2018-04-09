@@ -1,3 +1,7 @@
+# WARNING (April, 2018)
+**Cette version du modèle de document pour LibreOffice/OpenOffice ne fonctionne pas et doit être considérée comme obsolète. **
+**Nous testons actuellement une nouvelle version.**
+
 # Introduction
 Le modèle de document pour OpenOffice ou LibreOffice est disponible sur le dépôt GitHub dans la branche suivante : <https://github.com/OpenEdition/lodel/tree/model-libreoffice>  
 Des versions taguées sont également disponible dans le dépôt GitHub : model-libreoffice-vXX.  
